@@ -240,6 +240,17 @@ def caster_no_ss(earth_shock=True):
         {"action": {"castSpell": spell(SEARING)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
 
 
+def caster_aoe():
+    """29/22 casting on a pack from melee range: Chain Lightning and Stormstrike on cooldown, Fire Nova, Flame Shock
+    kept up, Lightning Bolt to fill. No waiting on the swing."""
+    priority = [{"action": {"autocastOtherCooldowns": {}}}] + totems(MAGMA)
+    priority += [cast(CL), cast(SS), cast(FIRE_NOVA), cast(FS, not_({"dotIsActive": spell(FS)})), cast(LB)]
+    return {"type": "TypeAPL", "prepullActions": [
+        {"action": {"castSpell": spell(SOE)}, "doAtValue": const("-4.5s")},
+        {"action": {"castSpell": spell(GOA)}, "doAtValue": const("-3s")},
+        {"action": {"castSpell": spell(MAGMA)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
+
+
 def melee_cl(swap, maelstrom=True):
     """Melee with every instant on a free GCD (Magma Totem, Fire Nova), and Chain Lightning hard cast on cooldown.
 
@@ -291,6 +302,7 @@ for name, apl in {
     "chain_no_es": build("chain", earth_shock=False),
     "chain_no_fs": build("chain", flame_shock=False),
     "chain_no_shocks": build("chain", flame_shock=False, earth_shock=False),
+    "caster_aoe": caster_aoe(),
     "caster_no_ss": caster_no_ss(),
     "caster_no_ss_no_es": caster_no_ss(False),
     "ss_loop_a": ss_loop(True, False),

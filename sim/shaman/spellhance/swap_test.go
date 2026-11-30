@@ -156,3 +156,56 @@ func TestNov10StormstrikeOrNot(t *testing.T) {
 	}
 	runMatrix(t, runs, out)
 }
+
+// talents2922Convection is Jesse's caster-first 29/22 (wowforevertalent.com, 30 November 2026): Convection 5 and
+// Elemental Reach in place of Elemental Devastation and Eye of the Storm, and Ancestral Knowledge 5 and Improved Ghost
+// Wolf 2 in place of Flurry 4.
+const talents2922Convection = "5500331020111340-055032031000102"
+
+// TestNov10Convection runs that build against the 29/22 the other runs use and against Elemental: the Stormstrike
+// loops and bolt-chain on one target, and three ways to fight three targets. It writes 1/ and 3/ under
+// $SPELLHANCE_NOV10_CONVECTION_OUT; SPELLHANCE_BUFFS=full picks the full raid buffs.
+func TestNov10Convection(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_NOV10_CONVECTION_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_NOV10_CONVECTION_OUT to run the comparison")
+	}
+	iterations := matrixIterations(t)
+	shaman.SetNov10Hotfix(true)
+	defer shaman.SetNov10Hotfix(false)
+	builds := []struct{ name, tal string }{{"29/22 Flurry + Elemental Devastation", weave2922AK.Talents}, {"29/22 Convection", talents2922Convection}}
+	for _, targets := range []int{1, 3} {
+		var runs []run
+		durations := []time.Duration{2 * time.Minute, 5 * time.Minute, 10 * time.Minute}
+		if targets > 1 {
+			durations = []time.Duration{time.Minute, 2 * time.Minute, 5 * time.Minute}
+		}
+		for _, ext := range []struct {
+			name string
+			n    int32
+		}{{"no externals", 0}, {"Innervate + Power Infusion", 1}} {
+			add := func(b build, gear string, main *proto.ItemSpec, air string) {
+				b.Label += " [" + ext.name + "]"
+				for _, d := range durations {
+					runs = append(runs, run{Build: b, Gear: gear, Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: air, Targets: targets,
+						MainHand: main, Innervates: ext.n, PowerInfusions: ext.n})
+				}
+			}
+			for _, b := range builds {
+				if targets == 1 {
+					add(build{b.name + ", loop B, staff", b.tal, "apls/ss_loop_b.apl.json", false}, foreverHybBisGear(), jindosJudgement, "own")
+					add(build{b.name + ", loop A, staff", b.tal, "apls/ss_loop_a.apl.json", false}, foreverHybBisGear(), jindosJudgement, "own")
+					add(build{b.name + ", bolt-chain, Demolisher", b.tal, "apls/chain.apl.json", false}, foreverHybBisGear(), nil, "own")
+					add(build{b.name + ", no Stormstrike, staff", b.tal, "apls/caster_no_ss.apl.json", false}, foreverHybBisGear(), jindosJudgement, "own")
+				} else {
+					add(build{b.name + ", cast everything, staff", b.tal, "apls/caster_aoe.apl.json", false}, foreverHybBisGear(), jindosJudgement, "own")
+					add(build{b.name + ", weave Chain Lightning, Demolisher", b.tal, "apls/weave_cl_aoe.apl.json", false}, foreverHybBisGear(), nil, "own")
+				}
+			}
+			add(eleGate5, foreverEleBisGear(), nil, "")
+			add(eleGate10, foreverEleBisGear(), nil, "")
+			add(elePreset, foreverEleBisGear(), nil, "")
+		}
+		runMatrix(t, runs, filepath.Join(out, fmt.Sprint(targets)))
+	}
+}

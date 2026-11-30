@@ -257,6 +257,23 @@ level above includes them. 29/22, DPS at 2 / 5 / 10 min:
 - **29/22 leads Elemental by 4-5% at 2 minutes; they are level at 5 with raid mana; Elemental leads by 5% at 10
   minutes and by 7-15% from 5 minutes with lighter buffs.**
 
+**A caster-first 29/22** (`nov10-convection-results.csv`, `TestNov10Convection`): Convection 5 and Elemental Reach for
+Elemental Devastation and Eye of the Storm, Ancestral Knowledge 5 and Improved Ghost Wolf 2 for Flurry 4
+(`5500331020111340-055032031000102`). One target, staff, DPS at 2 / 5 / 10 min:
+
+| Build and rotation | Full raid | + Innervate, Power Infusion | Lighter | + Innervate, Power Infusion |
+|---|---|---|---|---|
+| Convection, bolts and shocks, no Stormstrike | 1004 / 952 / 878 | 1037 / 1016 / 937 | 927 / 751 / 660 | 980 / 822 / 724 |
+| Convection, loop A | 944 / 928 / 909 | 967 / 946 / 941 | 885 / 737 / 639 | 907 / 823 / 723 |
+| Flurry build, loop B | 997 / 932 / 867 | 1021 / 997 / 927 | 875 / 705 / 610 | 953 / 762 / 665 |
+| Elemental, rank 10 gate 5 (gate 10 lighter) | 952 / 941 / 914 | 983 / 988 / 947 | 878 / 802 / 739 | 934 / 855 / 767 |
+
+- **With Convection the build is better without Stormstrike up to 5 minutes** (952 against 928-934), and loop A is
+  its best 10-minute rotation (909).
+- **Three targets, full raid, 1 / 2 / 5 min:** Convection casting everything 1697 / 1519 / 1201, the Flurry build the
+  same way 1739 / 1511 / 1202, Elemental 1750 / 1457 / 1261.
+- The sim has no spell pushback, so it does not price dropping Eye of the Storm.
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:
