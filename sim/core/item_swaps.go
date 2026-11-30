@@ -349,8 +349,8 @@ func (swap *ItemSwap) EligibleSlotsForGem(effectID int32) []proto.ItemSlot {
 }
 
 // ItemSwapRestartsSwing: a weapon swap in combat restarts both swings a full swing later, as Bae checked in game
-// for a Warrior (MythicSim Discord #warrior, 23 October 2026). False leaves the running swing alone, to price that
-// rule where it has not been checked (a Shaman).
+// for a Warrior (MythicSim Discord #warrior, 23 October 2026) and Jesse for a Shaman (30 November 2026). False
+// leaves the running swing alone, to price the rule.
 var ItemSwapRestartsSwing = true
 
 func (swap *ItemSwap) SwapItems(sim *Simulation, swapSet proto.APLActionItemSwap_SwapSet, isReset bool) {

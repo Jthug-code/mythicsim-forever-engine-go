@@ -189,7 +189,8 @@ at 35%, 15 stacks, 3.0 bolts possible, 2.8 cast.
 
 **Weapon swaps under the hotfix** (`nov10-swap-*.csv`, `TestNov10Swap`, 5,000 iterations). A swap that rides the
 first instant of a running GCD costs no GCD. The engine restarts the swing at a swap, as measured for a Warrior; the
-"leaves the swing" rows turn that off (`core.ItemSwapRestartsSwing`), since it is not checked for a Shaman.
+"leaves the swing" rows turn that off (`core.ItemSwapRestartsSwing`) to price the rule. Jesse confirmed in game on 30
+November 2026 that a swap restarts a Shaman's swing too, so the "restarts" column is the live one.
 
 One target, 29/22 on its BiS armour with Jin'do's Judgement (94 spell power) as the caster staff and Dark Edge of
 Insanity as the two-hander, full raid, DPS at 2 / 5 / 10 min. Loop A is Stormstrike, two bolts, an idle second, a
