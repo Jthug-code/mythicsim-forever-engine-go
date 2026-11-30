@@ -311,3 +311,28 @@ func TestNov10MentalQuickness(t *testing.T) {
 	}
 	runMatrix(t, runs, out)
 }
+
+// TestNov10Capstones takes the cooldown capstones out, Lightning Mastery from the Elemental preset and Rage of the
+// Farseer from 8/36/7, to see how much of each spec's number rests on a cooldown a player may save for the boss. It
+// writes results.csv to $SPELLHANCE_NOV10_CAPSTONES_OUT.
+func TestNov10Capstones(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_NOV10_CAPSTONES_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_NOV10_CAPSTONES_OUT to run the comparison")
+	}
+	iterations := matrixIterations(t)
+	shaman.SetNov10Hotfix(true)
+	defer shaman.SetNov10Hotfix(false)
+	var runs []run
+	add := func(b build, gear, air string, main *proto.ItemSpec) {
+		for _, d := range []time.Duration{time.Minute, 2 * time.Minute, 5 * time.Minute, 10 * time.Minute} {
+			runs = append(runs, run{Build: b, Gear: gear, Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: air, MainHand: main})
+		}
+	}
+	add(eleGate5, foreverEleBisGear(), "", nil)
+	add(build{"Ele 32/0/19 gate 5, Lightning Mastery never used", "5505331000001350--553302001", eleGate5.APL, true}, foreverEleBisGear(), "", nil)
+	add(free8367, foreverBisGear(), "own", nil)
+	add(build{"8/36/7 free instants, Rage of the Farseer never used", "053-055032031005112250-050002", free8367.APL, false}, foreverBisGear(), "own", nil)
+	add(build{"29/22 Convection, bolts and shocks", talents2922Convection, "apls/caster_no_ss.apl.json", false}, foreverHybBisGear(), "own", jindosJudgement)
+	runMatrix(t, runs, out)
+}

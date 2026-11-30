@@ -320,6 +320,19 @@ Intellect into spell damage at 2/2. The caster-first 29/22, bolts and shocks, st
 
 - **Mental Quickness is worth 7-8%, and 2-4% more than Elemental Fury's fifth point with Lightning Mastery.**
 
+**Cooldown capstones saved for the boss** (`nov10-capstones-results.csv`, `TestNov10Capstones`): each spec with its
+capstone never pressed, full raid, DPS at 1 / 2 / 5 / 10 min:
+
+| Build | Capstone on cooldown | Never used |
+|---|---|---|
+| 8/36/7 (Rage of the Farseer) | 1068 / 997 / 987 / 982 | 985 / 955 / 956 / 951 |
+| Elemental 32/0/19 (Lightning Mastery) | 958 / 952 / 941 / 914 | 992 / 917 / 915 / 892 |
+| Caster-first 29/22 (no capstone) | 1091 / 1004 / 952 / 878 | the same |
+
+- Rage of the Farseer is worth 8% of a 1-minute fight and 3-4% of longer ones; Lightning Mastery 3-4% from 2 minutes.
+- Elemental's 1-minute row is higher without the talent: the preset's opener spends its first seconds on the
+  cooldown. That is the rotation's fault, not a reason to skip the talent.
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:
