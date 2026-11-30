@@ -230,6 +230,19 @@ Three targets, the Enhancement BiS set (Dark Edge of Insanity), full raid, DPS a
 - **Caster gear is worth far more than a caster weapon swap:** 29/22 in its own set is 15-20% ahead of any
   Enhancement-gear variant at 1 and 2 minutes.
 
+**Innervate and Power Infusion from the group** (`nov10-externals-results.csv`, `TestNov10Externals`). Neither buff
+level above includes them. 29/22, DPS at 2 / 5 / 10 min:
+
+| Rotation | Full raid | + Innervate and Power Infusion | Lighter | + Innervate and Power Infusion |
+|---|---|---|---|---|
+| Bolt-chain, Demolisher | 950 / 933 / 892 | 971 / 952 / 930 | 882 / 737 / 649 | 907 / 799 / 706 |
+| Loop A, staff | 950 / 933 / 883 | 973 / 954 / 924 | 873 / 714 / 625 | 913 / 782 / 688 |
+| Loop B, staff | 997 / 932 / 867 | 1021 / 997 / 927 | 875 / 705 / 610 | 953 / 762 / 665 |
+
+- **Innervate is worth 5-7% in a 5-minute fight with lighter buffs** and almost nothing where mana already lasts.
+  It makes loop B the best rotation at 5 minutes in a full raid (977 alone, 997 with Power Infusion).
+- **Power Infusion is worth about 2%** to every rotation.
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:

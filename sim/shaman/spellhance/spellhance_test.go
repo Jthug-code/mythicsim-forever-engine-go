@@ -124,6 +124,8 @@ type run struct {
 	MainHand *proto.ItemSpec
 	// SwapMH and SwapOH are the weapons the rotation's item swap puts on (Swap1). Both hold Windfury Weapon.
 	SwapMH, SwapOH *proto.ItemSpec
+	// Innervates and Power Infusions other players spend on the shaman.
+	Innervates, PowerInfusions int32
 }
 
 func (r run) request() *proto.RaidSimRequest {
@@ -234,6 +236,8 @@ func (r run) request() *proto.RaidSimRequest {
 	if fullBuffs() {
 		partyBuffs, raidBuffs, debuffs = applyFullBuffs(b, player)
 	}
+	player.Buffs.Innervates += r.Innervates
+	player.Buffs.PowerInfusions += r.PowerInfusions
 	if r.Bonus != (stats.Stats{}) {
 		bonus := r.Bonus
 		if player.BonusStats != nil {

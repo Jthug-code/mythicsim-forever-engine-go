@@ -88,3 +88,33 @@ func TestNov10Swap(t *testing.T) {
 		runMatrix(t, runs, filepath.Join(out, fmt.Sprint(targets)))
 	}
 }
+
+// TestNov10Externals asks what an Innervate and a Power Infusion from the group do to 29/22's rotations: bolt-chain
+// on the BiS set as it is, and loops A and B with a caster staff. It writes results.csv to
+// $SPELLHANCE_NOV10_EXTERNALS_OUT; SPELLHANCE_BUFFS=full picks the full raid buffs.
+func TestNov10Externals(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_NOV10_EXTERNALS_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_NOV10_EXTERNALS_OUT to run the comparison")
+	}
+	iterations := matrixIterations(t)
+	shaman.SetNov10Hotfix(true)
+	defer shaman.SetNov10Hotfix(false)
+	talents := weave2922AK.Talents
+	var runs []run
+	for _, ext := range []struct {
+		name          string
+		innervate, pi int32
+	}{{"no externals", 0, 0}, {"Innervate", 1, 0}, {"Power Infusion", 0, 1}, {"Innervate + Power Infusion", 1, 1}} {
+		for _, row := range []struct {
+			name, apl string
+			main      *proto.ItemSpec
+		}{{"bolt-chain, Demolisher", "chain", nil}, {"loop A, staff", "ss_loop_a", jindosJudgement}, {"loop B, staff", "ss_loop_b", jindosJudgement}} {
+			for _, d := range []time.Duration{2 * time.Minute, 5 * time.Minute, 10 * time.Minute} {
+				runs = append(runs, run{Build: build{"29/22 " + row.name + " [" + ext.name + "]", talents, "apls/" + row.apl + ".apl.json", false}, Gear: foreverHybBisGear(),
+					Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: "own", MainHand: row.main, Innervates: ext.innervate, PowerInfusions: ext.pi})
+			}
+		}
+	}
+	runMatrix(t, runs, out)
+}
