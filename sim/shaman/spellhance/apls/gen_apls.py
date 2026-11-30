@@ -322,6 +322,26 @@ def boss_adds(stormstrike, fire_nova, hold=False):
         {"action": {"castSpell": spell(fire)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
 
 
+REVELATION = {"auraIsActive": {"auraId": {"spellId": 1323418}}}
+
+
+def revelation_combo(aoe, hold):
+    """Enchant Weapon - Revelation (the next direct spell crits) kept for Chain Lightning, after Stormstrike when
+    that is ready. hold: how long a bolt waits for Chain Lightning's cooldown while Revelation is up; "0s" spends it
+    on whatever is next. On one target Chain Lightning is cast only under Revelation or Clearcasting.
+    """
+    holding = and_(REVELATION, cmp("OpLe", ready_in(CL), const(hold)))
+    priority = [{"action": {"autocastOtherCooldowns": {}}}] + totems(SEARING)
+    priority.append(cast(SS))
+    priority.append(cast(CL) if aoe else cast(CL, or_(REVELATION, CLEARCASTING)))
+    priority.append(cast(FS, not_({"dotIsActive": spell(FS)})))
+    priority.append(cast(LB, not_(holding)))
+    return {"type": "TypeAPL", "prepullActions": [
+        {"action": {"castSpell": spell(SOE)}, "doAtValue": const("-4.5s")},
+        {"action": {"castSpell": spell(GOA)}, "doAtValue": const("-3s")},
+        {"action": {"castSpell": spell(SEARING)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
+
+
 def melee_cl(swap, maelstrom=True):
     """Melee with every instant on a free GCD (Magma Totem, Fire Nova), and Chain Lightning hard cast on cooldown.
 
@@ -389,6 +409,11 @@ for name, apl in {
     "adds_ss_first_nova": boss_adds("first", True),
     "adds_cast_nova": boss_adds("", True),
     "adds_ss_nova": boss_adds("cd", True),
+    "rev_adds_hold0": revelation_combo(True, "0s"),
+    "rev_adds_hold2": revelation_combo(True, "2s"),
+    "rev_adds_hold4": revelation_combo(True, "4s"),
+    "rev_one_hold0": revelation_combo(False, "0s"),
+    "rev_one_hold4": revelation_combo(False, "4s"),
     "caster_no_ss": caster_no_ss(),
     "caster_no_ss_no_es": caster_no_ss(False),
     "ss_loop_a": ss_loop(True, False),

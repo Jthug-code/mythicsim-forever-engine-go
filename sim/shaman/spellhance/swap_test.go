@@ -336,3 +336,51 @@ func TestNov10Capstones(t *testing.T) {
 	add(build{"29/22 Convection, bolts and shocks", talents2922Convection, "apls/caster_no_ss.apl.json", false}, foreverHybBisGear(), "own", jindosJudgement)
 	runMatrix(t, runs, out)
 }
+
+// TestNov10Revelation puts Enchant Weapon - Revelation (8217) on the caster-first 29/22's staff in place of the BiS
+// set's caster enchant (8211), and asks whether the buff should be kept for a Stormstrike into Chain Lightning. It
+// writes 1/, 2/ and 3/ under $SPELLHANCE_NOV10_REVELATION_OUT.
+func TestNov10Revelation(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_NOV10_REVELATION_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_NOV10_REVELATION_OUT to run the comparison")
+	}
+	iterations := matrixIterations(t)
+	shaman.SetNov10Hotfix(true)
+	defer shaman.SetNov10Hotfix(false)
+	plain := jindosJudgement
+	revelation := &proto.ItemSpec{Id: jindosJudgement.Id, Enchant: 8217}
+	for _, targets := range []int{1, 2, 3} {
+		rows := []struct {
+			name, apl string
+			staff     *proto.ItemSpec
+		}{
+			{"caster enchant: Chain Lightning, Stormstrike, bolts", "adds_ss", plain},
+			{"Revelation: Chain Lightning, Stormstrike, bolts, spent on whatever is next", "adds_ss", revelation},
+			{"Revelation: bolts never take it while Chain Lightning is ready", "rev_adds_hold0", revelation},
+			{"Revelation: bolts wait up to 2 s for Chain Lightning", "rev_adds_hold2", revelation},
+			{"Revelation: bolts wait up to 4 s for Chain Lightning", "rev_adds_hold4", revelation},
+		}
+		if targets == 1 {
+			rows = []struct {
+				name, apl string
+				staff     *proto.ItemSpec
+			}{
+				{"caster enchant: bolts and shocks, no Stormstrike", "caster_no_ss", plain},
+				{"Revelation: bolts and shocks, no Stormstrike", "caster_no_ss", revelation},
+				{"caster enchant: Clearcasting combo", "cc_combo", plain},
+				{"Revelation: Clearcasting combo, Revelation spent on whatever is next", "cc_combo", revelation},
+				{"Revelation: Stormstrike on cooldown, Chain Lightning under Revelation or Clearcasting", "rev_one_hold0", revelation},
+				{"Revelation: the same, bolts wait up to 4 s for Chain Lightning", "rev_one_hold4", revelation},
+			}
+		}
+		var runs []run
+		for _, row := range rows {
+			for _, d := range []time.Duration{2 * time.Minute, 5 * time.Minute, 10 * time.Minute} {
+				runs = append(runs, run{Build: build{row.name, talents2922Convection, "apls/" + row.apl + ".apl.json", false}, Gear: foreverHybBisGear(),
+					Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: "own", Targets: targets, MainHand: row.staff})
+			}
+		}
+		runMatrix(t, runs, filepath.Join(out, fmt.Sprint(targets)))
+	}
+}

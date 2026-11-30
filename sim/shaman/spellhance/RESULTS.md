@@ -333,6 +333,14 @@ capstone never pressed, full raid, DPS at 1 / 2 / 5 / 10 min:
 - Elemental's 1-minute row is higher without the talent: the preset's opener spends its first seconds on the
   cooldown. That is the rotation's fault, not a reason to skip the talent.
 
+**Enchant Weapon - Revelation** (`nov10-revelation-results.csv`, `TestNov10Revelation`) on the caster-first 29/22's
+staff in place of Mighty Spell Power (+55). Full raid, DPS at 2 / 5 / 10 min: bolts and shocks 991 / 938 / 866 against
+1004 / 952 / 878; with two adds 1227 / 1104 / 996 against 1232 / 1110 / 1002. At this set's crit it is about 1% behind.
+
+The "keep it for Chain Lightning" rotations (`rev_*`) change nothing, and that is the finding: a bolt's hit lands
+while the next bolt is already casting, and that cast takes the buff as it completes. Keeping it for another spell
+means stopping the cast in progress, which the rotation engine cannot do, so that play is not simmed.
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:
