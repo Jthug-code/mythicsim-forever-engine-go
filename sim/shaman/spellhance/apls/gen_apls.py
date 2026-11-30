@@ -167,6 +167,101 @@ def build(variant, hard_casts=True, maelstrom=False, lava_burst=False, chain_lig
     }
 
 
+
+WF_TOTEM = 10614
+SWAP1 = {"activeItemSwapSet": {"swapSet": "Swap1"}}
+ON_MAIN = not_(SWAP1)
+
+
+def swap_to(which, condition):
+    return {"action": {"itemSwap": {"swapSet": which}, "condition": condition}}
+
+
+def ready_in(sid):
+    return {"spellTimeToReady": spell(sid)}
+
+
+# A GCD that started this instant: the swap goes in at its first moment, so it never lengthens it.
+GCD_JUST_STARTED = cmp("OpGe", {"gcdTimeToReady": {}}, const("1.3s"))
+ONE_GCD = const("1.5s")
+
+
+def totems(fire, extra=None):
+    out = []
+    for sid, kind in ((SOE, "Earth"), (GOA, "Air"), (fire, "Fire")):
+        down = cmp("OpLe", {"totemRemainingTime": {"totemType": kind}}, const("0s"))
+        out.append(cast(sid, down if extra is None else and_(down, extra)))
+    return out
+
+
+def ss_loop(wait_for_cooldown, swap):
+    """Stormstrike on a fixed loop of bolts, with a shock as the last GCD before it.
+
+    wait_for_cooldown: loop A, which idles so Stormstrike goes exactly on cooldown (two bolts, 8 s). Otherwise
+    loop B, which fits a third bolt and lets Stormstrike slip a second (9 s).
+    swap: Main is the caster weapon and Swap1 the two-hander. The swap to Swap1 rides the shock's GCD and the
+    swap back rides Stormstrike's, so neither costs a GCD of its own.
+    """
+    ss_soon = cmp("OpLe", ready_in(SS), ONE_GCD)
+    priority = [{"action": {"autocastOtherCooldowns": {}}}]
+    if swap:
+        # Stormstrike within a GCD and a bit: a hasted GCD (1.46 s) is shorter than the 1.5 s the cover waits for.
+        priority.append(swap_to("Swap1", and_(ON_MAIN, GCD_JUST_STARTED, cmp("OpLe", ready_in(SS), const("1.7s")))))
+        priority.append(cast(SS, SWAP1))
+        priority.append(swap_to("Main", and_(SWAP1, cmp("OpGt", ready_in(SS), const("2s")))))
+    else:
+        priority.append(cast(SS))
+    keep = ON_MAIN if swap else None
+    priority += totems(SEARING, and_(not_(ss_soon), keep) if keep is not None else not_(ss_soon))
+    # The cover: one shock in the GCD before Stormstrike. Flame Shock when it has fallen off, Earth Shock otherwise.
+    cover = and_(ss_soon, keep) if keep is not None else ss_soon
+    priority.append(cast(FS, and_(cover, not_({"dotIsActive": spell(FS)}))))
+    priority.append(cast(ES, cover))
+    room = math("OpAdd", {"spellCastTime": spell(LB)}, ONE_GCD) if wait_for_cooldown else ONE_GCD
+    bolt = cmp("OpGe" if wait_for_cooldown else "OpGt", ready_in(SS), room)
+    priority.append(cast(LB, and_(bolt, keep) if keep is not None else bolt))
+    # Loop A's idle second needs no action: with nothing ready the rotation looks again after the reaction time.
+    return {"type": "TypeAPL", "prepullActions": [
+        {"action": {"castSpell": spell(SOE)}, "doAtValue": const("-4.5s")},
+        {"action": {"castSpell": spell(GOA)}, "doAtValue": const("-3s")},
+        {"action": {"castSpell": spell(SEARING)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
+
+
+def melee_cl(swap, maelstrom=True):
+    """Melee with every instant on a free GCD (Magma Totem, Fire Nova), and Chain Lightning hard cast on cooldown.
+
+    swap: Main is the two-hander and Swap1 the caster weapons. The swap to Swap1 rides the instant before Chain
+    Lightning; the swap back rides the first instant after it lands, and Stormstrike waits for the two-hander.
+    """
+    priority = [{"action": {"autocastOtherCooldowns": {}}}]
+    main = ON_MAIN if swap else None
+
+    def on_main(condition=None):
+        if main is None:
+            return condition
+        return main if condition is None else and_(main, condition)
+
+    if swap:
+        priority.append(swap_to("Swap1", and_(ON_MAIN, GCD_JUST_STARTED, cmp("OpLe", ready_in(CL), const("1.7s")))))
+        priority.append(cast(CL, SWAP1))
+        # After the cast has landed (its cooldown is then at most its own length), under the next instant's GCD.
+        landed = and_(cmp("OpGt", ready_in(CL), const("2s")), cmp("OpLe", ready_in(CL), const("6s")))
+        priority.append(swap_to("Main", and_(SWAP1, GCD_JUST_STARTED, landed)))
+    else:
+        priority.append(cast(CL))
+    priority += totems(MAGMA)
+    if maelstrom:
+        priority.append(cast(LB, cmp("OpGe", {"auraNumStacks": {"auraId": {"spellId": MAELSTROM}}}, const(5))))
+    priority.append(cast(SS, on_main()))
+    priority.append(cast(FIRE_NOVA))
+    priority.append(cast(FS, not_({"dotIsActive": spell(FS)})))
+    priority.append(cast(ES))
+    return {"type": "TypeAPL", "prepullActions": [
+        {"action": {"castSpell": spell(SOE)}, "doAtValue": const("-4.5s")},
+        {"action": {"castSpell": spell(GOA)}, "doAtValue": const("-3s")},
+        {"action": {"castSpell": spell(MAGMA)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
+
+
 os.makedirs(OUT, exist_ok=True)
 for name, apl in {
     "weave": build("weave"),
@@ -183,6 +278,12 @@ for name, apl in {
     "chain_no_es": build("chain", earth_shock=False),
     "chain_no_fs": build("chain", flame_shock=False),
     "chain_no_shocks": build("chain", flame_shock=False, earth_shock=False),
+    "ss_loop_a": ss_loop(True, False),
+    "ss_loop_b": ss_loop(False, False),
+    "ss_loop_a_swap": ss_loop(True, True),
+    "ss_loop_b_swap": ss_loop(False, True),
+    "melee_cl_aoe": melee_cl(False),
+    "melee_cl_aoe_swap": melee_cl(True),
     "melee_free": build("weave", hard_casts=False, maelstrom=True, free_instants=True),
     "melee_free_aoe": build("weave", hard_casts=False, maelstrom=True, free_instants=True, aoe=True),
     "melee_maelstrom_aoe": build("weave", hard_casts=False, maelstrom=True, aoe=True),

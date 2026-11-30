@@ -187,6 +187,48 @@ at 35%, 15 stacks, 3.0 bolts possible, 2.8 cast.
 - **Earth Shock is worth 3-7% with full raid buffs.** With lighter buffs it is worth 7% in a 2-minute fight on the BiS
   set and nothing after that: from 5 minutes, and on launch gear at any length, the mana does as much as bolts.
 
+**Weapon swaps under the hotfix** (`nov10-swap-*.csv`, `TestNov10Swap`, 5,000 iterations). A swap that rides the
+first instant of a running GCD costs no GCD. The engine restarts the swing at a swap, as measured for a Warrior; the
+"leaves the swing" rows turn that off (`core.ItemSwapRestartsSwing`), since it is not checked for a Shaman.
+
+One target, 29/22 on its BiS armour with Jin'do's Judgement (94 spell power) as the caster staff and Dark Edge of
+Insanity as the two-hander, full raid, DPS at 2 / 5 / 10 min. Loop A is Stormstrike, two bolts, an idle second, a
+shock (8 s). Loop B is Stormstrike, three bolts, a shock (about 8.8 s). The shock is the GCD the swap rides.
+
+| Rotation | Swap restarts the swing | Swap leaves the swing |
+|---|---|---|
+| Bolt-chain, the BiS set's own weapon (Demolisher) | 950 / 933 / 892 | same |
+| Bolt-chain, staff only | 904 / 892 / 874 | same |
+| Loop A, staff only | 950 / 933 / 883 | same |
+| Loop B, staff only | 997 / 932 / 867 | same |
+| Loop A, two-hander for Stormstrike | 865 / 842 / 793 | 929 / 922 / 905 |
+| Loop B, two-hander for Stormstrike | 966 / 893 / 828 | 1016 / 954 / 894 |
+
+- **With a staff, the fixed loops beat bolt-chain by 5-10% up to 5 minutes.** Loop B runs out of mana (37 s of a
+  5-minute fight); loop A does not. With lighter buffs bolt-chain on the Demolisher is still best (882 / 737 / 649).
+- **Swapping to a two-hander for Stormstrike loses 3-10% if the swap restarts the swing, and gains about 2% if it
+  does not** (loop B, 1016 / 954 / 894 against 997 / 932 / 867).
+
+Three targets, the Enhancement BiS set (Dark Edge of Insanity), full raid, DPS at 1 / 2 / 5 min:
+
+| Build and rotation | Swap restarts the swing | Swap leaves the swing |
+|---|---|---|
+| 29/22 melee, Magma Totem + Fire Nova | 1285 / 1262 / 1193 | same |
+| 29/22 + Chain Lightning on the two-hander | 1390 / 1313 / 1143 | same |
+| 29/22 + Chain Lightning, swap to a caster one-hand and off-hand | 1329 / 1287 / 1121 | 1366 / 1339 / 1166 |
+| 29/22 + Chain Lightning, swap to a caster staff | 1284 / 1240 / 1075 | 1333 / 1303 / 1127 |
+| 8/36/7 melee, Magma Totem + Fire Nova | 1312 / 1226 / 1223 | same |
+| 8/36/7 + Chain Lightning on the two-hander | 1226 / 1172 / 1118 | same |
+| 8/36/7 + Chain Lightning, swap to a caster one-hand and off-hand | 1195 / 1149 / 1076 | 1254 / 1206 / 1123 |
+| 29/22 weave with Chain Lightning, its own BiS set | 1629 / 1535 / 1248 | same |
+
+- **8/36/7 should not hard cast Chain Lightning at all:** it loses 4-9% to the cast, swap or no swap.
+- **29/22 in Enhancement gear gains 4-8% from Chain Lightning in fights up to 2 minutes, on the two-hander.** Swapping
+  to caster weapons for it is 2-8% worse than not swapping if the swap restarts the swing, and within 2% either way
+  if it does not: the swap choreography costs two Chain Lightning casts a minute (6.5 to 4.4).
+- **Caster gear is worth far more than a caster weapon swap:** 29/22 in its own set is 15-20% ahead of any
+  Enhancement-gear variant at 1 and 2 minutes.
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:

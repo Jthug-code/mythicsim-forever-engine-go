@@ -1,0 +1,90 @@
+package spellhance
+
+import (
+	"fmt"
+	"os"
+	"path/filepath"
+	"testing"
+	"time"
+
+	"github.com/wowsims/forever/sim/core"
+	"github.com/wowsims/forever/sim/core/proto"
+	"github.com/wowsims/forever/sim/shaman"
+)
+
+// Weapons for the swap runs, from the engine's item data. The caster ones carry the caster enchant the 29/22 BiS set
+// uses (8211), the two-handers Crusader (1900).
+var (
+	ironbarkStaff   = &proto.ItemSpec{Id: 20069, Enchant: 8211} // 3.4 speed, 88 spell power, 15 Int, 28 crit
+	jindosJudgement = &proto.ItemSpec{Id: 19884, Enchant: 8211} // 3.3 speed, 94 spell power, 20 hit, 14 mana per 5
+	arcaniteReaper  = &proto.ItemSpec{Id: 12784, Enchant: 1900} // 3.8 speed, 53.8 DPS, 62 attack power
+	darkEdge        = &proto.ItemSpec{Id: 21134, Enchant: 1900} // 3.5 speed, 86.6 DPS, 35 Str: the Enhancement BiS weapon
+	edwardsHand     = &proto.ItemSpec{Id: 2243, Enchant: 8211}  // one-hand mace, 90 spell power, 13 Int
+	therazanesTouch = &proto.ItemSpec{Id: 19315}                // off hand, 31 spell power
+)
+
+// TestNov10Swap is the weapon-swap question under the hotfix.
+//
+// One target: 29/22 on its BiS set with a caster staff, the current rotation (bolt-chain) against a fixed
+// Stormstrike loop, with and without a two-hander swapped in for Stormstrike (apls/ss_loop_*). Loop A keeps
+// Stormstrike on cooldown and idles a second; loop B fits a third bolt and lets it slip a second.
+//
+// Three targets: 29/22 and 8/36/7 in the Enhancement BiS set, melee with Magma Totem and Fire Nova, then with
+// Chain Lightning hard cast on cooldown, then with caster weapons swapped in for that cast (apls/melee_cl_aoe*).
+//
+// It writes 1/ and 3/ under $SPELLHANCE_NOV10_SWAP_OUT; SPELLHANCE_BUFFS=full picks the full raid buffs.
+func TestNov10Swap(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_NOV10_SWAP_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_NOV10_SWAP_OUT to run the comparison")
+	}
+	iterations := matrixIterations(t)
+	shaman.SetNov10Hotfix(true)
+	defer shaman.SetNov10Hotfix(false)
+	// SPELLHANCE_SWAP_KEEPS_SWING=1 reruns it with a swap leaving the swing timer alone.
+	if os.Getenv("SPELLHANCE_SWAP_KEEPS_SWING") != "" {
+		core.ItemSwapRestartsSwing = false
+		defer func() { core.ItemSwapRestartsSwing = true }()
+	}
+	talents := weave2922AK.Talents
+	var runs []run
+	add := func(label, tal, apl, gear string, main, swapMH, swapOH *proto.ItemSpec, targets int, ds []time.Duration) {
+		for _, d := range ds {
+			runs = append(runs, run{Build: build{label, tal, "apls/" + apl + ".apl.json", false}, Gear: gear, Duration: d, ReactionMs: 150,
+				Iterations: iterations, Seed: 7, Air: "own", Targets: targets, MainHand: main, SwapMH: swapMH, SwapOH: swapOH})
+		}
+	}
+	long := []time.Duration{2 * time.Minute, 5 * time.Minute, 10 * time.Minute}
+	add("29/22 bolt-chain, BiS set as it is (Demolisher)", talents, "chain", foreverHybBisGear(), nil, nil, nil, 1, long)
+	add("29/22 loop B, Demolisher, no swap", talents, "ss_loop_b", foreverHybBisGear(), nil, nil, nil, 1, long)
+	for _, pair := range []struct {
+		name          string
+		staff, twoH   *proto.ItemSpec
+		staffN, twoHN string
+	}{
+		{"pre-raid", ironbarkStaff, arcaniteReaper, "Ironbark Staff", "Arcanite Reaper"},
+		{"raid", jindosJudgement, darkEdge, "Jin'do's Judgement", "Dark Edge of Insanity"},
+	} {
+		tag := " [" + pair.staffN + " / " + pair.twoHN + "]"
+		add("29/22 bolt-chain, staff only"+tag, talents, "chain", foreverHybBisGear(), pair.staff, nil, nil, 1, long)
+		add("29/22 bolt-chain, two-hander only"+tag, talents, "chain", foreverHybBisGear(), pair.twoH, nil, nil, 1, long)
+		add("29/22 loop A, staff only"+tag, talents, "ss_loop_a", foreverHybBisGear(), pair.staff, nil, nil, 1, long)
+		add("29/22 loop B, staff only"+tag, talents, "ss_loop_b", foreverHybBisGear(), pair.staff, nil, nil, 1, long)
+		add("29/22 loop A, swap for Stormstrike"+tag, talents, "ss_loop_a_swap", foreverHybBisGear(), pair.staff, pair.twoH, nil, 1, long)
+		add("29/22 loop B, swap for Stormstrike"+tag, talents, "ss_loop_b_swap", foreverHybBisGear(), pair.staff, pair.twoH, nil, 1, long)
+	}
+	runMatrix(t, runs, filepath.Join(out, "1"))
+
+	for _, targets := range []int{2, 3, 5} {
+		runs = nil
+		short := []time.Duration{time.Minute, 2 * time.Minute, 5 * time.Minute}
+		for _, b := range []struct{ name, tal string }{{"29/22", talents}, {"8/36/7", talents8367}} {
+			add(b.name+" melee, Magma + Fire Nova, no Chain Lightning", b.tal, "melee_free_aoe", foreverBisGear(), nil, nil, nil, targets, short)
+			add(b.name+" melee + Chain Lightning on the two-hander", b.tal, "melee_cl_aoe", foreverBisGear(), nil, nil, nil, targets, short)
+			add(b.name+" melee + Chain Lightning, swap to a caster staff", b.tal, "melee_cl_aoe_swap", foreverBisGear(), nil, jindosJudgement, nil, targets, short)
+			add(b.name+" melee + Chain Lightning, swap to caster one-hand and off-hand", b.tal, "melee_cl_aoe_swap", foreverBisGear(), nil, edwardsHand, therazanesTouch, targets, short)
+		}
+		add("29/22 weave Chain Lightning in its own BiS set", talents, "weave_cl_aoe", foreverHybBisGear(), nil, nil, nil, targets, short)
+		runMatrix(t, runs, filepath.Join(out, fmt.Sprint(targets)))
+	}
+}

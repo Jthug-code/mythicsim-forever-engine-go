@@ -348,6 +348,11 @@ func (swap *ItemSwap) EligibleSlotsForGem(effectID int32) []proto.ItemSlot {
 	return eligibleSlots
 }
 
+// ItemSwapRestartsSwing: a weapon swap in combat restarts both swings a full swing later, as Bae checked in game
+// for a Warrior (MythicSim Discord #warrior, 23 October 2026). False leaves the running swing alone, to price that
+// rule where it has not been checked (a Shaman).
+var ItemSwapRestartsSwing = true
+
 func (swap *ItemSwap) SwapItems(sim *Simulation, swapSet proto.APLActionItemSwap_SwapSet, isReset bool) {
 	if !swap.IsEnabled() || (!swap.IsValidSwap(swapSet) && !isReset) {
 		return
@@ -387,8 +392,10 @@ func (swap *ItemSwap) SwapItems(sim *Simulation, swapSet proto.APLActionItemSwap
 	character.AddDynamicEquipStats(sim, statsToSwap)
 
 	if !isPrepull && !isReset && weaponSlotSwapped {
-		character.AutoAttacks.StopMeleeUntil(sim, sim.CurrentTime)
-		character.AutoAttacks.StopRangedUntil(sim, sim.CurrentTime)
+		if ItemSwapRestartsSwing {
+			character.AutoAttacks.StopMeleeUntil(sim, sim.CurrentTime)
+			character.AutoAttacks.StopRangedUntil(sim, sim.CurrentTime)
+		}
 		character.ExtendGCDUntil(sim, max(character.NextGCDAt(), sim.CurrentTime+GCDDefault))
 	}
 
