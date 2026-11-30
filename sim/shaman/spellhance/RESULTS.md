@@ -341,6 +341,22 @@ The "keep it for Chain Lightning" rotations (`rev_*`) change nothing, and that i
 while the next bolt is already casting, and that cast takes the buff as it completes. Keeping it for another spell
 means stopping the cast in progress, which the rotation engine cannot do, so that play is not simmed.
 
+**Stat weights for the caster-first 29/22** (`nov10-weights-caster-results.csv`, `TestNov10WeightsCaster`, 10,000
+iterations; each row's build label names the rotation, the stat and the bump). Bolts and shocks on a staff, 5
+minutes, as a multiple of a point of spell power:
+
+| Stat | Full raid | Lighter |
+|---|---|---|
+| Spell Piercing | 4.65 | 4.75 |
+| Hit rating | 2.0 | 1.8 |
+| Mana per 5 | 1.7 | 2.1 |
+| Intellect | 1.2 (0.6 at 2 minutes, 1.0 at 10) | 1.33 |
+| Spell power | 1.0 | 1.0 |
+| Crit rating | 0.86 | 1.0 |
+| Haste rating | 0.8 | 0.4 |
+| Strength | 0.04 | 0.18 |
+| Attack power | 0.02 | 0.09 |
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:
