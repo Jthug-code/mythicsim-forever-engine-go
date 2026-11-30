@@ -289,6 +289,22 @@ caster-first 29/22 on one target with a staff, full raid, DPS at 2 / 5 / 10 min:
 - On three targets Chain Lightning on cooldown beats waiting for Stormstrike first (1697 / 1519 / 1201 against
   1636 / 1453 / 1155 at 1 / 2 / 5 min).
 
+**A boss with adds** (`nov10-boss-adds-results.csv`, `TestNov10BossAdds`): the caster-first 29/22 with a staff, Chain
+Lightning on cooldown and bolts, full raid, DPS at 2 / 5 / 10 min:
+
+| Rotation | Boss and one add | Boss and two adds |
+|---|---|---|
+| No Stormstrike | 1131 / 977 / 880 | 1254 / 1091 / 976 |
+| Stormstrike on cooldown | 1108 / 992 / 902 | 1232 / 1110 / 1002 |
+| Chain Lightning held for Stormstrike | 1093 / 973 / 886 | 1214 / 1084 / 975 |
+| Fire Nova and Magma Totem, no Stormstrike | 1173 / 951 / 853 | 1457 / 1144 / 1007 |
+| Fire Nova and Magma Totem, Stormstrike on cooldown | 1214 / 992 / 894 | 1519 / 1201 / 1060 |
+
+- **Stormstrike on cooldown is 2% behind at 2 minutes and 2-3% ahead from 5 minutes** with the adds out of melee
+  range, and 3-5% ahead at every length when Fire Nova and Magma Totem reach them.
+- **Holding Chain Lightning for Stormstrike is 1-2% worse than casting it on cooldown.**
+- With lighter buffs Stormstrike is level or 2-3% behind: both run out of mana.
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:

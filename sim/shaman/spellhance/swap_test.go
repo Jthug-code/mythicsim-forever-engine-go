@@ -251,3 +251,33 @@ func TestNov10StormstrikeChain(t *testing.T) {
 		runMatrix(t, runs, filepath.Join(out, fmt.Sprint(targets)))
 	}
 }
+
+// TestNov10BossAdds is a boss with one or two adds for the caster-first 29/22: Chain Lightning on cooldown and bolts,
+// with and without Stormstrike, with Chain Lightning held for Stormstrike, and with Fire Nova and Magma Totem for adds
+// in melee range. It writes 2/ and 3/ under $SPELLHANCE_NOV10_ADDS_OUT.
+func TestNov10BossAdds(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_NOV10_ADDS_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_NOV10_ADDS_OUT to run the comparison")
+	}
+	iterations := matrixIterations(t)
+	shaman.SetNov10Hotfix(true)
+	defer shaman.SetNov10Hotfix(false)
+	for _, targets := range []int{2, 3} {
+		var runs []run
+		for _, ext := range []struct {
+			name string
+			n    int32
+		}{{"no externals", 0}, {"Innervate + Power Infusion", 1}} {
+			for _, rot := range [][2]string{{"Chain Lightning and bolts, no Stormstrike", "adds_cast"}, {"Chain Lightning, Stormstrike on cooldown, bolts", "adds_ss"},
+				{"Stormstrike, then Chain Lightning, bolts", "adds_ss_first"}, {"Fire Nova + Magma: Chain Lightning and bolts, no Stormstrike", "adds_cast_nova"},
+				{"Fire Nova + Magma: Chain Lightning, Stormstrike on cooldown, bolts", "adds_ss_nova"}} {
+				for _, d := range []time.Duration{2 * time.Minute, 5 * time.Minute, 10 * time.Minute} {
+					runs = append(runs, run{Build: build{rot[0] + " [" + ext.name + "]", talents2922Convection, "apls/" + rot[1] + ".apl.json", false}, Gear: foreverHybBisGear(),
+						Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: "own", Targets: targets, MainHand: jindosJudgement, Innervates: ext.n, PowerInfusions: ext.n})
+				}
+			}
+		}
+		runMatrix(t, runs, filepath.Join(out, fmt.Sprint(targets)))
+	}
+}

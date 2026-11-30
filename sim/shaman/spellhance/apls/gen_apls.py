@@ -296,6 +296,29 @@ def clearcast_combo(earth_shock, ss_on_cooldown):
         {"action": {"castSpell": spell(SEARING)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
 
 
+def boss_adds(stormstrike, fire_nova):
+    """A boss with adds: Chain Lightning on cooldown, Flame Shock kept up on the boss, bolts to fill.
+
+    stormstrike: "" for none, "cd" for on cooldown after Chain Lightning, "first" for Chain Lightning only as the
+    cast after a Stormstrike. fire_nova adds Fire Nova and Magma Totem, for adds that stand in melee range.
+    """
+    fire = MAGMA if fire_nova else SEARING
+    priority = [{"action": {"autocastOtherCooldowns": {}}}] + totems(fire)
+    if stormstrike == "first":
+        priority += [cast(SS), cast(CL, cmp("OpGt", ready_in(SS), const("6s")))]
+    else:
+        priority.append(cast(CL))
+        if stormstrike == "cd":
+            priority.append(cast(SS))
+    if fire_nova:
+        priority.append(cast(FIRE_NOVA))
+    priority += [cast(FS, not_({"dotIsActive": spell(FS)})), cast(LB)]
+    return {"type": "TypeAPL", "prepullActions": [
+        {"action": {"castSpell": spell(SOE)}, "doAtValue": const("-4.5s")},
+        {"action": {"castSpell": spell(GOA)}, "doAtValue": const("-3s")},
+        {"action": {"castSpell": spell(fire)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
+
+
 def melee_cl(swap, maelstrom=True):
     """Melee with every instant on a free GCD (Magma Totem, Fire Nova), and Chain Lightning hard cast on cooldown.
 
@@ -355,6 +378,11 @@ for name, apl in {
     "cc_combo": clearcast_combo(False, False),
     "cc_combo_es": clearcast_combo(True, False),
     "cc_combo_ss_cd": clearcast_combo(True, True),
+    "adds_cast": boss_adds("", False),
+    "adds_ss": boss_adds("cd", False),
+    "adds_ss_first": boss_adds("first", False),
+    "adds_cast_nova": boss_adds("", True),
+    "adds_ss_nova": boss_adds("cd", True),
     "caster_no_ss": caster_no_ss(),
     "caster_no_ss_no_es": caster_no_ss(False),
     "ss_loop_a": ss_loop(True, False),
