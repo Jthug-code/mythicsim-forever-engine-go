@@ -270,7 +270,10 @@ func TestNov10BossAdds(t *testing.T) {
 			n    int32
 		}{{"no externals", 0}, {"Innervate + Power Infusion", 1}} {
 			for _, rot := range [][2]string{{"Chain Lightning and bolts, no Stormstrike", "adds_cast"}, {"Chain Lightning, Stormstrike on cooldown, bolts", "adds_ss"},
-				{"Stormstrike, then Chain Lightning, bolts", "adds_ss_first"}, {"Fire Nova + Magma: Chain Lightning and bolts, no Stormstrike", "adds_cast_nova"},
+				{"Stormstrike, then Chain Lightning, bolts", "adds_ss_first"}, {"Stormstrike, then Chain Lightning, bolts, pair every 8 s", "adds_ss_first_hold"},
+				{"Fire Nova + Magma: Stormstrike, then Chain Lightning, bolts", "adds_ss_first_nova"},
+				{"Fire Nova + Magma: Stormstrike, then Chain Lightning, bolts, pair every 8 s", "adds_ss_first_hold_nova"},
+				{"Fire Nova + Magma: Chain Lightning and bolts, no Stormstrike", "adds_cast_nova"},
 				{"Fire Nova + Magma: Chain Lightning, Stormstrike on cooldown, bolts", "adds_ss_nova"}} {
 				for _, d := range []time.Duration{2 * time.Minute, 5 * time.Minute, 10 * time.Minute} {
 					runs = append(runs, run{Build: build{rot[0] + " [" + ext.name + "]", talents2922Convection, "apls/" + rot[1] + ".apl.json", false}, Gear: foreverHybBisGear(),

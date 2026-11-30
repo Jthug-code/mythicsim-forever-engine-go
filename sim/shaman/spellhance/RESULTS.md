@@ -304,6 +304,10 @@ Lightning on cooldown and bolts, full raid, DPS at 2 / 5 / 10 min:
   range, and 3-5% ahead at every length when Fire Nova and Magma Totem reach them.
 - **Holding Chain Lightning for Stormstrike is 1-2% worse than casting it on cooldown.**
 - With lighter buffs Stormstrike is level or 2-3% behind: both run out of mana.
+- **The pair lines up every 8 s** (Stormstrike's 8 s; Chain Lightning's 2 s cast and 6 s cooldown, begun as
+  Stormstrike's GCD ends), but two bolts fill only 7.3 s of it. Idling the rest gives 1047 / 948 / 879 with one add;
+  a third bolt makes the pair 1.3 s late and gives 1093 / 973 / 886. Both trail Chain Lightning and Stormstrike each
+  on its own cooldown (1108 / 992 / 902).
 
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard

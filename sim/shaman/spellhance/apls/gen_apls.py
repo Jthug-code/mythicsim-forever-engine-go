@@ -296,7 +296,7 @@ def clearcast_combo(earth_shock, ss_on_cooldown):
         {"action": {"castSpell": spell(SEARING)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
 
 
-def boss_adds(stormstrike, fire_nova):
+def boss_adds(stormstrike, fire_nova, hold=False):
     """A boss with adds: Chain Lightning on cooldown, Flame Shock kept up on the boss, bolts to fill.
 
     stormstrike: "" for none, "cd" for on cooldown after Chain Lightning, "first" for Chain Lightning only as the
@@ -312,7 +312,10 @@ def boss_adds(stormstrike, fire_nova):
             priority.append(cast(SS))
     if fire_nova:
         priority.append(cast(FIRE_NOVA))
-    priority += [cast(FS, not_({"dotIsActive": spell(FS)})), cast(LB)]
+    priority.append(cast(FS, not_({"dotIsActive": spell(FS)})))
+    # hold: no bolt that would still be casting when Stormstrike comes up, so the pair goes every 8 s exactly:
+    # Stormstrike's 8 s and Chain Lightning's cast plus 6 s end together.
+    priority.append(cast(LB, cmp("OpGe", ready_in(SS), {"spellCastTime": spell(LB)})) if hold else cast(LB))
     return {"type": "TypeAPL", "prepullActions": [
         {"action": {"castSpell": spell(SOE)}, "doAtValue": const("-4.5s")},
         {"action": {"castSpell": spell(GOA)}, "doAtValue": const("-3s")},
@@ -381,6 +384,9 @@ for name, apl in {
     "adds_cast": boss_adds("", False),
     "adds_ss": boss_adds("cd", False),
     "adds_ss_first": boss_adds("first", False),
+    "adds_ss_first_hold": boss_adds("first", False, hold=True),
+    "adds_ss_first_hold_nova": boss_adds("first", True, hold=True),
+    "adds_ss_first_nova": boss_adds("first", True),
     "adds_cast_nova": boss_adds("", True),
     "adds_ss_nova": boss_adds("cd", True),
     "caster_no_ss": caster_no_ss(),
