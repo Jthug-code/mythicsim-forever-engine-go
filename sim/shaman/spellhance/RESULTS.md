@@ -309,6 +309,17 @@ Lightning on cooldown and bolts, full raid, DPS at 2 / 5 / 10 min:
   a third bolt makes the pair 1.3 s late and gives 1093 / 973 / 886. Both trail Chain Lightning and Stormstrike each
   on its own cooldown (1108 / 992 / 902).
 
+**Mental Quickness** (`nov10-mental-quickness-results.csv`, `TestNov10MentalQuickness`). Forever's turns 30% of
+Intellect into spell damage at 2/2. The caster-first 29/22, bolts and shocks, staff, full raid, DPS at 2 / 5 / 10 min:
+
+| Talents | DPS |
+|---|---|
+| 29/22 with Mental Quickness 2/2 | 1004 / 952 / 878 |
+| 29/20, the same without it | 932 / 885 / 819 |
+| 31/20, the two points in Elemental Fury 5/5 and Lightning Mastery | 985 / 923 / 847 |
+
+- **Mental Quickness is worth 7-8%, and 2-4% more than Elemental Fury's fifth point with Lightning Mastery.**
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:

@@ -284,3 +284,30 @@ func TestNov10BossAdds(t *testing.T) {
 		runMatrix(t, runs, filepath.Join(out, fmt.Sprint(targets)))
 	}
 }
+
+// TestNov10MentalQuickness prices Mental Quickness on the caster-first 29/22 by taking its two points out, and
+// against the two points spent the other way: Elemental Fury's fifth point and Lightning Mastery (31/20). It writes
+// results.csv to $SPELLHANCE_NOV10_MQ_OUT.
+func TestNov10MentalQuickness(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_NOV10_MQ_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_NOV10_MQ_OUT to run the comparison")
+	}
+	iterations := matrixIterations(t)
+	shaman.SetNov10Hotfix(true)
+	defer shaman.SetNov10Hotfix(false)
+	var runs []run
+	for _, b := range []struct{ name, tal string }{
+		{"29/22 with Mental Quickness 2/2", talents2922Convection},
+		{"29/20, the same without Mental Quickness", "5500331020111340-055032031000100"},
+		{"31/20, Elemental Fury 5/5 and Lightning Mastery, no Mental Quickness", "5500331020111351-055032031000100"},
+	} {
+		for _, rot := range [][2]string{{"bolts and shocks", "caster_no_ss"}, {"Clearcasting combo", "cc_combo"}} {
+			for _, d := range []time.Duration{2 * time.Minute, 5 * time.Minute, 10 * time.Minute} {
+				runs = append(runs, run{Build: build{b.name + ": " + rot[0], b.tal, "apls/" + rot[1] + ".apl.json", false}, Gear: foreverHybBisGear(),
+					Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: "own", MainHand: jindosJudgement})
+			}
+		}
+	}
+	runMatrix(t, runs, out)
+}
