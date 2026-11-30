@@ -118,3 +118,41 @@ func TestNov10Externals(t *testing.T) {
 	}
 	runMatrix(t, runs, out)
 }
+
+// TestNov10StormstrikeOrNot asks whether 29/22 should press Stormstrike at all, and whether it should be Elemental
+// instead: loop B and bolt-chain against the same talents casting with no Stormstrike, and the Elemental preset's
+// rotations on the Elemental BiS set, each with and without an Innervate and a Power Infusion. It writes
+// results.csv to $SPELLHANCE_NOV10_SS_OUT; SPELLHANCE_BUFFS=full picks the full raid buffs.
+func TestNov10StormstrikeOrNot(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_NOV10_SS_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_NOV10_SS_OUT to run the comparison")
+	}
+	iterations := matrixIterations(t)
+	shaman.SetNov10Hotfix(true)
+	defer shaman.SetNov10Hotfix(false)
+	talents := weave2922AK.Talents
+	var runs []run
+	for _, ext := range []struct {
+		name string
+		n    int32
+	}{{"no externals", 0}, {"Innervate + Power Infusion", 1}} {
+		add := func(b build, gear string, main *proto.ItemSpec, air string) {
+			b.Label += " [" + ext.name + "]"
+			for _, d := range []time.Duration{2 * time.Minute, 5 * time.Minute, 10 * time.Minute} {
+				runs = append(runs, run{Build: b, Gear: gear, Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: air,
+					MainHand: main, Innervates: ext.n, PowerInfusions: ext.n})
+			}
+		}
+		add(build{"29/22 loop B, staff", talents, "apls/ss_loop_b.apl.json", false}, foreverHybBisGear(), jindosJudgement, "own")
+		add(build{"29/22 loop A, staff", talents, "apls/ss_loop_a.apl.json", false}, foreverHybBisGear(), jindosJudgement, "own")
+		add(build{"29/22 bolt-chain, Demolisher", talents, "apls/chain.apl.json", false}, foreverHybBisGear(), nil, "own")
+		add(build{"29/22 no Stormstrike, staff", talents, "apls/caster_no_ss.apl.json", false}, foreverHybBisGear(), jindosJudgement, "own")
+		add(build{"29/22 no Stormstrike or Earth Shock, staff", talents, "apls/caster_no_ss_no_es.apl.json", false}, foreverHybBisGear(), jindosJudgement, "own")
+		add(elePreset, foreverEleBisGear(), nil, "")
+		add(eleGate5, foreverEleBisGear(), nil, "")
+		add(eleGate10, foreverEleBisGear(), nil, "")
+		add(eleES, foreverEleBisGear(), nil, "")
+	}
+	runMatrix(t, runs, out)
+}

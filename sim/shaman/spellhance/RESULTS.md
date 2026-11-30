@@ -243,6 +243,20 @@ level above includes them. 29/22, DPS at 2 / 5 / 10 min:
   It makes loop B the best rotation at 5 minutes in a full raid (977 alone, 997 with Power Infusion).
 - **Power Infusion is worth about 2%** to every rotation.
 
+**Stormstrike or not, and 29/22 or Elemental** (`nov10-stormstrike-or-not-results.csv`, `TestNov10StormstrikeOrNot`).
+29/22 on its BiS armour with a caster staff, Elemental 32/0/19 on its own, DPS at 2 / 5 / 10 min:
+
+| Build and rotation | Full raid | + Innervate, Power Infusion | Lighter | + Innervate, Power Infusion |
+|---|---|---|---|---|
+| 29/22 loop B (Stormstrike, three bolts, shock) | 997 / 932 / 867 | 1021 / 997 / 927 | 875 / 705 / 610 | 953 / 762 / 665 |
+| 29/22 bolts and shocks, no Stormstrike | 1001 / 891 / 818 | 1034 / 974 / 897 | 863 / 708 / 629 | 974 / 764 / 681 |
+| Elemental, rank 10 gate 5 (gate 10 lighter) | 952 / 941 / 914 | 983 / 988 / 947 | 878 / 802 / 739 | 934 / 855 / 767 |
+
+- **Stormstrike is even with a bolt in a 2-minute fight and 3-5% ahead from 5 minutes**, because it costs half a
+  bolt's mana.
+- **29/22 leads Elemental by 4-5% at 2 minutes; they are level at 5 with raid mana; Elemental leads by 5% at 10
+  minutes and by 7-15% from 5 minutes with lighter buffs.**
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:

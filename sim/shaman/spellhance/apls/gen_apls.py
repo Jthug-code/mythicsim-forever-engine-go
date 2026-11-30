@@ -227,6 +227,19 @@ def ss_loop(wait_for_cooldown, swap):
         {"action": {"castSpell": spell(SEARING)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
 
 
+def caster_no_ss(earth_shock=True):
+    """29/22 with no Stormstrike: bolts, Flame Shock kept up, Earth Shock on cooldown. Swings land only by chance."""
+    priority = [{"action": {"autocastOtherCooldowns": {}}}] + totems(SEARING)
+    priority.append(cast(FS, not_({"dotIsActive": spell(FS)})))
+    if earth_shock:
+        priority.append(cast(ES))
+    priority.append(cast(LB))
+    return {"type": "TypeAPL", "prepullActions": [
+        {"action": {"castSpell": spell(SOE)}, "doAtValue": const("-4.5s")},
+        {"action": {"castSpell": spell(GOA)}, "doAtValue": const("-3s")},
+        {"action": {"castSpell": spell(SEARING)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
+
+
 def melee_cl(swap, maelstrom=True):
     """Melee with every instant on a free GCD (Magma Totem, Fire Nova), and Chain Lightning hard cast on cooldown.
 
@@ -278,6 +291,8 @@ for name, apl in {
     "chain_no_es": build("chain", earth_shock=False),
     "chain_no_fs": build("chain", flame_shock=False),
     "chain_no_shocks": build("chain", flame_shock=False, earth_shock=False),
+    "caster_no_ss": caster_no_ss(),
+    "caster_no_ss_no_es": caster_no_ss(False),
     "ss_loop_a": ss_loop(True, False),
     "ss_loop_b": ss_loop(False, False),
     "ss_loop_a_swap": ss_loop(True, True),
