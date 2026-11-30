@@ -251,6 +251,51 @@ def caster_aoe():
         {"action": {"castSpell": spell(MAGMA)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
 
 
+def ss_then_cl(earth_shock, hold, aoe=False):
+    """Stormstrike on cooldown with Chain Lightning as the cast that takes its +20%, then bolts.
+
+    earth_shock: Earth Shock on cooldown as well as Flame Shock kept up.
+    hold: no bolt that would still be casting when Stormstrike comes off cooldown.
+    """
+    fire = MAGMA if aoe else SEARING
+    after_ss = cmp("OpGt", ready_in(SS), const("6s"))
+    priority = [{"action": {"autocastOtherCooldowns": {}}}] + totems(fire)
+    priority += [cast(SS), cast(CL, after_ss)]
+    if aoe:
+        priority.append(cast(FIRE_NOVA))
+    priority.append(cast(FS, not_({"dotIsActive": spell(FS)})))
+    if earth_shock:
+        priority.append(cast(ES))
+    priority.append(cast(LB, cmp("OpGe", ready_in(SS), {"spellCastTime": spell(LB)})) if hold else cast(LB))
+    return {"type": "TypeAPL", "prepullActions": [
+        {"action": {"castSpell": spell(SOE)}, "doAtValue": const("-4.5s")},
+        {"action": {"castSpell": spell(GOA)}, "doAtValue": const("-3s")},
+        {"action": {"castSpell": spell(fire)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
+
+
+CLEARCASTING = {"auraIsActive": {"auraId": {"spellId": 16246}}}
+
+
+def clearcast_combo(earth_shock, ss_on_cooldown):
+    """Bolts until Elemental Focus gives Clearcasting, then Stormstrike into Chain Lightning, so the dear cast is the
+    cheap one and takes the +20%. Stormstrike does not spend Clearcasting; the shocks would, so they wait for it to go.
+
+    ss_on_cooldown: Stormstrike whenever it is ready as well, not only to open the combo.
+    """
+    cl_soon = cmp("OpLe", ready_in(CL), ONE_GCD)
+    priority = [{"action": {"autocastOtherCooldowns": {}}}] + totems(SEARING)
+    priority.append(cast(SS, None if ss_on_cooldown else and_(CLEARCASTING, cl_soon)))
+    priority.append(cast(CL, CLEARCASTING))
+    priority.append(cast(FS, and_(not_({"dotIsActive": spell(FS)}), not_(CLEARCASTING))))
+    if earth_shock:
+        priority.append(cast(ES, not_(CLEARCASTING)))
+    priority.append(cast(LB))
+    return {"type": "TypeAPL", "prepullActions": [
+        {"action": {"castSpell": spell(SOE)}, "doAtValue": const("-4.5s")},
+        {"action": {"castSpell": spell(GOA)}, "doAtValue": const("-3s")},
+        {"action": {"castSpell": spell(SEARING)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
+
+
 def melee_cl(swap, maelstrom=True):
     """Melee with every instant on a free GCD (Magma Totem, Fire Nova), and Chain Lightning hard cast on cooldown.
 
@@ -303,6 +348,13 @@ for name, apl in {
     "chain_no_fs": build("chain", flame_shock=False),
     "chain_no_shocks": build("chain", flame_shock=False, earth_shock=False),
     "caster_aoe": caster_aoe(),
+    "ss_cl": ss_then_cl(False, False),
+    "ss_cl_hold": ss_then_cl(False, True),
+    "ss_cl_es": ss_then_cl(True, False),
+    "ss_cl_aoe": ss_then_cl(False, False, aoe=True),
+    "cc_combo": clearcast_combo(False, False),
+    "cc_combo_es": clearcast_combo(True, False),
+    "cc_combo_ss_cd": clearcast_combo(True, True),
     "caster_no_ss": caster_no_ss(),
     "caster_no_ss_no_es": caster_no_ss(False),
     "ss_loop_a": ss_loop(True, False),

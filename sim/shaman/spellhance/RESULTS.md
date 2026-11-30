@@ -274,6 +274,21 @@ Elemental Devastation and Eye of the Storm, Ancestral Knowledge 5 and Improved G
   same way 1739 / 1511 / 1202, Elemental 1750 / 1457 / 1261.
 - The sim has no spell pushback, so it does not price dropping Eye of the Storm.
 
+**Stormstrike into Chain Lightning** (`nov10-stormstrike-chain-results.csv`, `TestNov10StormstrikeChain`). The
+caster-first 29/22 on one target with a staff, full raid, DPS at 2 / 5 / 10 min:
+
+| Rotation | DPS | Out of mana, 5 min |
+|---|---|---|
+| Bolts and shocks, no Stormstrike | 1004 / 952 / 878 | 30 s |
+| Bolts, then Stormstrike into Chain Lightning on Clearcasting | 982 / 950 / 873 | 11 s |
+| Loop A | 944 / 928 / 909 | 0 s |
+| Stormstrike on cooldown, then Chain Lightning, then bolts | 940 / 846 / 786 | 55 s |
+
+- **Chain Lightning after every Stormstrike loses 6-11%:** on one target it deals 145% of a bolt for 225% of its mana.
+- **Saving the pair for Clearcasting is level with plain bolts** and spends a third of the time out of mana.
+- On three targets Chain Lightning on cooldown beats waiting for Stormstrike first (1697 / 1519 / 1201 against
+  1636 / 1453 / 1155 at 1 / 2 / 5 min).
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:

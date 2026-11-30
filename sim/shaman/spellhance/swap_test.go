@@ -209,3 +209,45 @@ func TestNov10Convection(t *testing.T) {
 		runMatrix(t, runs, filepath.Join(out, fmt.Sprint(targets)))
 	}
 }
+
+// TestNov10StormstrikeChain is Stormstrike on cooldown with Chain Lightning as the cast that spends its +20%
+// (apls/ss_cl*), on the caster-first 29/22 and the Flurry one, against bolts with no Stormstrike and the loops; one
+// target and three. It writes 1/ and 3/ under $SPELLHANCE_NOV10_SSCL_OUT.
+func TestNov10StormstrikeChain(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_NOV10_SSCL_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_NOV10_SSCL_OUT to run the comparison")
+	}
+	iterations := matrixIterations(t)
+	shaman.SetNov10Hotfix(true)
+	defer shaman.SetNov10Hotfix(false)
+	builds := []struct{ name, tal string }{{"Convection", talents2922Convection}, {"Flurry", weave2922AK.Talents}}
+	for _, targets := range []int{1, 3} {
+		var runs []run
+		durations := []time.Duration{2 * time.Minute, 5 * time.Minute, 10 * time.Minute}
+		rotations := [][2]string{{"Stormstrike then Chain Lightning, bolts", "ss_cl"}, {"Stormstrike then Chain Lightning, bolts, never late", "ss_cl_hold"},
+			{"Stormstrike then Chain Lightning, bolts, Earth Shock", "ss_cl_es"}, {"bolts and shocks, no Stormstrike", "caster_no_ss"},
+			{"loop A", "ss_loop_a"}, {"loop B", "ss_loop_b"},
+			{"bolts, then Stormstrike into Chain Lightning on Clearcasting", "cc_combo"},
+			{"bolts and Earth Shock, then Stormstrike into Chain Lightning on Clearcasting", "cc_combo_es"},
+			{"Stormstrike on cooldown, Chain Lightning on Clearcasting, Earth Shock", "cc_combo_ss_cd"}}
+		if targets > 1 {
+			durations = []time.Duration{time.Minute, 2 * time.Minute, 5 * time.Minute}
+			rotations = [][2]string{{"Stormstrike then Chain Lightning, Fire Nova, bolts", "ss_cl_aoe"}, {"Chain Lightning first, Stormstrike, Fire Nova, bolts", "caster_aoe"}}
+		}
+		for _, ext := range []struct {
+			name string
+			n    int32
+		}{{"no externals", 0}, {"Innervate + Power Infusion", 1}} {
+			for _, b := range builds {
+				for _, rot := range rotations {
+					for _, d := range durations {
+						runs = append(runs, run{Build: build{b.name + ": " + rot[0] + " [" + ext.name + "]", b.tal, "apls/" + rot[1] + ".apl.json", false}, Gear: foreverHybBisGear(),
+							Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: "own", Targets: targets, MainHand: jindosJudgement, Innervates: ext.n, PowerInfusions: ext.n})
+					}
+				}
+			}
+		}
+		runMatrix(t, runs, filepath.Join(out, fmt.Sprint(targets)))
+	}
+}
