@@ -405,6 +405,23 @@ buffs at 5 minutes. A quarter of the build's damage is physical in a full raid, 
 | Strength, +25 | 929 | 913 | 874 | 725 |
 | Agility, +25 | 927 | 911 | 873 | 723 |
 
+**Flurry 29/22: a melee-first set against a caster set** (1 December 2026, `TestNov10FlurryBurst`,
+`nov10-flurry-burst-*.csv`; before raids, no enchants, own Windfury Totem, 5,000 iterations; the sets are
+`testdata/pen-sets/flurry_burst` with an Arcanite Reaper and `flurry_caster` with an Ironbark Staff). Full raid buffs,
+DPS at 30 seconds, 1 minute and 3 minutes.
+
+| Targets | Rotation | Melee-first set | Caster set |
+|---|---|---|---|
+| 1 | Stormstrike and shocks, no hard casts | 652 / 651 / 642 | 618 / 618 / 608 |
+| 1 | bolt-chain | 680 / 671 / 673 | 691 / 694 / 699 |
+| 1 | Stormstrike into Chain Lightning, bolts | 611 / 617 / 591 | 682 / 696 / 666 |
+| 3 | melee, Chain Lightning on cooldown | 1150 / 1131 / 990 | 1281 / 1286 / 1134 |
+| 3 | Stormstrike into Chain Lightning, Fire Nova, bolts | 1107 / 1033 / 854 | 1254 / 1179 / 986 |
+| 3 | melee, swap to a caster staff for Chain Lightning | 1147 / 1151 / 1005 | |
+
+The melee-first set leads only where nothing is hard cast (5%). Swapping to the staff for Chain Lightning moves it by
+0 to 2%. Lighter buffs keep the same order.
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:
