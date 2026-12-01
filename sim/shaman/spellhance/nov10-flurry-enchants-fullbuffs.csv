@@ -1,0 +1,25 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+none,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,924.6,0.8,233.5,691.1,0.253,16.02,8.26,0.0
+none,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,908.6,0.5,230.3,678.3,0.253,15.96,8.16,2.0
+none,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,869.4,0.4,248.9,620.6,0.286,14.53,9.12,67.2
+Mighty Spell Power +55,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,949.5,0.8,233.5,716.1,0.246,16.02,8.26,0.0
+Mighty Spell Power +55,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,933.1,0.5,230.3,702.9,0.247,15.96,8.16,2.0
+Mighty Spell Power +55,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,892.0,0.4,248.9,643.1,0.279,14.53,9.12,67.2
+Spellblasting +65,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,954.0,0.8,233.5,720.6,0.245,16.02,8.26,0.0
+Spellblasting +65,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,937.6,0.5,230.3,707.3,0.246,15.96,8.16,2.0
+Spellblasting +65,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,896.1,0.4,248.9,647.3,0.278,14.53,9.12,67.2
+Grand Arcanist,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,946.0,0.9,232.6,713.4,0.246,16.02,8.27,0.0
+Grand Arcanist,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,932.0,0.6,230.3,701.7,0.247,15.96,8.16,2.1
+Grand Arcanist,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,889.7,0.4,248.9,640.9,0.280,14.53,9.13,67.4
+Revelation,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,938.3,0.9,234.0,704.2,0.249,16.02,8.27,0.0
+Revelation,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,922.9,0.6,231.1,691.7,0.250,15.97,8.17,2.1
+Revelation,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,883.5,0.4,250.4,633.1,0.283,14.53,9.14,67.6
+Crusader,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,930.0,0.9,238.2,691.8,0.256,16.02,8.26,0.0
+Crusader,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,914.0,0.6,234.9,679.1,0.257,15.96,8.16,2.0
+Crusader,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,875.9,0.4,254.2,621.6,0.290,14.54,9.12,67.4
+Strength +25,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,929.2,0.8,238.1,691.1,0.256,16.02,8.26,0.0
+Strength +25,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,913.1,0.5,234.8,678.3,0.257,15.96,8.16,2.0
+Strength +25,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,874.4,0.4,253.8,620.6,0.290,14.53,9.12,67.2
+Agility +25,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,926.9,0.8,235.5,691.4,0.254,16.03,8.29,0.0
+Agility +25,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,911.3,0.5,232.3,679.0,0.255,15.99,8.18,2.1
+Agility +25,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,873.1,0.4,251.5,621.6,0.288,14.56,9.15,67.3

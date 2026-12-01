@@ -390,6 +390,21 @@ and 2.6 under the share rule.
 Grand Arcanist's row counts only its spell power: the time out of mana does not move, so the 350 to 450 mana a proc
 restores is not in the sim's version of it.
 
+**Two-hand enchants on the Flurry 29/22** (1 December 2026, `TestNov10FlurryEnchants`, `nov10-flurry-enchants*.csv`;
+bolt-chain, Demolisher, own Windfury Totem, 5,000 iterations). Full raid buffs at 2, 5 and 10 minutes, then lighter
+buffs at 5 minutes. A quarter of the build's damage is physical in a full raid, a third with lighter buffs.
+
+| Enchant | 2 min | 5 min | 10 min | Lighter, 5 min |
+|---|---|---|---|---|
+| none | 925 | 909 | 869 | 720 |
+| Spellblasting, +65 | 954 | 938 | 896 | 740 |
+| Mighty Spell Power, +55 | 950 | 933 | 892 | 737 |
+| Grand Arcanist (its mana not modelled) | 946 | 932 | 890 | 733 |
+| Revelation | 938 | 923 | 884 | 731 |
+| Crusader | 930 | 914 | 876 | 724 |
+| Strength, +25 | 929 | 913 | 874 | 725 |
+| Agility, +25 | 927 | 911 | 873 | 723 |
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:
