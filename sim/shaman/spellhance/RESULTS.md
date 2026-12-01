@@ -357,6 +357,24 @@ minutes, as a multiple of a point of spell power:
 | Strength | 0.04 | 0.18 |
 | Attack power | 0.02 | 0.09 |
 
+**Most piercing against the top-ranked set** (1 December 2026, `TestNov10PiercingSets`, `nov10-piercing-linear.csv` and
+`nov10-piercing-share.csv`; caster-first 29/22, bolts and shocks, full raid buffs, no enchants on any set, 5,000
+iterations). The sets are in `testdata/pen-sets`. "Share" is `core.SpellPiercingShareModel`: piercing past the
+resistance adds P / (P + 8 x level + 19) to the damage, the reading in wowsims/forever issue #76 as of 27 November
+(build 71037; the constant is not re-verified on the live build). "Linear" is the 1 / (5 x target level) per point
+every earlier run used.
+
+| Set | Piercing | 2 min | 5 min | 10 min | 2 min, share | 5 min, share | 10 min, share |
+|---|---|---|---|---|---|---|---|
+| Before raids, top-ranked | 8 | 709 | 674 | 627 | 702 | 668 | 621 |
+| Before raids, most piercing | 52 | 564 | 530 | 501 | 541 | 509 | 482 |
+| Raid, top-ranked | 26 | 1014 | 966 | 887 | 983 | 938 | 861 |
+| Raid, most piercing | 73 | 757 | 711 | 664 | 703 | 662 | 620 |
+
+The most-piercing set loses 20 to 21% before raids and 25 to 26% with raid gear under the linear rule, 23 to 24% and
+28 to 29% under the share rule. On the BiS set, one point of piercing is worth 4.65 spell power under the linear rule
+and 2.6 under the share rule.
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:
