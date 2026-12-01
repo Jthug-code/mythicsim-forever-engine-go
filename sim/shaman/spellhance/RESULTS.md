@@ -375,6 +375,21 @@ The most-piercing set loses 20 to 21% before raids and 25 to 26% with raid gear 
 28 to 29% under the share rule. On the BiS set, one point of piercing is worth 4.65 spell power under the linear rule
 and 2.6 under the share rule.
 
+**Two-hand caster enchants** (1 December 2026, `TestNov10WeaponEnchants`, `nov10-weapon-enchants.csv`; caster-first
+29/22, bolts and shocks, Jin'do's Judgement, full raid buffs, 5,000 iterations).
+
+| Enchant | 2 min | 5 min | 10 min |
+|---|---|---|---|
+| none | 971 | 920 | 851 |
+| Mighty Spell Power, +55 | 1004 | 952 | 878 |
+| Spellblasting, +65 | 1010 | 957 | 883 |
+| Grand Arcanist | 1011 | 958 | 881 |
+| Revelation | 991 | 938 | 866 |
+| Mighty Intellect, +22 | 978 | 935 | 861 |
+
+Grand Arcanist's row counts only its spell power: the time out of mana does not move, so the 350 to 450 mana a proc
+restores is not in the sim's version of it.
+
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard
 casts 894 / 890 / 884, so 25/26 is within about 1% of the preset talents (994 / 986 / 980). Restricted rotation:
