@@ -1,6 +1,7 @@
 package spellhance
 
 import (
+	"fmt"
 	"os"
 	"path/filepath"
 	"testing"
@@ -70,5 +71,49 @@ func TestDec4Hotfix(t *testing.T) {
 			}
 		}
 		runMatrix(t, runs, filepath.Join(out, state))
+	}
+}
+
+// talents2130CoF is Jesse's second 21/30 (5 December): Reverberation and one Eye of the Storm point out, Call of Flame
+// 3 and Trial by Fire 2 in.
+const talents2130CoF = "0530331022101-05303203100510205"
+
+// TestDec4Rotation tries Chain Lightning hard cast after Stormstrike (apls/mw_cl*: on one target only below 5
+// Maelstrom stacks, with adds always) against instants alone, on the Maelstrom builds after the hotfix. It writes 1/
+// and 3/ under $SPELLHANCE_DEC4_ROTATION_OUT. SPELLHANCE_DEC4_GEAR replaces the Enhancement BiS set.
+func TestDec4Rotation(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_DEC4_ROTATION_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_DEC4_ROTATION_OUT to run the comparison")
+	}
+	iterations := matrixIterations(t)
+	shaman.SetNov10Hotfix(true)
+	shaman.SetDec4Hotfix(true)
+	core.SpellPiercingShareModel = true
+	defer shaman.SetNov10Hotfix(false)
+	defer shaman.SetDec4Hotfix(false)
+	defer func() { core.SpellPiercingShareModel = false }()
+	builds := [][2]string{{"21/30 Call of Flame", talents2130CoF}, {"21/30 Reverberation", talents2130}, {"8/35/8", talents8358}, {"8/36/7", talents8367}}
+	for _, targets := range []int{1, 3} {
+		rotations := [][2]string{{"instants only", "melee_free"}, {"Chain Lightning after Stormstrike below 5 stacks", "mw_cl"}}
+		durations := []time.Duration{2 * time.Minute, 5 * time.Minute, 10 * time.Minute}
+		if targets > 1 {
+			rotations = [][2]string{{"instants only", "melee_free_aoe"}, {"Chain Lightning after Stormstrike", "mw_cl_aoe"}, {"Chain Lightning on cooldown", "melee_cl_aoe"}}
+			durations = []time.Duration{time.Minute, 2 * time.Minute, 5 * time.Minute}
+		}
+		var runs []run
+		for _, b := range builds {
+			gear := foreverBisGear()
+			if g := os.Getenv("SPELLHANCE_DEC4_GEAR_" + b[1][:3]); g != "" {
+				gear = g
+			}
+			for _, rot := range rotations {
+				for _, d := range durations {
+					runs = append(runs, run{Build: build{b[0] + ", " + rot[0], b[1], "apls/" + rot[1] + ".apl.json", false}, Gear: gear,
+						Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: "own", Targets: targets})
+				}
+			}
+		}
+		runMatrix(t, runs, filepath.Join(out, fmt.Sprint(targets)))
 	}
 }

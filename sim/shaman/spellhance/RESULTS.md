@@ -385,6 +385,26 @@ spell power 1.1 to 1.5, crit 3.3 to 3.6, hit 8 to 9 (it has no hit talents).
 Caster-first 29/22 after the hotfix, per point of spell power, full raid: Spell Piercing 2.6, hit 1.9, haste 1.2 to
 1.4, crit 0.83, Intellect 0.6, mana per 5 nothing. Lighter buffs at 10 minutes: Intellect 1.1, mana per 5 3.4.
 
+**Run 9, Chain Lightning after Stormstrike on the Maelstrom builds** (`TestDec4Rotation`, `dec4-rotation-*.csv`,
+`apls/mw_cl*`; after the hotfix, Enhancement BiS set, full raid buffs, 5,000 iterations). One target at 2, 5 and 10
+minutes: instants only against Chain Lightning hard cast after Stormstrike while below 5 stacks.
+
+| Build | Instants only | Chain Lightning below 5 stacks |
+|---|---|---|
+| 21/30 Call of Flame | 1000 / 1001 / 998 | 865 / 872 / 870 |
+| 21/30 Reverberation | 996 / 999 / 995 | 860 / 866 / 864 |
+| 8/35/8 | 1042 / 1044 / 1039 | 864 / 876 / 874 |
+| 8/36/7 | 1088 / 1077 / 1073 | 890 / 893 / 896 |
+
+Three targets at 1, 2 and 5 minutes: instants only, Chain Lightning after Stormstrike, Chain Lightning on cooldown.
+
+| Build | Instants only | After Stormstrike | On cooldown |
+|---|---|---|---|
+| 21/30 Call of Flame | 1392 / 1393 / 1371 | 1347 / 1380 / 1307 | 1405 / 1402 / 1325 |
+| 21/30 Reverberation | 1277 / 1227 / 1215 | 1230 / 1233 / 1174 | 1260 / 1256 / 1184 |
+| 8/35/8 | 1331 / 1286 / 1296 | 1236 / 1238 / 1217 | 1262 / 1253 / 1208 |
+| 8/36/7 | 1419 / 1332 / 1331 | 1299 / 1268 / 1223 | 1321 / 1270 / 1214 |
+
 **Most piercing against the top-ranked set** (1 December 2026, `TestNov10PiercingSets`, `nov10-piercing-linear.csv` and
 `nov10-piercing-share.csv`; caster-first 29/22, bolts and shocks, full raid buffs, no enchants on any set, 5,000
 iterations). The sets are in `testdata/pen-sets`. "Share" is `core.SpellPiercingShareModel`: piercing past the

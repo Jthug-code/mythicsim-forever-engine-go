@@ -377,6 +377,17 @@ def melee_cl(swap, maelstrom=True):
         {"action": {"castSpell": spell(MAGMA)}, "doAtValue": const("-1.5s")}], "priorityList": priority}
 
 
+def melee_mw_cl(aoe):
+    """melee_free with Chain Lightning hard cast right after Stormstrike: with adds always, on one target only while
+    Maelstrom Weapon is below 5 stacks (at 5 the instant bolt goes first)."""
+    apl = build("weave", hard_casts=False, maelstrom=True, free_instants=True, aoe=aoe)
+    after_ss = cmp("OpGt", ready_in(SS), const("4s"))
+    cond = after_ss if aoe else and_(after_ss, cmp("OpLt", {"auraNumStacks": {"auraId": {"spellId": MAELSTROM}}}, const(5)))
+    at = next(i for i, a in enumerate(apl["priorityList"]) if a["action"].get("castSpell", {}).get("spellId", {}).get("spellId") == SS)
+    apl["priorityList"].insert(at + 1, cast(CL, cond))
+    return apl
+
+
 os.makedirs(OUT, exist_ok=True)
 for name, apl in {
     "weave": build("weave"),
@@ -422,6 +433,8 @@ for name, apl in {
     "ss_loop_b_swap": ss_loop(False, True),
     "melee_cl_aoe": melee_cl(False),
     "melee_cl_aoe_swap": melee_cl(True),
+    "mw_cl": melee_mw_cl(False),
+    "mw_cl_aoe": melee_mw_cl(True),
     "melee_free": build("weave", hard_casts=False, maelstrom=True, free_instants=True),
     "melee_free_aoe": build("weave", hard_casts=False, maelstrom=True, free_instants=True, aoe=True),
     "melee_maelstrom_aoe": build("weave", hard_casts=False, maelstrom=True, aoe=True),

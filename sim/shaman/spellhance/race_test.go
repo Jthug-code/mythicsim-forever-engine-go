@@ -8,6 +8,7 @@ import (
 
 	"github.com/wowsims/forever/sim/core"
 	"github.com/wowsims/forever/sim/core/proto"
+	"github.com/wowsims/forever/sim/shaman"
 )
 
 // Run 4 compares races for 8/36/7 with no hard casts, on a Forever BiS set built from Wowhead's
@@ -40,12 +41,30 @@ func foreverHybBisGear() string {
 // bisBuild is what the BiS weights and search score: 8/36/7 with no hard casts as an Orc, weighed against attack
 // power; with BIS_BUILD=ele the Elemental preset, or with BIS_BUILD=hyb the 29/22 weave, as the default Windshaper
 // Skyborne, weighed against spell power.
+// bisAir sets up the game state the BiS build is searched in and returns its air totem: the two Maelstrom builds of 5
+// December run after the 10 November and 4 December hotfixes, under the share rule for piercing, with their own
+// Windfury Totem. Every other build keeps the state its set was first searched in.
+func bisAir() string {
+	switch os.Getenv("BIS_BUILD") {
+	case "mw2130", "mw8358":
+		shaman.SetNov10Hotfix(true)
+		shaman.SetDec4Hotfix(true)
+		core.SpellPiercingShareModel = true
+		return "own"
+	}
+	return ""
+}
+
 func bisBuild() (build, proto.Race, proto.Stat) {
 	switch os.Getenv("BIS_BUILD") {
 	case "ele":
 		return elePreset, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
 	case "hyb":
 		return weave2922, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
+	case "mw2130":
+		return build{"21/30 Call of Flame, instants only", talents2130CoF, "apls/melee_free.apl.json", false}, proto.Race_RaceUnknown, proto.Stat_StatAttackPower
+	case "mw8358":
+		return build{"8/35/8, instants only", talents8358, "apls/melee_free.apl.json", false}, proto.Race_RaceUnknown, proto.Stat_StatAttackPower
 	}
 	return melee8367, proto.Race_RaceOrc, proto.Stat_StatAttackPower
 }
@@ -69,7 +88,7 @@ func TestBisStatWeights(t *testing.T) {
 	}
 	b, race, reference := bisBuild()
 	r := run{Build: b, Gear: gearFile, Duration: 3 * time.Minute, ReactionMs: 150, Iterations: matrixIterations(t), Seed: 7,
-		Race: race}
+		Race: race, Air: bisAir()}
 	request := r.request()
 	result := core.StatWeights(&proto.StatWeightsRequest{
 		Player:             request.Raid.Parties[0].Players[0],
