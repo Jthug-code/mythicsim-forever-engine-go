@@ -1,0 +1,25 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+"21/30 Call of Flame, instants only",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,120,150,on,5000,1022.2,1.2,651.2,371.0,0.637,4.58,22.76,0.0
+"21/30 Call of Flame, instants only",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,300,150,on,5000,1022.0,0.8,648.9,373.0,0.635,4.66,22.77,0.0
+"21/30 Call of Flame, instants only",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,600,150,on,5000,1016.5,0.6,643.2,373.4,0.633,4.67,22.63,0.0
+"21/30 Call of Flame, Chain Lightning after Stormstrike below 5 stacks",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,120,150,on,5000,870.7,1.1,455.8,414.9,0.524,10.48,14.19,0.0
+"21/30 Call of Flame, Chain Lightning after Stormstrike below 5 stacks",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,300,150,on,5000,875.9,0.7,461.2,414.8,0.526,10.47,14.29,0.0
+"21/30 Call of Flame, Chain Lightning after Stormstrike below 5 stacks",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,600,150,on,5000,875.0,0.5,457.5,417.6,0.523,10.49,14.19,0.0
+"21/30 Reverberation, instants only",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,120,150,on,5000,1015.1,1.2,652.0,363.1,0.642,4.58,22.78,0.0
+"21/30 Reverberation, instants only",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,300,150,on,5000,1019.1,0.8,653.1,366.0,0.641,4.67,22.80,0.0
+"21/30 Reverberation, instants only",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,600,150,on,5000,1013.6,0.5,647.1,366.5,0.638,4.68,22.65,0.0
+"21/30 Reverberation, Chain Lightning after Stormstrike below 5 stacks",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,120,150,on,5000,865.5,1.1,463.7,401.7,0.536,10.07,14.51,0.0
+"21/30 Reverberation, Chain Lightning after Stormstrike below 5 stacks",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,300,150,on,5000,873.0,0.7,467.1,405.9,0.535,10.08,14.65,0.0
+"21/30 Reverberation, Chain Lightning after Stormstrike below 5 stacks",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,600,150,on,5000,871.4,0.5,463.3,408.0,0.532,10.08,14.57,0.0
+"8/35/8, instants only",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,120,150,on,5000,988.1,1.2,650.4,337.7,0.658,4.57,22.75,0.0
+"8/35/8, instants only",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,300,150,on,5000,990.4,0.8,649.6,340.7,0.656,4.65,22.77,0.0
+"8/35/8, instants only",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,600,150,on,5000,985.0,0.5,643.6,341.4,0.653,4.66,22.62,0.0
+"8/35/8, Chain Lightning after Stormstrike below 5 stacks",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,120,150,on,5000,816.5,1.1,453.3,363.2,0.555,9.50,14.05,0.0
+"8/35/8, Chain Lightning after Stormstrike below 5 stacks",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,300,150,on,5000,827.1,0.7,461.8,365.3,0.558,9.46,14.29,0.0
+"8/35/8, Chain Lightning after Stormstrike below 5 stacks",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,600,150,on,5000,825.4,0.5,458.0,367.4,0.555,9.46,14.24,0.0
+"8/36/7, instants only",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,120,150,on,5000,1031.7,1.3,686.2,345.5,0.665,4.81,24.29,0.0
+"8/36/7, instants only",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,300,150,on,5000,1022.8,0.8,676.4,346.4,0.661,4.84,23.92,0.0
+"8/36/7, instants only",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,600,150,on,5000,1017.9,0.6,670.8,347.1,0.659,4.84,23.78,0.0
+"8/36/7, Chain Lightning after Stormstrike below 5 stacks",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,120,150,on,5000,841.8,1.1,474.2,367.6,0.563,9.67,14.99,0.0
+"8/36/7, Chain Lightning after Stormstrike below 5 stacks",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,300,150,on,5000,845.3,0.7,476.8,368.6,0.564,9.58,14.93,0.0
+"8/36/7, Chain Lightning after Stormstrike below 5 stacks",testdata/forever-mw2130-bis-fullbuffs.gear.json,false,600,150,on,5000,848.6,0.5,478.7,370.0,0.564,9.48,15.14,11.9

@@ -336,6 +336,13 @@ func (shaman *Shaman) applyCallOfThunder() {
 		FloatValue: spellData.CallOfThunder.Highest().Effect(dbcenums.A_ADD_FLAT_MODIFIER, int32(dbcenums.SPELLMOD_CRITICAL_CHANCE)).BasePoints,
 		ClassMask:  SpellMaskLightningBolt | SpellMaskChainLightning | SpellMaskOverload,
 	})
+	if dec4CallOfThunderCost {
+		shaman.AddStaticMod(core.SpellModConfig{
+			Kind:       core.SpellMod_PowerCost_Pct_Add,
+			FloatValue: -0.5,
+			ClassMask:  SpellMaskLightningBolt | SpellMaskChainLightning,
+		})
+	}
 }
 
 // LightningMasteryDamagePercent adds that much Lightning Bolt and Chain Lightning damage (overloads too) while the
@@ -398,7 +405,7 @@ func (shaman *Shaman) applyElementalMastery() {
 		Cast: core.CastConfig{
 			CD: core.Cooldown{
 				Timer:    shaman.NewTimer(),
-				Duration: max(rank.Cooldown(), rank.CategoryCooldown()),
+				Duration: dec4LightningMasteryCooldown(max(rank.Cooldown(), rank.CategoryCooldown())),
 			},
 		},
 		ApplyEffects: func(sim *core.Simulation, _ *core.Unit, _ *core.Spell) {

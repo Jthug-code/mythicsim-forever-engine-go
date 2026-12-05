@@ -1,0 +1,493 @@
+swing_rule,buffs,targets,build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+swap restarts the swing,full,1,"29/22 bolt-chain, BiS set as it is (Demolisher)",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,949.5,0.8,233.5,716.1,0.246,16.02,8.26,0.0
+swap restarts the swing,full,1,"29/22 bolt-chain, BiS set as it is (Demolisher)",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,933.1,0.5,230.3,702.9,0.247,15.96,8.16,2.0
+swap restarts the swing,full,1,"29/22 bolt-chain, BiS set as it is (Demolisher)",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,892.0,0.4,248.9,643.1,0.279,14.53,9.12,67.2
+swap restarts the swing,full,1,"29/22 loop B, Demolisher, no swap",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,941.2,0.8,127.2,814.0,0.135,20.50,1.00,0.0
+swap restarts the swing,full,1,"29/22 loop B, Demolisher, no swap",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,881.4,0.6,163.0,718.4,0.185,17.95,3.05,41.5
+swap restarts the swing,full,1,"29/22 loop B, Demolisher, no swap",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,827.3,0.4,198.1,629.2,0.239,15.53,5.11,162.6
+swap restarts the swing,full,1,"29/22 bolt-chain, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,886.2,0.8,174.8,711.4,0.197,16.91,8.57,0.0
+swap restarts the swing,full,1,"29/22 bolt-chain, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,873.8,0.5,172.0,701.8,0.197,16.82,8.51,0.0
+swap restarts the swing,full,1,"29/22 bolt-chain, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,851.0,0.4,181.3,669.8,0.213,16.02,9.10,32.9
+swap restarts the swing,full,1,"29/22 bolt-chain, two-hander only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,884.0,0.8,211.0,673.0,0.239,16.02,8.26,0.0
+swap restarts the swing,full,1,"29/22 bolt-chain, two-hander only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,864.2,0.5,211.2,652.9,0.244,15.76,8.30,6.9
+swap restarts the swing,full,1,"29/22 bolt-chain, two-hander only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,820.7,0.4,230.0,590.7,0.280,14.17,9.38,82.9
+swap restarts the swing,full,1,"29/22 loop A, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,945.2,0.8,184.3,760.9,0.195,15.00,7.50,0.0
+swap restarts the swing,full,1,"29/22 loop A, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,920.3,0.6,190.9,729.4,0.207,14.50,7.94,9.6
+swap restarts the swing,full,1,"29/22 loop A, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,864.3,0.4,208.3,656.0,0.241,12.69,9.44,95.7
+swap restarts the swing,full,1,"29/22 loop B, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,991.2,0.9,134.1,857.1,0.135,20.50,4.02,0.0
+swap restarts the swing,full,1,"29/22 loop B, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,914.8,0.6,159.4,755.3,0.174,17.91,5.97,42.7
+swap restarts the swing,full,1,"29/22 loop B, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,846.9,0.5,181.7,665.1,0.215,15.60,7.70,162.6
+swap restarts the swing,full,1,"29/22 loop A, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,841.7,0.8,103.7,738.0,0.123,15.00,0.00,0.0
+swap restarts the swing,full,1,"29/22 loop A, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,809.7,0.5,119.9,689.8,0.148,13.34,1.53,32.7
+swap restarts the swing,full,1,"29/22 loop A, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,758.8,0.4,146.3,612.5,0.193,11.08,3.97,167.9
+swap restarts the swing,full,1,"29/22 loop B, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,940.1,0.8,96.9,843.1,0.103,20.00,0.00,0.0
+swap restarts the swing,full,1,"29/22 loop B, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,860.4,0.6,125.2,735.2,0.146,16.75,2.75,59.0
+swap restarts the swing,full,1,"29/22 loop B, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,791.0,0.4,150.3,640.7,0.190,13.67,5.15,222.4
+swap restarts the swing,full,1,"29/22 bolt-chain, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,904.1,0.8,172.4,731.7,0.191,16.98,8.71,0.0
+swap restarts the swing,full,1,"29/22 bolt-chain, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,892.3,0.5,169.2,723.1,0.190,16.99,8.58,0.0
+swap restarts the swing,full,1,"29/22 bolt-chain, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,874.5,0.4,176.2,698.3,0.201,16.40,9.01,23.8
+swap restarts the swing,full,1,"29/22 bolt-chain, two-hander only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,877.3,0.8,237.6,639.7,0.271,16.71,8.50,0.0
+swap restarts the swing,full,1,"29/22 bolt-chain, two-hander only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,865.4,0.5,233.5,631.9,0.270,16.62,8.40,0.3
+swap restarts the swing,full,1,"29/22 bolt-chain, two-hander only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,841.9,0.4,248.8,593.1,0.296,15.58,9.15,42.2
+swap restarts the swing,full,1,"29/22 loop A, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,949.6,0.8,182.8,766.8,0.193,15.00,7.50,0.0
+swap restarts the swing,full,1,"29/22 loop A, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,932.6,0.5,187.8,744.8,0.201,14.72,7.78,3.5
+swap restarts the swing,full,1,"29/22 loop A, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,882.6,0.4,202.1,680.5,0.229,13.18,9.09,74.3
+swap restarts the swing,full,1,"29/22 loop B, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,997.0,0.9,130.8,866.2,0.131,20.50,3.90,0.0
+swap restarts the swing,full,1,"29/22 loop B, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,932.3,0.6,152.5,779.8,0.164,18.32,5.58,37.2
+swap restarts the swing,full,1,"29/22 loop B, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,866.8,0.5,172.7,694.1,0.199,16.20,7.19,146.8
+swap restarts the swing,full,1,"29/22 loop A, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,865.4,0.8,120.2,745.2,0.139,15.00,0.00,0.0
+swap restarts the swing,full,1,"29/22 loop A, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,841.6,0.5,131.5,710.2,0.156,13.79,1.11,23.5
+swap restarts the swing,full,1,"29/22 loop A, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,793.4,0.4,157.5,635.9,0.198,11.62,3.56,146.7
+swap restarts the swing,full,1,"29/22 loop B, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,965.9,0.8,112.9,853.0,0.117,20.00,0.00,0.0
+swap restarts the swing,full,1,"29/22 loop B, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,893.4,0.6,138.8,754.7,0.155,17.07,2.57,54.5
+swap restarts the swing,full,1,"29/22 loop B, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,827.9,0.4,161.8,666.0,0.195,14.19,4.85,208.5
+swap restarts the swing,full,2,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1129.3,1.6,609.0,520.4,0.539,0.00,22.58,0.0
+swap restarts the swing,full,2,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1105.3,1.1,587.4,517.8,0.531,0.00,21.86,0.0
+swap restarts the swing,full,2,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1044.7,0.8,587.3,457.5,0.562,0.00,21.86,61.4
+swap restarts the swing,full,2,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1153.3,1.6,441.0,712.3,0.382,8.00,13.16,0.0
+swap restarts the swing,full,2,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1090.1,1.2,465.5,624.6,0.427,6.06,15.29,22.9
+swap restarts the swing,full,2,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,984.6,0.8,498.3,486.3,0.506,4.20,17.21,128.2
+swap restarts the swing,full,2,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1072.9,1.4,411.4,661.5,0.383,4.53,13.31,0.0
+swap restarts the swing,full,2,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1026.1,1.1,390.9,635.2,0.381,4.04,13.90,12.3
+swap restarts the swing,full,2,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,902.2,0.7,380.8,521.4,0.422,3.15,16.29,111.5
+swap restarts the swing,full,2,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1115.2,1.4,441.2,674.1,0.396,4.96,17.86,0.0
+swap restarts the swing,full,2,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1066.4,1.1,423.3,643.1,0.397,4.21,19.86,10.5
+swap restarts the swing,full,2,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,934.6,0.7,388.4,546.2,0.416,3.30,26.74,107.9
+swap restarts the swing,full,2,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1211.1,1.9,778.7,432.4,0.643,5.05,26.72,0.0
+swap restarts the swing,full,2,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1129.6,1.3,709.4,420.2,0.628,4.83,24.41,0.0
+swap restarts the swing,full,2,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1125.0,0.8,699.1,425.9,0.621,4.86,24.04,0.7
+swap restarts the swing,full,2,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1070.5,1.6,505.4,565.1,0.472,10.09,15.38,0.0
+swap restarts the swing,full,2,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1024.5,1.1,496.9,527.5,0.485,9.48,15.28,12.5
+swap restarts the swing,full,2,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1002.9,0.7,556.1,446.9,0.554,8.02,17.96,95.7
+swap restarts the swing,full,2,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,998.2,1.4,453.1,545.2,0.454,8.01,14.49,0.0
+swap restarts the swing,full,2,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,950.6,1.0,413.7,536.9,0.435,7.86,13.73,3.7
+swap restarts the swing,full,2,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,879.7,0.7,412.1,467.6,0.468,6.95,16.54,84.6
+swap restarts the swing,full,2,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1036.4,1.4,465.4,571.0,0.449,9.09,20.61,0.0
+swap restarts the swing,full,2,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,996.0,1.0,432.7,563.4,0.434,8.96,19.60,1.7
+swap restarts the swing,full,2,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,938.3,0.6,419.4,518.9,0.447,8.90,25.24,71.2
+swap restarts the swing,full,2,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,60,150,on,5000,1352.5,1.7,309.4,1043.1,0.229,11.58,11.92,0.0
+swap restarts the swing,full,2,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1264.1,1.2,309.5,954.6,0.245,11.31,11.91,4.4
+swap restarts the swing,full,2,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,1049.4,0.8,324.9,724.6,0.310,9.72,12.82,106.8
+swap restarts the swing,full,3,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1285.1,1.7,608.2,676.9,0.473,0.00,22.59,0.0
+swap restarts the swing,full,3,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1262.1,1.2,587.4,674.7,0.465,0.00,21.86,0.0
+swap restarts the swing,full,3,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1193.1,0.9,588.4,604.7,0.493,0.00,21.86,50.6
+swap restarts the swing,full,3,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1390.3,1.7,450.2,940.1,0.324,8.00,13.26,0.0
+swap restarts the swing,full,3,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1313.0,1.3,466.5,846.5,0.355,6.45,15.03,17.4
+swap restarts the swing,full,3,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1143.0,0.9,499.7,643.3,0.437,4.43,17.04,119.5
+swap restarts the swing,full,3,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1284.1,1.5,413.2,870.9,0.322,4.54,13.30,0.0
+swap restarts the swing,full,3,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1240.3,1.2,392.8,847.5,0.317,4.22,13.51,7.7
+swap restarts the swing,full,3,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1074.8,0.8,385.2,689.6,0.358,3.25,16.09,101.9
+swap restarts the swing,full,3,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1329.1,1.6,443.3,885.9,0.334,4.95,17.90,0.0
+swap restarts the swing,full,3,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1287.0,1.2,432.2,854.9,0.336,4.37,18.79,5.8
+swap restarts the swing,full,3,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1121.2,0.8,396.3,724.9,0.353,3.41,25.88,96.1
+swap restarts the swing,full,3,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1311.7,2.0,780.9,530.8,0.595,5.04,26.68,0.0
+swap restarts the swing,full,3,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1225.7,1.3,711.5,514.2,0.580,4.82,24.40,0.0
+swap restarts the swing,full,3,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1223.0,0.8,699.8,523.3,0.572,4.85,24.04,0.1
+swap restarts the swing,full,3,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1226.0,1.7,509.0,717.0,0.415,10.10,15.40,0.0
+swap restarts the swing,full,3,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1171.6,1.2,492.0,679.6,0.420,9.72,14.93,8.9
+swap restarts the swing,full,3,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1117.5,0.8,551.5,566.0,0.494,8.25,17.63,85.7
+swap restarts the swing,full,3,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1147.9,1.5,456.9,691.0,0.398,8.03,14.52,0.0
+swap restarts the swing,full,3,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1099.9,1.0,416.2,683.7,0.378,7.96,13.58,1.6
+swap restarts the swing,full,3,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1008.2,0.7,415.6,592.6,0.412,7.12,16.17,71.5
+swap restarts the swing,full,3,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1195.1,1.5,471.8,723.3,0.395,9.13,20.68,0.0
+swap restarts the swing,full,3,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1149.0,1.0,436.9,712.1,0.380,9.00,19.44,0.5
+swap restarts the swing,full,3,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1076.0,0.7,425.2,650.8,0.395,8.94,24.32,60.0
+swap restarts the swing,full,3,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,60,150,on,5000,1629.2,2.0,309.7,1319.4,0.190,11.61,11.93,0.0
+swap restarts the swing,full,3,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1534.7,1.3,308.5,1226.1,0.201,11.45,11.82,1.9
+swap restarts the swing,full,3,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,1248.0,0.9,323.6,924.4,0.259,9.92,12.70,96.4
+swap restarts the swing,full,5,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1602.8,1.8,607.9,994.9,0.379,0.00,22.58,0.0
+swap restarts the swing,full,5,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1575.1,1.3,586.4,988.7,0.372,0.00,21.87,0.0
+swap restarts the swing,full,5,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1520.0,1.0,587.0,933.0,0.386,0.00,21.87,23.6
+swap restarts the swing,full,5,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1662.2,1.9,445.8,1216.5,0.268,8.00,13.25,0.0
+swap restarts the swing,full,5,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1591.5,1.5,457.0,1134.6,0.287,6.86,14.63,11.4
+swap restarts the swing,full,5,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1350.6,1.0,493.9,856.7,0.366,4.66,16.81,109.8
+swap restarts the swing,full,5,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1586.3,1.6,413.4,1172.9,0.261,4.53,13.33,0.0
+swap restarts the swing,full,5,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1556.9,1.2,394.3,1162.7,0.253,4.39,13.14,2.6
+swap restarts the swing,full,5,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1346.7,0.9,388.6,958.0,0.289,3.38,15.81,85.3
+swap restarts the swing,full,5,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1636.0,1.7,444.2,1191.8,0.272,4.96,17.88,0.0
+swap restarts the swing,full,5,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1601.9,1.3,436.6,1165.4,0.273,4.50,17.95,1.6
+swap restarts the swing,full,5,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1411.8,0.9,403.3,1008.5,0.286,3.56,24.71,77.2
+swap restarts the swing,full,5,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1504.7,2.1,775.8,728.9,0.516,5.04,26.67,0.0
+swap restarts the swing,full,5,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1415.0,1.4,709.8,705.2,0.502,4.84,24.39,0.0
+swap restarts the swing,full,5,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1417.9,0.9,698.7,719.2,0.493,4.85,24.03,0.0
+swap restarts the swing,full,5,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1413.4,1.8,506.0,907.5,0.358,10.10,15.40,0.0
+swap restarts the swing,full,5,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1356.7,1.3,482.9,873.7,0.356,9.89,14.61,6.0
+swap restarts the swing,full,5,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1265.7,0.9,540.7,725.1,0.427,8.47,17.21,75.7
+swap restarts the swing,full,5,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1342.3,1.6,456.7,885.6,0.340,7.99,14.53,0.0
+swap restarts the swing,full,5,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1293.5,1.1,416.5,877.0,0.322,7.98,13.51,0.4
+swap restarts the swing,full,5,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1178.8,0.8,413.3,765.5,0.351,7.28,15.70,59.2
+swap restarts the swing,full,5,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1393.0,1.7,467.3,925.7,0.335,9.09,20.64,0.0
+swap restarts the swing,full,5,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1344.4,1.1,434.3,910.2,0.323,8.99,19.39,0.1
+swap restarts the swing,full,5,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1257.0,0.8,425.5,831.5,0.339,8.96,23.44,49.8
+swap restarts the swing,full,5,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,60,150,on,5000,1977.5,2.4,310.8,1666.8,0.157,11.61,11.93,0.0
+swap restarts the swing,full,5,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1876.4,1.6,307.7,1568.7,0.164,11.51,11.78,0.5
+swap restarts the swing,full,5,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,1524.7,1.2,321.2,1203.4,0.211,10.14,12.57,84.3
+swap restarts the swing,light,1,"29/22 bolt-chain, BiS set as it is (Demolisher)",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,881.8,0.9,215.8,666.0,0.245,15.88,8.45,2.2
+swap restarts the swing,light,1,"29/22 bolt-chain, BiS set as it is (Demolisher)",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,736.8,0.5,254.2,482.6,0.345,11.39,11.25,87.4
+swap restarts the swing,light,1,"29/22 bolt-chain, BiS set as it is (Demolisher)",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,649.2,0.4,273.8,375.4,0.422,8.59,13.00,272.9
+swap restarts the swing,light,1,"29/22 loop B, Demolisher, no swap",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,835.4,0.8,147.2,688.2,0.176,17.72,3.26,15.5
+swap restarts the swing,light,1,"29/22 loop B, Demolisher, no swap",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,689.6,0.5,207.8,481.9,0.301,12.38,7.57,116.2
+swap restarts the swing,light,1,"29/22 loop B, Demolisher, no swap",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,609.0,0.4,242.7,366.2,0.399,9.03,10.36,322.1
+swap restarts the swing,light,1,"29/22 bolt-chain, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,840.6,0.8,155.7,684.9,0.185,16.80,8.78,1.3
+swap restarts the swing,light,1,"29/22 bolt-chain, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,693.6,0.5,193.8,499.8,0.279,12.08,12.13,84.5
+swap restarts the swing,light,1,"29/22 bolt-chain, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,600.1,0.4,214.6,385.5,0.358,8.93,14.37,272.9
+swap restarts the swing,light,1,"29/22 bolt-chain, two-hander only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,804.1,0.8,197.8,606.3,0.246,15.35,8.79,6.6
+swap restarts the swing,light,1,"29/22 bolt-chain, two-hander only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,669.0,0.5,234.0,435.0,0.350,10.86,11.59,95.8
+swap restarts the swing,light,1,"29/22 bolt-chain, two-hander only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,588.9,0.3,251.7,337.2,0.427,8.11,13.31,286.0
+swap restarts the swing,light,1,"29/22 loop A, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,851.8,0.8,170.7,681.1,0.200,14.19,8.23,6.5
+swap restarts the swing,light,1,"29/22 loop A, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,691.9,0.5,210.7,481.1,0.305,9.41,12.28,97.0
+swap restarts the swing,light,1,"29/22 loop A, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,597.8,0.3,231.0,366.8,0.386,6.54,14.79,293.0
+swap restarts the swing,light,1,"29/22 loop B, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,844.2,0.9,139.0,705.2,0.165,17.19,5.88,18.5
+swap restarts the swing,light,1,"29/22 loop B, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,677.1,0.5,183.4,493.7,0.271,11.98,10.20,121.0
+swap restarts the swing,light,1,"29/22 loop B, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,581.7,0.3,207.9,373.8,0.357,8.65,12.98,329.5
+swap restarts the swing,light,1,"29/22 loop A, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,772.0,0.8,97.8,674.2,0.127,13.78,0.77,7.5
+swap restarts the swing,light,1,"29/22 loop A, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,627.5,0.5,137.3,490.2,0.219,9.18,5.47,116.4
+swap restarts the swing,light,1,"29/22 loop A, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,545.6,0.3,158.6,387.0,0.291,6.33,8.40,347.3
+swap restarts the swing,light,1,"29/22 loop B, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,816.4,0.8,104.8,711.6,0.128,16.81,2.29,20.5
+swap restarts the swing,light,1,"29/22 loop B, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,650.6,0.5,140.5,510.1,0.216,11.22,6.38,137.8
+swap restarts the swing,light,1,"29/22 loop B, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,560.0,0.3,160.2,399.8,0.286,7.70,8.99,378.3
+swap restarts the swing,light,1,"29/22 bolt-chain, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,854.7,0.7,158.5,696.2,0.185,16.99,8.86,0.6
+swap restarts the swing,light,1,"29/22 bolt-chain, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,718.1,0.5,194.0,524.1,0.270,12.67,11.97,75.9
+swap restarts the swing,light,1,"29/22 bolt-chain, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,630.1,0.3,215.8,414.4,0.342,9.65,14.17,249.8
+swap restarts the swing,light,1,"29/22 bolt-chain, two-hander only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,821.0,0.8,216.5,604.5,0.264,16.56,8.69,1.9
+swap restarts the swing,light,1,"29/22 bolt-chain, two-hander only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,705.0,0.5,266.2,438.8,0.378,11.88,11.88,84.6
+swap restarts the swing,light,1,"29/22 bolt-chain, two-hander only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,634.3,0.4,294.0,340.4,0.463,8.84,13.96,269.4
+swap restarts the swing,light,1,"29/22 loop A, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,872.8,0.8,172.0,700.8,0.197,14.44,8.03,3.9
+swap restarts the swing,light,1,"29/22 loop A, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,714.3,0.5,212.3,501.9,0.297,9.76,12.13,92.5
+swap restarts the swing,light,1,"29/22 loop A, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,625.1,0.3,235.1,389.9,0.376,6.89,14.75,286.1
+swap restarts the swing,light,1,"29/22 loop B, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,874.8,0.9,145.4,729.4,0.166,17.60,6.25,16.6
+swap restarts the swing,light,1,"29/22 loop B, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,704.8,0.5,186.9,517.8,0.265,12.51,10.23,116.3
+swap restarts the swing,light,1,"29/22 loop B, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,610.3,0.3,211.2,399.0,0.346,9.23,12.87,321.0
+swap restarts the swing,light,1,"29/22 loop A, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,799.4,0.8,112.4,687.0,0.141,13.98,0.62,5.7
+swap restarts the swing,light,1,"29/22 loop A, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,666.5,0.5,160.6,505.9,0.241,9.45,5.97,112.3
+swap restarts the swing,light,1,"29/22 loop A, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,589.6,0.3,187.5,402.2,0.318,6.54,9.36,340.2
+swap restarts the swing,light,1,"29/22 loop B, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,848.5,0.8,121.3,727.2,0.143,17.17,2.27,18.6
+swap restarts the swing,light,1,"29/22 loop B, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,688.4,0.5,163.5,524.9,0.238,11.51,6.95,133.9
+swap restarts the swing,light,1,"29/22 loop B, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,603.1,0.3,189.3,413.8,0.314,7.92,10.04,370.7
+swap restarts the swing,light,2,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1040.5,1.5,539.5,501.0,0.518,0.00,22.45,0.0
+swap restarts the swing,light,2,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,867.2,1.0,515.7,351.6,0.595,0.00,21.70,42.0
+swap restarts the swing,light,2,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,781.0,0.6,511.3,269.7,0.655,0.00,21.67,172.3
+swap restarts the swing,light,2,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1034.8,1.5,408.6,626.3,0.395,7.06,14.14,6.0
+swap restarts the swing,light,2,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,120,150,on,5000,824.1,1.0,444.9,379.2,0.540,3.64,17.51,60.7
+swap restarts the swing,light,2,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,300,150,on,5000,748.4,0.6,454.8,293.6,0.608,2.75,18.45,198.1
+swap restarts the swing,light,2,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,987.3,1.3,365.5,621.8,0.370,4.46,13.41,2.4
+swap restarts the swing,light,2,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,771.5,0.9,342.4,429.1,0.444,2.57,17.06,59.1
+swap restarts the swing,light,2,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,694.0,0.5,332.2,361.8,0.479,2.13,18.38,204.7
+swap restarts the swing,light,2,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1017.3,1.3,389.0,628.4,0.382,4.76,18.69,3.2
+swap restarts the swing,light,2,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,769.6,0.8,330.9,438.7,0.430,2.69,29.81,60.8
+swap restarts the swing,light,2,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,682.8,0.5,315.4,367.4,0.462,2.13,33.25,205.2
+swap restarts the swing,light,2,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1106.1,1.7,692.6,413.5,0.626,5.01,26.49,0.0
+swap restarts the swing,light,2,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,947.5,1.2,621.9,325.7,0.656,4.78,24.19,38.7
+swap restarts the swing,light,2,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,870.5,0.7,604.9,265.5,0.695,4.76,23.77,173.3
+swap restarts the swing,light,2,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,60,150,on,5000,985.9,1.5,468.1,517.8,0.475,9.53,16.19,5.0
+swap restarts the swing,light,2,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,120,150,on,5000,839.0,1.1,511.4,327.7,0.609,7.00,19.03,59.1
+swap restarts the swing,light,2,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,300,150,on,5000,794.6,0.7,523.9,270.7,0.659,6.53,20.03,198.8
+swap restarts the swing,light,2,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,927.7,1.3,402.6,525.1,0.434,7.96,14.41,0.1
+swap restarts the swing,light,2,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,772.8,0.9,371.0,401.8,0.480,6.14,17.94,52.6
+swap restarts the swing,light,2,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,717.5,0.6,369.0,348.5,0.514,5.57,20.05,199.2
+swap restarts the swing,light,2,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,963.7,1.3,411.9,551.7,0.427,9.08,20.56,0.2
+swap restarts the swing,light,2,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,805.3,0.8,359.3,445.9,0.446,8.33,31.94,53.9
+swap restarts the swing,light,2,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,749.7,0.5,343.2,406.5,0.458,8.35,37.96,200.4
+swap restarts the swing,light,2,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,60,150,on,5000,1228.3,1.6,274.1,954.1,0.223,11.43,11.84,0.0
+swap restarts the swing,light,2,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,942.8,1.1,297.7,645.0,0.316,7.88,13.76,41.1
+swap restarts the swing,light,2,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,766.6,0.6,311.1,455.5,0.406,5.94,14.85,172.1
+swap restarts the swing,light,3,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1191.2,1.5,539.0,652.2,0.452,0.00,22.46,0.0
+swap restarts the swing,light,3,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,970.6,1.1,515.9,454.7,0.532,0.00,21.70,42.0
+swap restarts the swing,light,3,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,859.2,0.7,510.8,348.4,0.595,0.00,21.67,172.4
+swap restarts the swing,light,3,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1239.3,1.6,410.8,828.5,0.332,7.06,14.20,6.0
+swap restarts the swing,light,3,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,120,150,on,5000,945.9,1.1,447.4,498.5,0.473,3.64,17.55,60.8
+swap restarts the swing,light,3,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,300,150,on,5000,839.7,0.7,456.4,383.3,0.543,2.75,18.48,198.1
+swap restarts the swing,light,3,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1186.3,1.4,368.0,818.3,0.310,4.45,13.41,2.3
+swap restarts the swing,light,3,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,895.3,1.0,343.5,551.8,0.384,2.57,17.07,58.9
+swap restarts the swing,light,3,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,790.7,0.6,333.4,457.3,0.422,2.13,18.40,204.6
+swap restarts the swing,light,3,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1220.7,1.4,392.6,828.1,0.322,4.76,18.73,3.1
+swap restarts the swing,light,3,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,897.9,0.9,331.8,566.1,0.370,2.69,29.90,60.7
+swap restarts the swing,light,3,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,784.6,0.6,316.5,468.2,0.403,2.13,33.25,204.9
+swap restarts the swing,light,3,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1204.5,1.8,694.4,510.1,0.577,5.01,26.52,0.0
+swap restarts the swing,light,3,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1020.4,1.2,622.8,397.6,0.610,4.76,24.21,38.7
+swap restarts the swing,light,3,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,926.7,0.7,605.8,320.9,0.654,4.75,23.78,173.3
+swap restarts the swing,light,3,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1127.5,1.6,471.6,655.8,0.418,9.52,16.23,5.1
+swap restarts the swing,light,3,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,120,150,on,5000,917.2,1.1,512.4,404.9,0.559,6.99,19.05,59.2
+swap restarts the swing,light,3,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,300,150,on,5000,854.5,0.7,525.5,329.0,0.615,6.53,20.04,198.8
+swap restarts the swing,light,3,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1070.2,1.4,406.4,663.8,0.380,7.98,14.45,0.1
+swap restarts the swing,light,3,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,862.9,1.0,373.8,489.1,0.433,6.15,17.98,52.5
+swap restarts the swing,light,3,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,789.4,0.6,371.8,417.6,0.471,5.58,20.09,199.0
+swap restarts the swing,light,3,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1112.4,1.4,417.4,694.9,0.375,9.08,20.56,0.2
+swap restarts the swing,light,3,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,902.0,0.9,361.7,540.3,0.401,8.33,31.98,53.9
+swap restarts the swing,light,3,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,828.1,0.5,344.7,483.4,0.416,8.35,37.99,200.3
+swap restarts the swing,light,3,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,60,150,on,5000,1487.5,1.8,276.6,1210.9,0.186,11.44,11.86,0.0
+swap restarts the swing,light,3,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,1116.5,1.2,299.9,816.6,0.269,7.89,13.77,41.1
+swap restarts the swing,light,3,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,883.2,0.7,312.0,571.2,0.353,5.95,14.86,172.3
+swap restarts the swing,light,5,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1498.3,1.7,542.0,956.2,0.362,0.00,22.47,0.0
+swap restarts the swing,light,5,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1179.4,1.2,518.2,661.2,0.439,0.00,21.71,42.1
+swap restarts the swing,light,5,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,1018.9,0.7,512.4,506.5,0.503,0.00,21.67,172.4
+swap restarts the swing,light,5,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1487.4,1.8,411.1,1076.4,0.276,7.06,14.20,5.9
+swap restarts the swing,light,5,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1101.5,1.2,445.7,655.8,0.405,3.65,17.53,60.6
+swap restarts the swing,light,5,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,300,150,on,5000,959.3,0.7,456.5,502.8,0.476,2.76,18.47,198.1
+swap restarts the swing,light,5,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1472.2,1.5,367.4,1104.8,0.250,4.46,13.41,2.3
+swap restarts the swing,light,5,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1075.6,1.1,344.2,731.4,0.320,2.58,17.07,58.8
+swap restarts the swing,light,5,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,930.2,0.7,333.6,596.6,0.359,2.13,18.41,204.5
+swap restarts the swing,light,5,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1508.5,1.6,393.6,1114.9,0.261,4.78,18.73,3.1
+swap restarts the swing,light,5,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1087.9,1.1,333.5,754.4,0.307,2.69,29.83,60.6
+swap restarts the swing,light,5,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,935.4,0.6,317.3,618.1,0.339,2.13,33.20,204.7
+swap restarts the swing,light,5,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1392.0,2.0,691.8,700.2,0.497,5.02,26.48,0.0
+swap restarts the swing,light,5,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1161.6,1.3,621.0,540.6,0.535,4.77,24.18,38.6
+swap restarts the swing,light,5,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,1035.8,0.8,605.2,430.6,0.584,4.75,23.77,173.3
+swap restarts the swing,light,5,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1303.4,1.7,470.7,832.7,0.361,9.53,16.22,5.0
+swap restarts the swing,light,5,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1022.6,1.2,512.8,509.8,0.501,7.00,19.05,59.0
+swap restarts the swing,light,5,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,300,150,on,5000,933.9,0.8,526.4,407.5,0.564,6.54,20.05,198.8
+swap restarts the swing,light,5,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1261.9,1.5,407.0,855.0,0.322,8.00,14.45,0.1
+swap restarts the swing,light,5,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,988.6,1.1,373.8,614.8,0.378,6.16,17.97,52.6
+swap restarts the swing,light,5,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,892.2,0.7,371.7,520.5,0.417,5.59,20.09,199.1
+swap restarts the swing,light,5,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1310.8,1.6,418.3,892.5,0.319,9.10,20.59,0.2
+swap restarts the swing,light,5,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1041.2,1.1,362.4,678.8,0.348,8.34,31.96,53.9
+swap restarts the swing,light,5,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,947.4,0.6,345.1,602.3,0.364,8.36,37.99,200.5
+swap restarts the swing,light,5,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,60,150,on,5000,1799.5,2.2,275.6,1523.9,0.153,11.44,11.86,0.0
+swap restarts the swing,light,5,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,1343.5,1.4,299.6,1043.8,0.223,7.89,13.77,41.1
+swap restarts the swing,light,5,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,1042.0,0.9,312.3,729.7,0.300,5.96,14.86,172.3
+swap leaves the swing,full,1,"29/22 bolt-chain, BiS set as it is (Demolisher)",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,949.5,0.8,233.5,716.1,0.246,16.02,8.26,0.0
+swap leaves the swing,full,1,"29/22 bolt-chain, BiS set as it is (Demolisher)",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,933.1,0.5,230.3,702.9,0.247,15.96,8.16,2.0
+swap leaves the swing,full,1,"29/22 bolt-chain, BiS set as it is (Demolisher)",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,892.0,0.4,248.9,643.1,0.279,14.53,9.12,67.2
+swap leaves the swing,full,1,"29/22 loop B, Demolisher, no swap",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,941.2,0.8,127.2,814.0,0.135,20.50,1.00,0.0
+swap leaves the swing,full,1,"29/22 loop B, Demolisher, no swap",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,881.4,0.6,163.0,718.4,0.185,17.95,3.05,41.5
+swap leaves the swing,full,1,"29/22 loop B, Demolisher, no swap",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,827.3,0.4,198.1,629.2,0.239,15.53,5.11,162.6
+swap leaves the swing,full,1,"29/22 bolt-chain, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,886.2,0.8,174.8,711.4,0.197,16.91,8.57,0.0
+swap leaves the swing,full,1,"29/22 bolt-chain, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,873.8,0.5,172.0,701.8,0.197,16.82,8.51,0.0
+swap leaves the swing,full,1,"29/22 bolt-chain, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,851.0,0.4,181.3,669.8,0.213,16.02,9.10,32.9
+swap leaves the swing,full,1,"29/22 bolt-chain, two-hander only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,884.0,0.8,211.0,673.0,0.239,16.02,8.26,0.0
+swap leaves the swing,full,1,"29/22 bolt-chain, two-hander only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,864.2,0.5,211.2,652.9,0.244,15.76,8.30,6.9
+swap leaves the swing,full,1,"29/22 bolt-chain, two-hander only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,820.7,0.4,230.0,590.7,0.280,14.17,9.38,82.9
+swap leaves the swing,full,1,"29/22 loop A, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,945.2,0.8,184.3,760.9,0.195,15.00,7.50,0.0
+swap leaves the swing,full,1,"29/22 loop A, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,920.3,0.6,190.9,729.4,0.207,14.50,7.94,9.6
+swap leaves the swing,full,1,"29/22 loop A, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,864.3,0.4,208.3,656.0,0.241,12.69,9.44,95.7
+swap leaves the swing,full,1,"29/22 loop B, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,991.2,0.9,134.1,857.1,0.135,20.50,4.02,0.0
+swap leaves the swing,full,1,"29/22 loop B, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,914.8,0.6,159.4,755.3,0.174,17.91,5.97,42.7
+swap leaves the swing,full,1,"29/22 loop B, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,846.9,0.5,181.7,665.1,0.215,15.60,7.70,162.6
+swap leaves the swing,full,1,"29/22 loop A, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,894.7,0.8,224.2,670.5,0.251,12.52,9.80,0.0
+swap leaves the swing,full,1,"29/22 loop A, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,892.0,0.5,224.8,667.2,0.252,12.19,9.87,0.2
+swap leaves the swing,full,1,"29/22 loop A, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,863.4,0.4,231.9,631.5,0.269,11.32,10.59,54.9
+swap leaves the swing,full,1,"29/22 loop B, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,988.7,0.9,141.0,847.6,0.143,20.00,3.86,0.0
+swap leaves the swing,full,1,"29/22 loop B, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,919.2,0.6,165.9,753.3,0.180,17.14,6.28,52.6
+swap leaves the swing,full,1,"29/22 loop B, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,854.9,0.5,190.0,664.8,0.222,14.25,8.57,202.0
+swap leaves the swing,full,1,"29/22 bolt-chain, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,904.1,0.8,172.4,731.7,0.191,16.98,8.71,0.0
+swap leaves the swing,full,1,"29/22 bolt-chain, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,892.3,0.5,169.2,723.1,0.190,16.99,8.58,0.0
+swap leaves the swing,full,1,"29/22 bolt-chain, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,874.5,0.4,176.2,698.3,0.201,16.40,9.01,23.8
+swap leaves the swing,full,1,"29/22 bolt-chain, two-hander only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,877.3,0.8,237.6,639.7,0.271,16.71,8.50,0.0
+swap leaves the swing,full,1,"29/22 bolt-chain, two-hander only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,865.4,0.5,233.5,631.9,0.270,16.62,8.40,0.3
+swap leaves the swing,full,1,"29/22 bolt-chain, two-hander only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,841.9,0.4,248.8,593.1,0.296,15.58,9.15,42.2
+swap leaves the swing,full,1,"29/22 loop A, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,949.6,0.8,182.8,766.8,0.193,15.00,7.50,0.0
+swap leaves the swing,full,1,"29/22 loop A, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,932.6,0.5,187.8,744.8,0.201,14.72,7.78,3.5
+swap leaves the swing,full,1,"29/22 loop A, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,882.6,0.4,202.1,680.5,0.229,13.18,9.09,74.3
+swap leaves the swing,full,1,"29/22 loop B, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,997.0,0.9,130.8,866.2,0.131,20.50,3.90,0.0
+swap leaves the swing,full,1,"29/22 loop B, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,932.3,0.6,152.5,779.8,0.164,18.32,5.58,37.2
+swap leaves the swing,full,1,"29/22 loop B, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,866.8,0.5,172.7,694.1,0.199,16.20,7.19,146.8
+swap leaves the swing,full,1,"29/22 loop A, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,928.9,0.8,255.7,673.2,0.275,12.28,10.28,0.0
+swap leaves the swing,full,1,"29/22 loop A, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,922.0,0.5,252.0,670.0,0.273,12.06,10.15,0.0
+swap leaves the swing,full,1,"29/22 loop A, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,904.6,0.4,255.1,649.5,0.282,11.62,10.55,30.2
+swap leaves the swing,full,1,"29/22 loop B, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1016.3,0.9,158.7,857.6,0.156,20.00,4.06,0.0
+swap leaves the swing,full,1,"29/22 loop B, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,954.1,0.6,180.2,773.9,0.189,17.52,6.23,47.5
+swap leaves the swing,full,1,"29/22 loop B, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,894.1,0.5,203.3,690.8,0.227,14.81,8.41,187.2
+swap leaves the swing,full,2,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1129.3,1.6,609.0,520.4,0.539,0.00,22.58,0.0
+swap leaves the swing,full,2,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1105.3,1.1,587.4,517.8,0.531,0.00,21.86,0.0
+swap leaves the swing,full,2,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1044.7,0.8,587.3,457.5,0.562,0.00,21.86,61.4
+swap leaves the swing,full,2,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1153.3,1.6,441.0,712.3,0.382,8.00,13.16,0.0
+swap leaves the swing,full,2,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1090.1,1.2,465.5,624.6,0.427,6.06,15.29,22.9
+swap leaves the swing,full,2,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,984.6,0.8,498.3,486.3,0.506,4.20,17.21,128.2
+swap leaves the swing,full,2,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1125.5,1.4,484.4,641.1,0.430,4.17,17.46,0.0
+swap leaves the swing,full,2,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1088.5,1.1,455.0,633.5,0.418,3.94,17.35,7.2
+swap leaves the swing,full,2,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,949.0,0.7,423.0,525.9,0.446,3.11,18.61,103.8
+swap leaves the swing,full,2,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1153.5,1.5,510.2,643.3,0.442,4.21,20.98,0.0
+swap leaves the swing,full,2,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1118.7,1.1,476.1,642.5,0.426,4.17,21.02,7.0
+swap leaves the swing,full,2,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,975.9,0.7,426.9,549.0,0.437,3.28,27.59,101.3
+swap leaves the swing,full,2,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1211.1,1.9,778.7,432.4,0.643,5.05,26.72,0.0
+swap leaves the swing,full,2,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1129.6,1.3,709.4,420.2,0.628,4.83,24.41,0.0
+swap leaves the swing,full,2,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1125.0,0.8,699.1,425.9,0.621,4.86,24.04,0.7
+swap leaves the swing,full,2,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1070.5,1.6,505.4,565.1,0.472,10.09,15.38,0.0
+swap leaves the swing,full,2,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1024.5,1.1,496.9,527.5,0.485,9.48,15.28,12.5
+swap leaves the swing,full,2,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1002.9,0.7,556.1,446.9,0.554,8.02,17.96,95.7
+swap leaves the swing,full,2,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1064.6,1.5,501.6,563.0,0.471,8.59,18.13,0.0
+swap leaves the swing,full,2,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1014.7,1.0,459.8,555.0,0.453,8.44,16.90,2.7
+swap leaves the swing,full,2,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,930.6,0.7,447.7,482.9,0.481,7.41,18.79,79.5
+swap leaves the swing,full,2,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1093.4,1.4,511.2,582.1,0.468,9.61,23.85,0.0
+swap leaves the swing,full,2,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1050.5,1.0,474.8,575.7,0.452,9.41,21.85,1.4
+swap leaves the swing,full,2,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,983.6,0.6,457.0,526.6,0.465,9.18,26.74,67.5
+swap leaves the swing,full,2,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,60,150,on,5000,1352.5,1.7,309.4,1043.1,0.229,11.58,11.92,0.0
+swap leaves the swing,full,2,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1264.1,1.2,309.5,954.6,0.245,11.31,11.91,4.4
+swap leaves the swing,full,2,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,1049.4,0.8,324.9,724.6,0.310,9.72,12.82,106.8
+swap leaves the swing,full,3,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1285.1,1.7,608.2,676.9,0.473,0.00,22.59,0.0
+swap leaves the swing,full,3,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1262.1,1.2,587.4,674.7,0.465,0.00,21.86,0.0
+swap leaves the swing,full,3,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1193.1,0.9,588.4,604.7,0.493,0.00,21.86,50.6
+swap leaves the swing,full,3,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1390.3,1.7,450.2,940.1,0.324,8.00,13.26,0.0
+swap leaves the swing,full,3,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1313.0,1.3,466.5,846.5,0.355,6.45,15.03,17.4
+swap leaves the swing,full,3,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1143.0,0.9,499.7,643.3,0.437,4.43,17.04,119.5
+swap leaves the swing,full,3,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1333.3,1.5,487.0,846.2,0.365,4.18,17.48,0.0
+swap leaves the swing,full,3,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1303.2,1.1,459.3,843.9,0.352,4.09,17.15,3.4
+swap leaves the swing,full,3,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1127.4,0.8,429.5,697.9,0.381,3.19,18.52,93.1
+swap leaves the swing,full,3,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1366.4,1.6,516.7,849.7,0.378,4.21,21.01,0.0
+swap leaves the swing,full,3,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1338.9,1.2,486.5,852.4,0.363,4.28,20.31,3.2
+swap leaves the swing,full,3,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1166.2,0.8,436.5,729.7,0.374,3.37,26.89,89.6
+swap leaves the swing,full,3,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1311.7,2.0,780.9,530.8,0.595,5.04,26.68,0.0
+swap leaves the swing,full,3,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1225.7,1.3,711.5,514.2,0.580,4.82,24.40,0.0
+swap leaves the swing,full,3,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1223.0,0.8,699.8,523.3,0.572,4.85,24.04,0.1
+swap leaves the swing,full,3,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1226.0,1.7,509.0,717.0,0.415,10.10,15.40,0.0
+swap leaves the swing,full,3,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1171.6,1.2,492.0,679.6,0.420,9.72,14.93,8.9
+swap leaves the swing,full,3,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1117.5,0.8,551.5,566.0,0.494,8.25,17.63,85.7
+swap leaves the swing,full,3,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1216.2,1.6,504.5,711.7,0.415,8.59,18.12,0.0
+swap leaves the swing,full,3,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1165.4,1.1,462.1,703.4,0.396,8.51,16.79,0.9
+swap leaves the swing,full,3,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1062.3,0.8,451.6,610.7,0.425,7.59,18.49,66.3
+swap leaves the swing,full,3,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1253.8,1.5,518.5,735.3,0.414,9.65,23.89,0.0
+swap leaves the swing,full,3,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1205.5,1.0,478.6,726.8,0.397,9.45,21.75,0.3
+swap leaves the swing,full,3,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1123.4,0.7,462.9,660.5,0.412,9.24,25.92,56.4
+swap leaves the swing,full,3,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,60,150,on,5000,1629.2,2.0,309.7,1319.4,0.190,11.61,11.93,0.0
+swap leaves the swing,full,3,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1534.7,1.3,308.5,1226.1,0.201,11.45,11.82,1.9
+swap leaves the swing,full,3,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,1248.0,0.9,323.6,924.4,0.259,9.92,12.70,96.4
+swap leaves the swing,full,5,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1602.8,1.8,607.9,994.9,0.379,0.00,22.58,0.0
+swap leaves the swing,full,5,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1575.1,1.3,586.4,988.7,0.372,0.00,21.87,0.0
+swap leaves the swing,full,5,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1520.0,1.0,587.0,933.0,0.386,0.00,21.87,23.6
+swap leaves the swing,full,5,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1662.2,1.9,445.8,1216.5,0.268,8.00,13.25,0.0
+swap leaves the swing,full,5,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1591.5,1.5,457.0,1134.6,0.287,6.86,14.63,11.4
+swap leaves the swing,full,5,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1350.6,1.0,493.9,856.7,0.366,4.66,16.81,109.8
+swap leaves the swing,full,5,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1632.0,1.7,484.8,1147.3,0.297,4.18,17.46,0.0
+swap leaves the swing,full,5,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1612.0,1.2,459.3,1152.7,0.285,4.19,16.98,0.7
+swap leaves the swing,full,5,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1409.2,1.0,434.9,974.3,0.309,3.30,18.35,75.5
+swap leaves the swing,full,5,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1672.7,1.8,515.9,1156.8,0.308,4.22,21.02,0.0
+swap leaves the swing,full,5,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1650.1,1.3,488.9,1161.2,0.296,4.33,19.90,0.6
+swap leaves the swing,full,5,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1463.7,1.0,443.1,1020.6,0.303,3.55,25.84,71.0
+swap leaves the swing,full,5,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1504.7,2.1,775.8,728.9,0.516,5.04,26.67,0.0
+swap leaves the swing,full,5,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1415.0,1.4,709.8,705.2,0.502,4.84,24.39,0.0
+swap leaves the swing,full,5,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1417.9,0.9,698.7,719.2,0.493,4.85,24.03,0.0
+swap leaves the swing,full,5,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1413.4,1.8,506.0,907.5,0.358,10.10,15.40,0.0
+swap leaves the swing,full,5,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1356.7,1.3,482.9,873.7,0.356,9.89,14.61,6.0
+swap leaves the swing,full,5,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1265.7,0.9,540.7,725.1,0.427,8.47,17.21,75.7
+swap leaves the swing,full,5,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1417.8,1.7,505.2,912.6,0.356,8.59,18.15,0.0
+swap leaves the swing,full,5,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1363.4,1.2,462.5,900.9,0.339,8.53,16.76,0.2
+swap leaves the swing,full,5,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1243.3,0.8,453.5,789.8,0.365,7.79,18.15,54.1
+swap leaves the swing,full,5,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1456.8,1.7,517.6,939.3,0.355,9.64,23.95,0.0
+swap leaves the swing,full,5,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,1403.5,1.1,478.4,925.0,0.341,9.45,21.72,0.0
+swap leaves the swing,full,5,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1307.3,0.8,464.7,842.6,0.355,9.28,25.13,46.9
+swap leaves the swing,full,5,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,60,150,on,5000,1977.5,2.4,310.8,1666.8,0.157,11.61,11.93,0.0
+swap leaves the swing,full,5,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1876.4,1.6,307.7,1568.7,0.164,11.51,11.78,0.5
+swap leaves the swing,full,5,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,1524.7,1.2,321.2,1203.4,0.211,10.14,12.57,84.3
+swap leaves the swing,light,1,"29/22 bolt-chain, BiS set as it is (Demolisher)",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,881.8,0.9,215.8,666.0,0.245,15.88,8.45,2.2
+swap leaves the swing,light,1,"29/22 bolt-chain, BiS set as it is (Demolisher)",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,736.8,0.5,254.2,482.6,0.345,11.39,11.25,87.4
+swap leaves the swing,light,1,"29/22 bolt-chain, BiS set as it is (Demolisher)",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,649.2,0.4,273.8,375.4,0.422,8.59,13.00,272.9
+swap leaves the swing,light,1,"29/22 loop B, Demolisher, no swap",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,835.4,0.8,147.2,688.2,0.176,17.72,3.26,15.5
+swap leaves the swing,light,1,"29/22 loop B, Demolisher, no swap",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,689.6,0.5,207.8,481.9,0.301,12.38,7.57,116.2
+swap leaves the swing,light,1,"29/22 loop B, Demolisher, no swap",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,609.0,0.4,242.7,366.2,0.399,9.03,10.36,322.1
+swap leaves the swing,light,1,"29/22 bolt-chain, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,840.6,0.8,155.7,684.9,0.185,16.80,8.78,1.3
+swap leaves the swing,light,1,"29/22 bolt-chain, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,693.6,0.5,193.8,499.8,0.279,12.08,12.13,84.5
+swap leaves the swing,light,1,"29/22 bolt-chain, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,600.1,0.4,214.6,385.5,0.358,8.93,14.37,272.9
+swap leaves the swing,light,1,"29/22 bolt-chain, two-hander only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,804.1,0.8,197.8,606.3,0.246,15.35,8.79,6.6
+swap leaves the swing,light,1,"29/22 bolt-chain, two-hander only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,669.0,0.5,234.0,435.0,0.350,10.86,11.59,95.8
+swap leaves the swing,light,1,"29/22 bolt-chain, two-hander only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,588.9,0.3,251.7,337.2,0.427,8.11,13.31,286.0
+swap leaves the swing,light,1,"29/22 loop A, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,851.8,0.8,170.7,681.1,0.200,14.19,8.23,6.5
+swap leaves the swing,light,1,"29/22 loop A, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,691.9,0.5,210.7,481.1,0.305,9.41,12.28,97.0
+swap leaves the swing,light,1,"29/22 loop A, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,597.8,0.3,231.0,366.8,0.386,6.54,14.79,293.0
+swap leaves the swing,light,1,"29/22 loop B, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,844.2,0.9,139.0,705.2,0.165,17.19,5.88,18.5
+swap leaves the swing,light,1,"29/22 loop B, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,677.1,0.5,183.4,493.7,0.271,11.98,10.20,121.0
+swap leaves the swing,light,1,"29/22 loop B, staff only [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,581.7,0.3,207.9,373.8,0.357,8.65,12.98,329.5
+swap leaves the swing,light,1,"29/22 loop A, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,829.0,0.8,194.6,634.4,0.235,12.12,9.52,1.1
+swap leaves the swing,light,1,"29/22 loop A, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,698.0,0.5,217.1,480.9,0.311,8.49,12.58,100.0
+swap leaves the swing,light,1,"29/22 loop A, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,614.4,0.3,229.2,385.2,0.373,5.94,14.69,325.7
+swap leaves the swing,light,1,"29/22 loop B, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,862.2,0.9,145.8,716.4,0.169,16.84,6.26,20.3
+swap leaves the swing,light,1,"29/22 loop B, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,699.4,0.5,185.8,513.7,0.266,11.22,10.69,137.3
+swap leaves the swing,light,1,"29/22 loop B, swap for Stormstrike [Ironbark Staff / Arcanite Reaper]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,611.4,0.3,208.0,403.4,0.340,7.69,13.46,377.7
+swap leaves the swing,light,1,"29/22 bolt-chain, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,854.7,0.7,158.5,696.2,0.185,16.99,8.86,0.6
+swap leaves the swing,light,1,"29/22 bolt-chain, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,718.1,0.5,194.0,524.1,0.270,12.67,11.97,75.9
+swap leaves the swing,light,1,"29/22 bolt-chain, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,630.1,0.3,215.8,414.4,0.342,9.65,14.17,249.8
+swap leaves the swing,light,1,"29/22 bolt-chain, two-hander only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,821.0,0.8,216.5,604.5,0.264,16.56,8.69,1.9
+swap leaves the swing,light,1,"29/22 bolt-chain, two-hander only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,705.0,0.5,266.2,438.8,0.378,11.88,11.88,84.6
+swap leaves the swing,light,1,"29/22 bolt-chain, two-hander only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,634.3,0.4,294.0,340.4,0.463,8.84,13.96,269.4
+swap leaves the swing,light,1,"29/22 loop A, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,872.8,0.8,172.0,700.8,0.197,14.44,8.03,3.9
+swap leaves the swing,light,1,"29/22 loop A, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,714.3,0.5,212.3,501.9,0.297,9.76,12.13,92.5
+swap leaves the swing,light,1,"29/22 loop A, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,625.1,0.3,235.1,389.9,0.376,6.89,14.75,286.1
+swap leaves the swing,light,1,"29/22 loop B, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,874.8,0.9,145.4,729.4,0.166,17.60,6.25,16.6
+swap leaves the swing,light,1,"29/22 loop B, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,704.8,0.5,186.9,517.8,0.265,12.51,10.23,116.3
+swap leaves the swing,light,1,"29/22 loop B, staff only [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,610.3,0.3,211.2,399.0,0.346,9.23,12.87,321.0
+swap leaves the swing,light,1,"29/22 loop A, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,862.9,0.8,219.2,643.7,0.254,12.17,9.77,0.7
+swap leaves the swing,light,1,"29/22 loop A, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,738.0,0.5,242.0,495.9,0.328,8.71,12.87,95.9
+swap leaves the swing,light,1,"29/22 loop A, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,657.0,0.4,256.4,400.6,0.390,6.14,15.13,318.3
+swap leaves the swing,light,1,"29/22 loop B, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,895.3,0.9,162.0,733.3,0.181,17.17,6.25,18.6
+swap leaves the swing,light,1,"29/22 loop B, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,736.0,0.5,206.9,529.1,0.281,11.48,10.96,133.8
+swap leaves the swing,light,1,"29/22 loop B, swap for Stormstrike [Jin'do's Judgement / Dark Edge of Insanity]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,649.4,0.4,231.8,417.5,0.357,7.90,13.91,371.2
+swap leaves the swing,light,2,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1040.5,1.5,539.5,501.0,0.518,0.00,22.45,0.0
+swap leaves the swing,light,2,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,867.2,1.0,515.7,351.6,0.595,0.00,21.70,42.0
+swap leaves the swing,light,2,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,781.0,0.6,511.3,269.7,0.655,0.00,21.67,172.3
+swap leaves the swing,light,2,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1034.8,1.5,408.6,626.3,0.395,7.06,14.14,6.0
+swap leaves the swing,light,2,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,120,150,on,5000,824.1,1.0,444.9,379.2,0.540,3.64,17.51,60.7
+swap leaves the swing,light,2,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,300,150,on,5000,748.4,0.6,454.8,293.6,0.608,2.75,18.45,198.1
+swap leaves the swing,light,2,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1041.0,1.3,431.5,609.5,0.414,4.13,17.44,1.4
+swap leaves the swing,light,2,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,802.6,0.9,381.4,421.2,0.475,2.43,19.22,57.0
+swap leaves the swing,light,2,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,713.6,0.6,354.9,358.8,0.497,2.07,19.78,202.2
+swap leaves the swing,light,2,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1065.4,1.4,452.2,613.1,0.424,4.19,21.08,1.9
+swap leaves the swing,light,2,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,794.1,0.9,357.2,436.9,0.450,2.52,31.08,59.0
+swap leaves the swing,light,2,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,699.2,0.5,331.2,368.0,0.474,2.07,34.43,204.8
+swap leaves the swing,light,2,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1106.1,1.7,692.6,413.5,0.626,5.01,26.49,0.0
+swap leaves the swing,light,2,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,947.5,1.2,621.9,325.7,0.656,4.78,24.19,38.7
+swap leaves the swing,light,2,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,870.5,0.7,604.9,265.5,0.695,4.76,23.77,173.3
+swap leaves the swing,light,2,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,60,150,on,5000,985.9,1.5,468.1,517.8,0.475,9.53,16.19,5.0
+swap leaves the swing,light,2,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,120,150,on,5000,839.0,1.1,511.4,327.7,0.609,7.00,19.03,59.1
+swap leaves the swing,light,2,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,300,150,on,5000,794.6,0.7,523.9,270.7,0.659,6.53,20.03,198.8
+swap leaves the swing,light,2,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,991.0,1.3,448.6,542.4,0.453,8.59,18.05,0.1
+swap leaves the swing,light,2,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,807.6,0.9,398.2,409.3,0.493,6.49,20.07,52.9
+swap leaves the swing,light,2,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,737.7,0.6,383.4,354.3,0.520,5.78,21.35,199.9
+swap leaves the swing,light,2,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1018.7,1.3,455.9,562.7,0.448,9.64,23.76,0.1
+swap leaves the swing,light,2,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,834.0,0.8,382.7,451.3,0.459,8.62,33.54,54.1
+swap leaves the swing,light,2,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,767.9,0.5,356.5,411.4,0.464,8.54,39.09,200.7
+swap leaves the swing,light,2,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,60,150,on,5000,1228.3,1.6,274.1,954.1,0.223,11.43,11.84,0.0
+swap leaves the swing,light,2,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,942.8,1.1,297.7,645.0,0.316,7.88,13.76,41.1
+swap leaves the swing,light,2,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,766.6,0.6,311.1,455.5,0.406,5.94,14.85,172.1
+swap leaves the swing,light,3,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1191.2,1.5,539.0,652.2,0.452,0.00,22.46,0.0
+swap leaves the swing,light,3,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,970.6,1.1,515.9,454.7,0.532,0.00,21.70,42.0
+swap leaves the swing,light,3,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,859.2,0.7,510.8,348.4,0.595,0.00,21.67,172.4
+swap leaves the swing,light,3,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1239.3,1.6,410.8,828.5,0.332,7.06,14.20,6.0
+swap leaves the swing,light,3,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,120,150,on,5000,945.9,1.1,447.4,498.5,0.473,3.64,17.55,60.8
+swap leaves the swing,light,3,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,300,150,on,5000,839.7,0.7,456.4,383.3,0.543,2.75,18.48,198.1
+swap leaves the swing,light,3,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1238.0,1.4,433.4,804.6,0.350,4.13,17.45,1.4
+swap leaves the swing,light,3,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,925.0,1.0,381.9,543.1,0.413,2.43,19.24,57.0
+swap leaves the swing,light,3,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,811.0,0.6,356.6,454.3,0.440,2.06,19.81,202.3
+swap leaves the swing,light,3,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1265.1,1.5,457.0,808.1,0.361,4.20,21.09,1.9
+swap leaves the swing,light,3,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,922.4,0.9,360.2,562.2,0.390,2.51,31.09,59.1
+swap leaves the swing,light,3,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,801.5,0.6,333.2,468.3,0.416,2.07,34.41,204.7
+swap leaves the swing,light,3,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1204.5,1.8,694.4,510.1,0.577,5.01,26.52,0.0
+swap leaves the swing,light,3,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1020.4,1.2,622.8,397.6,0.610,4.76,24.21,38.7
+swap leaves the swing,light,3,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,926.7,0.7,605.8,320.9,0.654,4.75,23.78,173.3
+swap leaves the swing,light,3,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1127.5,1.6,471.6,655.8,0.418,9.52,16.23,5.1
+swap leaves the swing,light,3,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,120,150,on,5000,917.2,1.1,512.4,404.9,0.559,6.99,19.05,59.2
+swap leaves the swing,light,3,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,300,150,on,5000,854.5,0.7,525.5,329.0,0.615,6.53,20.04,198.8
+swap leaves the swing,light,3,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1136.3,1.4,451.8,684.5,0.398,8.61,18.09,0.1
+swap leaves the swing,light,3,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,897.7,1.0,400.5,497.2,0.446,6.49,20.08,52.9
+swap leaves the swing,light,3,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,807.9,0.6,384.7,423.2,0.476,5.78,21.36,199.9
+swap leaves the swing,light,3,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1171.9,1.4,463.3,708.6,0.395,9.63,23.77,0.1
+swap leaves the swing,light,3,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,934.1,0.9,387.3,546.8,0.415,8.62,33.55,53.9
+swap leaves the swing,light,3,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,847.0,0.5,358.2,488.8,0.423,8.53,39.10,200.6
+swap leaves the swing,light,3,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,60,150,on,5000,1487.5,1.8,276.6,1210.9,0.186,11.44,11.86,0.0
+swap leaves the swing,light,3,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,1116.5,1.2,299.9,816.6,0.269,7.89,13.77,41.1
+swap leaves the swing,light,3,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,883.2,0.7,312.0,571.2,0.353,5.95,14.86,172.3
+swap leaves the swing,light,5,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1498.3,1.7,542.0,956.2,0.362,0.00,22.47,0.0
+swap leaves the swing,light,5,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1179.4,1.2,518.2,661.2,0.439,0.00,21.71,42.1
+swap leaves the swing,light,5,"29/22 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,1018.9,0.7,512.4,506.5,0.503,0.00,21.67,172.4
+swap leaves the swing,light,5,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1487.4,1.8,411.1,1076.4,0.276,7.06,14.20,5.9
+swap leaves the swing,light,5,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1101.5,1.2,445.7,655.8,0.405,3.65,17.53,60.6
+swap leaves the swing,light,5,29/22 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,300,150,on,5000,959.3,0.7,456.5,502.8,0.476,2.76,18.47,198.1
+swap leaves the swing,light,5,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1527.0,1.6,433.4,1093.6,0.284,4.14,17.45,1.4
+swap leaves the swing,light,5,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1108.9,1.1,383.9,725.0,0.346,2.43,19.24,56.9
+swap leaves the swing,light,5,"29/22 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,951.8,0.7,357.0,594.8,0.375,2.07,19.80,202.0
+swap leaves the swing,light,5,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1554.4,1.7,456.4,1098.0,0.294,4.19,21.08,1.9
+swap leaves the swing,light,5,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1113.3,1.1,359.5,753.9,0.323,2.51,31.13,59.1
+swap leaves the swing,light,5,"29/22 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,955.0,0.7,333.4,621.6,0.349,2.07,34.42,204.7
+swap leaves the swing,light,5,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1392.0,2.0,691.8,700.2,0.497,5.02,26.48,0.0
+swap leaves the swing,light,5,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1161.6,1.3,621.0,540.6,0.535,4.77,24.18,38.6
+swap leaves the swing,light,5,"8/36/7 melee, Magma + Fire Nova, no Chain Lightning",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,1035.8,0.8,605.2,430.6,0.584,4.75,23.77,173.3
+swap leaves the swing,light,5,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1303.4,1.7,470.7,832.7,0.361,9.53,16.22,5.0
+swap leaves the swing,light,5,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1022.6,1.2,512.8,509.8,0.501,7.00,19.05,59.0
+swap leaves the swing,light,5,8/36/7 melee + Chain Lightning on the two-hander,testdata/forever-enh-bis.gear.json,false,300,150,on,5000,933.9,0.8,526.4,407.5,0.564,6.54,20.05,198.8
+swap leaves the swing,light,5,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1332.5,1.6,450.7,881.8,0.338,8.59,18.05,0.1
+swap leaves the swing,light,5,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1025.6,1.1,400.5,625.1,0.390,6.49,20.07,53.0
+swap leaves the swing,light,5,"8/36/7 melee + Chain Lightning, swap to a caster staff",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,912.3,0.7,385.3,527.0,0.422,5.78,21.37,200.2
+swap leaves the swing,light,5,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1365.5,1.6,458.4,907.1,0.336,9.62,23.80,0.1
+swap leaves the swing,light,5,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1068.6,1.1,385.3,683.3,0.361,8.61,33.58,53.9
+swap leaves the swing,light,5,"8/36/7 melee + Chain Lightning, swap to caster one-hand and off-hand",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,965.0,0.6,358.0,607.0,0.371,8.53,39.10,200.7
+swap leaves the swing,light,5,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,60,150,on,5000,1799.5,2.2,275.6,1523.9,0.153,11.44,11.86,0.0
+swap leaves the swing,light,5,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,1343.5,1.4,299.6,1043.8,0.223,7.89,13.77,41.1
+swap leaves the swing,light,5,29/22 weave Chain Lightning in its own BiS set,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,1042.0,0.9,312.3,729.7,0.300,5.96,14.86,172.3

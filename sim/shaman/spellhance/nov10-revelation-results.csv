@@ -1,0 +1,97 @@
+buffs,targets,build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+full,1,"caster enchant: bolts and shocks, no Stormstrike",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1004.0,0.8,6.4,997.6,0.006,24.00,0.50,0.0
+full,1,"caster enchant: bolts and shocks, no Stormstrike",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,951.5,0.5,22.1,929.4,0.023,21.77,1.78,30.2
+full,1,"caster enchant: bolts and shocks, no Stormstrike",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,878.2,0.4,49.6,828.7,0.056,18.46,3.97,145.4
+full,1,"Revelation: bolts and shocks, no Stormstrike",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,991.0,0.7,6.4,984.6,0.006,24.00,0.50,0.0
+full,1,"Revelation: bolts and shocks, no Stormstrike",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,938.0,0.5,22.4,915.6,0.024,21.75,1.80,30.6
+full,1,"Revelation: bolts and shocks, no Stormstrike",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,866.2,0.4,49.5,816.7,0.057,18.45,3.98,145.9
+full,1,caster enchant: Clearcasting combo,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,981.6,0.8,32.9,948.7,0.033,26.08,0.52,0.0
+full,1,caster enchant: Clearcasting combo,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,950.5,0.5,33.2,917.3,0.035,25.56,0.66,11.4
+full,1,caster enchant: Clearcasting combo,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,873.0,0.4,48.2,824.8,0.055,22.43,2.21,105.7
+full,1,"Revelation: Clearcasting combo, Revelation spent on whatever is next",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,966.2,0.8,33.1,933.1,0.034,26.07,0.52,0.0
+full,1,"Revelation: Clearcasting combo, Revelation spent on whatever is next",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,935.9,0.5,33.2,902.7,0.035,25.57,0.65,11.3
+full,1,"Revelation: Clearcasting combo, Revelation spent on whatever is next",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,859.7,0.4,48.1,811.6,0.056,22.44,2.21,105.4
+full,1,"Revelation: Stormstrike on cooldown, Chain Lightning under Revelation or Clearcasting",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,937.8,0.8,86.7,851.1,0.092,22.97,0.58,0.0
+full,1,"Revelation: Stormstrike on cooldown, Chain Lightning under Revelation or Clearcasting",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,909.5,0.5,85.8,823.7,0.094,22.44,0.86,9.2
+full,1,"Revelation: Stormstrike on cooldown, Chain Lightning under Revelation or Clearcasting",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,849.1,0.4,113.2,735.9,0.133,19.27,3.05,102.8
+full,1,"Revelation: the same, bolts wait up to 4 s for Chain Lightning",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,935.6,0.8,87.3,848.3,0.093,22.86,0.63,0.0
+full,1,"Revelation: the same, bolts wait up to 4 s for Chain Lightning",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,908.5,0.5,86.9,821.6,0.096,22.35,0.90,9.4
+full,1,"Revelation: the same, bolts wait up to 4 s for Chain Lightning",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,847.9,0.4,114.0,733.9,0.134,19.19,3.09,103.1
+full,2,"caster enchant: Chain Lightning, Stormstrike, bolts",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1107.6,0.9,74.2,1033.4,0.067,22.98,0.00,0.0
+full,2,"caster enchant: Chain Lightning, Stormstrike, bolts",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,991.9,0.7,109.9,881.9,0.111,19.34,2.78,52.7
+full,2,"caster enchant: Chain Lightning, Stormstrike, bolts",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,902.3,0.5,140.1,762.3,0.155,16.05,5.29,195.4
+full,2,"Revelation: Chain Lightning, Stormstrike, bolts, spent on whatever is next",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1100.6,0.9,74.3,1026.3,0.067,22.97,0.00,0.0
+full,2,"Revelation: Chain Lightning, Stormstrike, bolts, spent on whatever is next",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,985.6,0.7,109.8,875.8,0.111,19.36,2.78,52.5
+full,2,"Revelation: Chain Lightning, Stormstrike, bolts, spent on whatever is next",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,895.0,0.5,140.0,755.0,0.156,16.06,5.29,195.2
+full,2,Revelation: bolts never take it while Chain Lightning is ready,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1085.4,0.9,85.7,999.7,0.079,22.97,0.50,0.0
+full,2,Revelation: bolts never take it while Chain Lightning is ready,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,971.8,0.6,115.2,856.6,0.119,19.24,3.15,51.8
+full,2,Revelation: bolts never take it while Chain Lightning is ready,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,887.9,0.5,143.6,744.3,0.162,15.96,5.49,192.9
+full,2,Revelation: bolts wait up to 2 s for Chain Lightning,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1085.4,0.9,85.7,999.7,0.079,22.97,0.50,0.0
+full,2,Revelation: bolts wait up to 2 s for Chain Lightning,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,972.0,0.6,115.4,856.6,0.119,19.23,3.15,51.8
+full,2,Revelation: bolts wait up to 2 s for Chain Lightning,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,888.0,0.5,143.7,744.3,0.162,15.95,5.50,192.8
+full,2,Revelation: bolts wait up to 4 s for Chain Lightning,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1085.2,0.9,85.7,999.4,0.079,22.97,0.51,0.0
+full,2,Revelation: bolts wait up to 4 s for Chain Lightning,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,971.9,0.6,115.6,856.3,0.119,19.20,3.17,51.6
+full,2,Revelation: bolts wait up to 4 s for Chain Lightning,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,888.8,0.5,144.1,744.6,0.162,15.92,5.52,192.0
+full,3,"caster enchant: Chain Lightning, Stormstrike, bolts",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1232.4,1.0,73.9,1158.5,0.060,22.98,0.00,0.0
+full,3,"caster enchant: Chain Lightning, Stormstrike, bolts",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,1109.5,0.8,105.8,1003.7,0.095,19.73,2.49,47.5
+full,3,"caster enchant: Chain Lightning, Stormstrike, bolts",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,1002.1,0.6,135.9,866.3,0.136,16.50,4.95,184.6
+full,3,"Revelation: Chain Lightning, Stormstrike, bolts, spent on whatever is next",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1226.6,1.0,74.3,1152.3,0.061,22.97,0.00,0.0
+full,3,"Revelation: Chain Lightning, Stormstrike, bolts, spent on whatever is next",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,1103.7,0.8,106.0,997.7,0.096,19.73,2.50,47.6
+full,3,"Revelation: Chain Lightning, Stormstrike, bolts, spent on whatever is next",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,996.4,0.6,136.1,860.3,0.137,16.49,4.96,184.7
+full,3,Revelation: bolts never take it while Chain Lightning is ready,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1211.3,1.0,85.6,1125.7,0.071,22.97,0.50,0.0
+full,3,Revelation: bolts never take it while Chain Lightning is ready,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,1090.7,0.8,111.6,979.1,0.102,19.63,2.87,46.6
+full,3,Revelation: bolts never take it while Chain Lightning is ready,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,991.8,0.5,139.6,852.3,0.141,16.42,5.15,181.5
+full,3,Revelation: bolts wait up to 2 s for Chain Lightning,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1211.3,1.0,85.6,1125.7,0.071,22.97,0.50,0.0
+full,3,Revelation: bolts wait up to 2 s for Chain Lightning,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,1090.9,0.8,111.7,979.2,0.102,19.63,2.88,46.6
+full,3,Revelation: bolts wait up to 2 s for Chain Lightning,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,992.2,0.5,139.6,852.6,0.141,16.41,5.16,181.4
+full,3,Revelation: bolts wait up to 4 s for Chain Lightning,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1211.2,1.0,85.6,1125.6,0.071,22.97,0.51,0.0
+full,3,Revelation: bolts wait up to 4 s for Chain Lightning,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,1091.5,0.8,112.0,979.5,0.103,19.60,2.90,46.4
+full,3,Revelation: bolts wait up to 4 s for Chain Lightning,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,993.9,0.5,139.9,854.1,0.141,16.37,5.18,180.3
+light,1,"caster enchant: bolts and shocks, no Stormstrike",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,927.2,0.8,16.1,911.1,0.017,22.48,1.40,7.1
+light,1,"caster enchant: bolts and shocks, no Stormstrike",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,751.0,0.5,75.3,675.7,0.100,15.11,6.60,110.0
+light,1,"caster enchant: bolts and shocks, no Stormstrike",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,660.5,0.3,111.7,548.8,0.169,10.70,9.92,330.8
+light,1,"Revelation: bolts and shocks, no Stormstrike",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,916.3,0.8,16.1,900.3,0.018,22.46,1.41,7.2
+light,1,"Revelation: bolts and shocks, no Stormstrike",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,742.7,0.5,75.1,667.6,0.101,15.10,6.61,110.2
+light,1,"Revelation: bolts and shocks, no Stormstrike",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,653.1,0.3,111.3,541.7,0.170,10.69,9.92,331.0
+light,1,caster enchant: Clearcasting combo,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,912.0,0.8,31.9,880.1,0.035,25.46,0.72,2.3
+light,1,caster enchant: Clearcasting combo,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,740.2,0.5,65.8,674.3,0.089,18.85,4.35,89.6
+light,1,caster enchant: Clearcasting combo,testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,645.9,0.3,91.4,554.5,0.141,14.48,7.09,286.4
+light,1,"Revelation: Clearcasting combo, Revelation spent on whatever is next",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,900.5,0.8,31.9,868.5,0.035,25.45,0.71,2.3
+light,1,"Revelation: Clearcasting combo, Revelation spent on whatever is next",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,731.0,0.5,65.6,665.4,0.090,18.86,4.35,89.6
+light,1,"Revelation: Clearcasting combo, Revelation spent on whatever is next",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,637.6,0.3,91.2,546.4,0.143,14.48,7.10,286.5
+light,1,"Revelation: Stormstrike on cooldown, Chain Lightning under Revelation or Clearcasting",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,867.6,0.7,80.4,787.2,0.093,22.13,1.08,2.6
+light,1,"Revelation: Stormstrike on cooldown, Chain Lightning under Revelation or Clearcasting",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,705.3,0.5,136.8,568.5,0.194,15.16,6.23,96.3
+light,1,"Revelation: Stormstrike on cooldown, Chain Lightning under Revelation or Clearcasting",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,611.4,0.3,171.3,440.1,0.280,10.71,9.70,303.5
+light,1,"Revelation: the same, bolts wait up to 4 s for Chain Lightning",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,865.9,0.7,80.9,785.1,0.093,22.05,1.11,2.7
+light,1,"Revelation: the same, bolts wait up to 4 s for Chain Lightning",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,703.9,0.5,137.2,566.8,0.195,15.10,6.27,96.5
+light,1,"Revelation: the same, bolts wait up to 4 s for Chain Lightning",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,610.5,0.3,171.5,439.0,0.281,10.67,9.72,303.7
+light,2,"caster enchant: Chain Lightning, Stormstrike, bolts",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,925.1,0.9,108.2,816.9,0.117,18.06,3.75,25.9
+light,2,"caster enchant: Chain Lightning, Stormstrike, bolts",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,740.5,0.5,155.8,584.7,0.210,12.19,8.21,136.9
+light,2,"caster enchant: Chain Lightning, Stormstrike, bolts",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,643.8,0.4,184.1,459.8,0.286,8.62,11.08,359.8
+light,2,"Revelation: Chain Lightning, Stormstrike, bolts, spent on whatever is next",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,922.2,0.9,107.8,814.4,0.117,18.09,3.73,25.8
+light,2,"Revelation: Chain Lightning, Stormstrike, bolts, spent on whatever is next",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,736.2,0.5,155.4,580.9,0.211,12.21,8.20,136.8
+light,2,"Revelation: Chain Lightning, Stormstrike, bolts, spent on whatever is next",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,639.1,0.4,183.8,455.3,0.288,8.63,11.08,359.7
+light,2,Revelation: bolts never take it while Chain Lightning is ready,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,903.0,0.9,113.4,789.6,0.126,18.05,4.12,25.0
+light,2,Revelation: bolts never take it while Chain Lightning is ready,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,727.2,0.5,158.4,568.8,0.218,12.15,8.39,135.9
+light,2,Revelation: bolts never take it while Chain Lightning is ready,testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,633.9,0.3,186.4,447.4,0.294,8.57,11.22,358.7
+light,2,Revelation: bolts wait up to 2 s for Chain Lightning,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,903.1,0.9,113.4,789.6,0.126,18.05,4.12,25.0
+light,2,Revelation: bolts wait up to 2 s for Chain Lightning,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,727.1,0.5,158.5,568.6,0.218,12.14,8.40,135.9
+light,2,Revelation: bolts wait up to 2 s for Chain Lightning,testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,633.9,0.3,186.5,447.4,0.294,8.57,11.23,358.6
+light,2,Revelation: bolts wait up to 4 s for Chain Lightning,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,903.5,0.9,113.9,789.5,0.126,18.03,4.15,25.0
+light,2,Revelation: bolts wait up to 4 s for Chain Lightning,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,727.5,0.5,159.0,568.4,0.219,12.11,8.43,135.7
+light,2,Revelation: bolts wait up to 4 s for Chain Lightning,testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,634.3,0.3,186.8,447.5,0.294,8.54,11.25,358.2
+light,3,"caster enchant: Chain Lightning, Stormstrike, bolts",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,1026.2,1.0,108.2,918.0,0.105,18.07,3.74,25.9
+light,3,"caster enchant: Chain Lightning, Stormstrike, bolts",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,814.5,0.6,155.8,658.8,0.191,12.19,8.21,136.9
+light,3,"caster enchant: Chain Lightning, Stormstrike, bolts",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,704.5,0.4,184.1,520.4,0.261,8.61,11.09,359.8
+light,3,"Revelation: Chain Lightning, Stormstrike, bolts, spent on whatever is next",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,1026.4,1.1,108.0,918.5,0.105,18.08,3.73,25.9
+light,3,"Revelation: Chain Lightning, Stormstrike, bolts, spent on whatever is next",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,812.4,0.6,155.8,656.6,0.192,12.21,8.20,136.7
+light,3,"Revelation: Chain Lightning, Stormstrike, bolts, spent on whatever is next",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,700.4,0.4,184.1,516.3,0.263,8.62,11.08,359.6
+light,3,Revelation: bolts never take it while Chain Lightning is ready,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,1003.3,1.0,114.0,889.3,0.114,18.04,4.14,25.0
+light,3,Revelation: bolts never take it while Chain Lightning is ready,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,801.5,0.6,158.9,642.6,0.198,12.14,8.40,136.1
+light,3,Revelation: bolts never take it while Chain Lightning is ready,testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,694.7,0.4,186.7,508.0,0.269,8.57,11.23,358.9
+light,3,Revelation: bolts wait up to 2 s for Chain Lightning,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,1003.3,1.0,114.0,889.3,0.114,18.04,4.14,25.0
+light,3,Revelation: bolts wait up to 2 s for Chain Lightning,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,801.8,0.6,158.9,642.9,0.198,12.14,8.41,136.0
+light,3,Revelation: bolts wait up to 2 s for Chain Lightning,testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,694.9,0.4,186.8,508.2,0.269,8.56,11.23,358.9
+light,3,Revelation: bolts wait up to 4 s for Chain Lightning,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,1004.1,1.1,114.4,889.7,0.114,18.02,4.17,25.0
+light,3,Revelation: bolts wait up to 4 s for Chain Lightning,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,803.0,0.6,159.3,643.7,0.198,12.09,8.44,135.6
+light,3,Revelation: bolts wait up to 4 s for Chain Lightning,testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,696.0,0.4,187.2,508.7,0.269,8.53,11.26,358.3

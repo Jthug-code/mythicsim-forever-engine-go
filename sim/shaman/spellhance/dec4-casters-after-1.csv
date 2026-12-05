@@ -1,0 +1,27 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+"Elemental 32/0/19, bolts and shocks",testdata/forever-ele-bis.gear.json,false,120,150,on,5000,909.6,0.6,0.0,909.6,0.000,22.60,0.00,0.2
+"Elemental 32/0/19, bolts and shocks",testdata/forever-ele-bis.gear.json,false,300,150,on,5000,790.8,0.5,0.0,790.8,0.000,21.35,0.00,43.4
+"Elemental 32/0/19, bolts and shocks",testdata/forever-ele-bis.gear.json,false,600,150,on,5000,686.3,0.3,0.0,686.3,0.000,19.45,0.00,156.1
+"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis.gear.json,false,120,150,on,5000,834.8,0.6,0.0,834.8,0.000,24.47,0.00,0.0
+"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis.gear.json,false,300,150,on,5000,859.2,0.4,0.0,859.2,0.000,25.21,0.00,0.1
+"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis.gear.json,false,600,150,on,5000,818.9,0.3,0.0,818.9,0.000,19.32,0.00,0.3
+"29/22 caster-first, bolts and shocks, staff",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,896.6,0.7,5.8,890.8,0.006,23.50,0.50,0.0
+"29/22 caster-first, bolts and shocks, staff",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,888.4,0.5,4.3,884.1,0.005,23.59,0.37,0.6
+"29/22 caster-first, bolts and shocks, staff",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,806.2,0.3,17.7,788.6,0.022,21.37,1.56,74.4
+"29/22 Flurry, bolt-chain",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,852.7,0.8,214.1,638.6,0.251,16.09,8.33,0.0
+"29/22 Flurry, bolt-chain",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,812.4,0.5,212.4,600.1,0.261,15.37,8.65,23.5
+"29/22 Flurry, bolt-chain",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,737.0,0.4,217.9,519.1,0.296,13.77,9.62,147.2
+weights|Elemental|Intellect|50,testdata/forever-ele-bis.gear.json,false,300,150,on,5000,805.7,0.5,0.0,805.7,0.000,21.40,0.00,40.1
+weights|Elemental|Spell power|50,testdata/forever-ele-bis.gear.json,false,300,150,on,5000,816.1,0.5,0.0,816.1,0.000,21.35,0.00,43.4
+weights|Elemental|Crit rating|28,testdata/forever-ele-bis.gear.json,false,300,150,on,5000,803.7,0.5,0.0,803.7,0.000,21.35,0.00,43.4
+weights|Elemental|Hit rating|20,testdata/forever-ele-bis.gear.json,false,300,150,on,5000,809.0,0.4,0.0,809.0,0.000,21.35,0.00,43.3
+weights|Elemental|Haste rating|20,testdata/forever-ele-bis.gear.json,false,300,150,on,5000,795.9,0.5,0.0,795.9,0.000,21.55,0.00,46.9
+weights|Elemental|Mana per 5|20,testdata/forever-ele-bis.gear.json,false,300,150,on,5000,823.1,0.5,0.0,823.1,0.000,22.17,0.00,31.7
+weights|Elemental|Spell piercing|20,testdata/forever-ele-bis.gear.json,false,300,150,on,5000,816.6,0.5,0.0,816.6,0.000,21.35,0.00,43.4
+weights|29/22 cas|Intellect|50,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,904.9,0.5,4.7,900.3,0.005,23.60,0.40,0.0
+weights|29/22 cas|Spell power|50,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,915.6,0.5,4.3,911.3,0.005,23.59,0.37,0.6
+weights|29/22 cas|Crit rating|28,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,901.3,0.5,4.3,896.9,0.005,23.59,0.37,0.6
+weights|29/22 cas|Hit rating|20,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,909.6,0.4,4.3,905.3,0.005,23.59,0.37,0.6
+weights|29/22 cas|Haste rating|20,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,895.0,0.5,4.6,890.4,0.005,23.91,0.41,1.9
+weights|29/22 cas|Mana per 5|20,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,890.8,0.4,4.6,886.2,0.005,23.60,0.40,0.0
+weights|29/22 cas|Spell piercing|20,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,916.6,0.5,4.3,912.4,0.005,23.59,0.37,0.6

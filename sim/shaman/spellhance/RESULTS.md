@@ -112,6 +112,25 @@ main hand swapped, each two-hander with the caster enchant (8211). Full raid, Wi
 - **Without the PvP mace, every weapon here is within 2% at its better rotation** (857-874 at 5 minutes), and the
   staves are level with the maces and the axe. The rotations weren't retuned per weapon.
 
+**Stat weights for 29/22 under the hotfix** (`nov10-weights.csv`, `TestNov10Weights`, 10,000 iterations): DPS gained
+per point from one bump of each stat on the 29/22 BiS set, bolt-chain, 5 minutes, as a multiple of a point of spell
+power. Gear hit and crit count for melee and spells alike.
+
+| Stat | Full raid | Lighter |
+|---|---|---|
+| Spell Piercing | 4.5 | 4.4 |
+| Hit rating | 1.7 (melee hit is capped in this set) | 3.1 |
+| Crit rating | 1.2 | 1.5 |
+| Spell power | 1.0 | 1.0 |
+| Intellect | 0.9 (1.2 at 10 minutes) | 1.7 |
+| Mana per 5 | 0.1 | 3.2 |
+| Strength | 0.4 | 0.6 |
+| Agility | 0.25 | 0.5 |
+| Attack power | 0.2 | 0.3 |
+
+Haste reads negative for bolt-chain in a full raid (-4.5): the chain rotation's timing conditions lose casts to a faster
+swing, so it is a fault of the rotation, not a weight. The weave gives it 1.7. The set was searched before the hotfix.
+
 **Correction, same day: the melee rotations were holding instants back.** `melee_maelstrom` presses an instant only
 when its GCD ends before the next swing, the weave light's rule. With no hard cast to protect, that only wastes GCDs
 (Earth Shock 3.5 a minute instead of 5.1). `melee_free` presses instants whenever the GCD is free, and the 5-stack bolt
@@ -167,6 +186,429 @@ at 35%, 15 stacks, 3.0 bolts possible, 2.8 cast.
 - **Flame Shock is worth 5-7% everywhere.**
 - **Earth Shock is worth 3-7% with full raid buffs.** With lighter buffs it is worth 7% in a 2-minute fight on the BiS
   set and nothing after that: from 5 minutes, and on launch gear at any length, the mana does as much as bolts.
+
+**Weapon swaps under the hotfix** (`nov10-swap-*.csv`, `TestNov10Swap`, 5,000 iterations). A swap that rides the
+first instant of a running GCD costs no GCD. The engine restarts the swing at a swap, as measured for a Warrior; the
+"leaves the swing" rows turn that off (`core.ItemSwapRestartsSwing`) to price the rule. Jesse confirmed in game on 30
+November 2026 that a swap restarts a Shaman's swing too, so the "restarts" column is the live one.
+
+One target, 29/22 on its BiS armour with Jin'do's Judgement (94 spell power) as the caster staff and Dark Edge of
+Insanity as the two-hander, full raid, DPS at 2 / 5 / 10 min. Loop A is Stormstrike, two bolts, an idle second, a
+shock (8 s). Loop B is Stormstrike, three bolts, a shock (about 8.8 s). The shock is the GCD the swap rides.
+
+| Rotation | Swap restarts the swing | Swap leaves the swing |
+|---|---|---|
+| Bolt-chain, the BiS set's own weapon (Demolisher) | 950 / 933 / 892 | same |
+| Bolt-chain, staff only | 904 / 892 / 874 | same |
+| Loop A, staff only | 950 / 933 / 883 | same |
+| Loop B, staff only | 997 / 932 / 867 | same |
+| Loop A, two-hander for Stormstrike | 865 / 842 / 793 | 929 / 922 / 905 |
+| Loop B, two-hander for Stormstrike | 966 / 893 / 828 | 1016 / 954 / 894 |
+
+- **With a staff, the fixed loops beat bolt-chain by 5-10% up to 5 minutes.** Loop B runs out of mana (37 s of a
+  5-minute fight); loop A does not. With lighter buffs bolt-chain on the Demolisher is still best (882 / 737 / 649).
+- **Swapping to a two-hander for Stormstrike loses 3-10% if the swap restarts the swing, and gains about 2% if it
+  does not** (loop B, 1016 / 954 / 894 against 997 / 932 / 867).
+
+Three targets, the Enhancement BiS set (Dark Edge of Insanity), full raid, DPS at 1 / 2 / 5 min:
+
+| Build and rotation | Swap restarts the swing | Swap leaves the swing |
+|---|---|---|
+| 29/22 melee, Magma Totem + Fire Nova | 1285 / 1262 / 1193 | same |
+| 29/22 + Chain Lightning on the two-hander | 1390 / 1313 / 1143 | same |
+| 29/22 + Chain Lightning, swap to a caster one-hand and off-hand | 1329 / 1287 / 1121 | 1366 / 1339 / 1166 |
+| 29/22 + Chain Lightning, swap to a caster staff | 1284 / 1240 / 1075 | 1333 / 1303 / 1127 |
+| 8/36/7 melee, Magma Totem + Fire Nova | 1312 / 1226 / 1223 | same |
+| 8/36/7 + Chain Lightning on the two-hander | 1226 / 1172 / 1118 | same |
+| 8/36/7 + Chain Lightning, swap to a caster one-hand and off-hand | 1195 / 1149 / 1076 | 1254 / 1206 / 1123 |
+| 29/22 weave with Chain Lightning, its own BiS set | 1629 / 1535 / 1248 | same |
+
+- **8/36/7 should not hard cast Chain Lightning at all:** it loses 4-9% to the cast, swap or no swap.
+- **29/22 in Enhancement gear gains 4-8% from Chain Lightning in fights up to 2 minutes, on the two-hander.** Swapping
+  to caster weapons for it is 2-8% worse than not swapping if the swap restarts the swing, and within 2% either way
+  if it does not: the swap choreography costs two Chain Lightning casts a minute (6.5 to 4.4).
+- **Caster gear is worth far more than a caster weapon swap:** 29/22 in its own set is 15-20% ahead of any
+  Enhancement-gear variant at 1 and 2 minutes.
+
+**Innervate and Power Infusion from the group** (`nov10-externals-results.csv`, `TestNov10Externals`). Neither buff
+level above includes them. 29/22, DPS at 2 / 5 / 10 min:
+
+| Rotation | Full raid | + Innervate and Power Infusion | Lighter | + Innervate and Power Infusion |
+|---|---|---|---|---|
+| Bolt-chain, Demolisher | 950 / 933 / 892 | 971 / 952 / 930 | 882 / 737 / 649 | 907 / 799 / 706 |
+| Loop A, staff | 950 / 933 / 883 | 973 / 954 / 924 | 873 / 714 / 625 | 913 / 782 / 688 |
+| Loop B, staff | 997 / 932 / 867 | 1021 / 997 / 927 | 875 / 705 / 610 | 953 / 762 / 665 |
+
+- **Innervate is worth 5-7% in a 5-minute fight with lighter buffs** and almost nothing where mana already lasts.
+  It makes loop B the best rotation at 5 minutes in a full raid (977 alone, 997 with Power Infusion).
+- **Power Infusion is worth about 2%** to every rotation.
+
+**Stormstrike or not, and 29/22 or Elemental** (`nov10-stormstrike-or-not-results.csv`, `TestNov10StormstrikeOrNot`).
+29/22 on its BiS armour with a caster staff, Elemental 32/0/19 on its own, DPS at 2 / 5 / 10 min:
+
+| Build and rotation | Full raid | + Innervate, Power Infusion | Lighter | + Innervate, Power Infusion |
+|---|---|---|---|---|
+| 29/22 loop B (Stormstrike, three bolts, shock) | 997 / 932 / 867 | 1021 / 997 / 927 | 875 / 705 / 610 | 953 / 762 / 665 |
+| 29/22 bolts and shocks, no Stormstrike | 1001 / 891 / 818 | 1034 / 974 / 897 | 863 / 708 / 629 | 974 / 764 / 681 |
+| Elemental, rank 10 gate 5 (gate 10 lighter) | 952 / 941 / 914 | 983 / 988 / 947 | 878 / 802 / 739 | 934 / 855 / 767 |
+
+- **Stormstrike is even with a bolt in a 2-minute fight and 3-5% ahead from 5 minutes**, because it costs half a
+  bolt's mana.
+- **29/22 leads Elemental by 4-5% at 2 minutes; they are level at 5 with raid mana; Elemental leads by 5% at 10
+  minutes and by 7-15% from 5 minutes with lighter buffs.**
+
+**A caster-first 29/22** (`nov10-convection-results.csv`, `TestNov10Convection`): Convection 5 and Elemental Reach for
+Elemental Devastation and Eye of the Storm, Ancestral Knowledge 5 and Improved Ghost Wolf 2 for Flurry 4
+(`5500331020111340-055032031000102`). One target, staff, DPS at 2 / 5 / 10 min:
+
+| Build and rotation | Full raid | + Innervate, Power Infusion | Lighter | + Innervate, Power Infusion |
+|---|---|---|---|---|
+| Convection, bolts and shocks, no Stormstrike | 1004 / 952 / 878 | 1037 / 1016 / 937 | 927 / 751 / 660 | 980 / 822 / 724 |
+| Convection, loop A | 944 / 928 / 909 | 967 / 946 / 941 | 885 / 737 / 639 | 907 / 823 / 723 |
+| Flurry build, loop B | 997 / 932 / 867 | 1021 / 997 / 927 | 875 / 705 / 610 | 953 / 762 / 665 |
+| Elemental, rank 10 gate 5 (gate 10 lighter) | 952 / 941 / 914 | 983 / 988 / 947 | 878 / 802 / 739 | 934 / 855 / 767 |
+
+- **With Convection the build is better without Stormstrike up to 5 minutes** (952 against 928-934), and loop A is
+  its best 10-minute rotation (909).
+- **Three targets, full raid, 1 / 2 / 5 min:** Convection casting everything 1697 / 1519 / 1201, the Flurry build the
+  same way 1739 / 1511 / 1202, Elemental 1750 / 1457 / 1261.
+- The sim has no spell pushback, so it does not price dropping Eye of the Storm.
+
+**Stormstrike into Chain Lightning** (`nov10-stormstrike-chain-results.csv`, `TestNov10StormstrikeChain`). The
+caster-first 29/22 on one target with a staff, full raid, DPS at 2 / 5 / 10 min:
+
+| Rotation | DPS | Out of mana, 5 min |
+|---|---|---|
+| Bolts and shocks, no Stormstrike | 1004 / 952 / 878 | 30 s |
+| Bolts, then Stormstrike into Chain Lightning on Clearcasting | 982 / 950 / 873 | 11 s |
+| Loop A | 944 / 928 / 909 | 0 s |
+| Stormstrike on cooldown, then Chain Lightning, then bolts | 940 / 846 / 786 | 55 s |
+
+- **Chain Lightning after every Stormstrike loses 6-11%:** on one target it deals 145% of a bolt for 225% of its mana.
+- **Saving the pair for Clearcasting is level with plain bolts** and spends a third of the time out of mana.
+- On three targets Chain Lightning on cooldown beats waiting for Stormstrike first (1697 / 1519 / 1201 against
+  1636 / 1453 / 1155 at 1 / 2 / 5 min).
+
+**A boss with adds** (`nov10-boss-adds-results.csv`, `TestNov10BossAdds`): the caster-first 29/22 with a staff, Chain
+Lightning on cooldown and bolts, full raid, DPS at 2 / 5 / 10 min:
+
+| Rotation | Boss and one add | Boss and two adds |
+|---|---|---|
+| No Stormstrike | 1131 / 977 / 880 | 1254 / 1091 / 976 |
+| Stormstrike on cooldown | 1108 / 992 / 902 | 1232 / 1110 / 1002 |
+| Chain Lightning held for Stormstrike | 1093 / 973 / 886 | 1214 / 1084 / 975 |
+| Fire Nova and Magma Totem, no Stormstrike | 1173 / 951 / 853 | 1457 / 1144 / 1007 |
+| Fire Nova and Magma Totem, Stormstrike on cooldown | 1214 / 992 / 894 | 1519 / 1201 / 1060 |
+
+- **Stormstrike on cooldown is 2% behind at 2 minutes and 2-3% ahead from 5 minutes** with the adds out of melee
+  range, and 3-5% ahead at every length when Fire Nova and Magma Totem reach them.
+- **Holding Chain Lightning for Stormstrike is 1-2% worse than casting it on cooldown.**
+- With lighter buffs Stormstrike is level or 2-3% behind: both run out of mana.
+- **The pair lines up every 8 s** (Stormstrike's 8 s; Chain Lightning's 2 s cast and 6 s cooldown, begun as
+  Stormstrike's GCD ends), but two bolts fill only 7.3 s of it. Idling the rest gives 1047 / 948 / 879 with one add;
+  a third bolt makes the pair 1.3 s late and gives 1093 / 973 / 886. Both trail Chain Lightning and Stormstrike each
+  on its own cooldown (1108 / 992 / 902).
+
+**Mental Quickness** (`nov10-mental-quickness-results.csv`, `TestNov10MentalQuickness`). Forever's turns 30% of
+Intellect into spell damage at 2/2. The caster-first 29/22, bolts and shocks, staff, full raid, DPS at 2 / 5 / 10 min:
+
+| Talents | DPS |
+|---|---|
+| 29/22 with Mental Quickness 2/2 | 1004 / 952 / 878 |
+| 29/20, the same without it | 932 / 885 / 819 |
+| 31/20, the two points in Elemental Fury 5/5 and Lightning Mastery | 985 / 923 / 847 |
+
+- **Mental Quickness is worth 7-8%, and 2-4% more than Elemental Fury's fifth point with Lightning Mastery.**
+
+**Cooldown capstones saved for the boss** (`nov10-capstones-results.csv`, `TestNov10Capstones`): each spec with its
+capstone never pressed, full raid, DPS at 1 / 2 / 5 / 10 min:
+
+| Build | Capstone on cooldown | Never used |
+|---|---|---|
+| 8/36/7 (Rage of the Farseer) | 1068 / 997 / 987 / 982 | 985 / 955 / 956 / 951 |
+| Elemental 32/0/19 (Lightning Mastery) | 958 / 952 / 941 / 914 | 992 / 917 / 915 / 892 |
+| Caster-first 29/22 (no capstone) | 1091 / 1004 / 952 / 878 | the same |
+
+- Rage of the Farseer is worth 8% of a 1-minute fight and 3-4% of longer ones; Lightning Mastery 3-4% from 2 minutes.
+- Elemental's 1-minute row is higher without the talent: the preset's opener spends its first seconds on the
+  cooldown. That is the rotation's fault, not a reason to skip the talent.
+
+**Enchant Weapon - Revelation** (`nov10-revelation-results.csv`, `TestNov10Revelation`) on the caster-first 29/22's
+staff in place of Mighty Spell Power (+55). Full raid, DPS at 2 / 5 / 10 min: bolts and shocks 991 / 938 / 866 against
+1004 / 952 / 878; with two adds 1227 / 1104 / 996 against 1232 / 1110 / 1002. At this set's crit it is about 1% behind.
+
+The "keep it for Chain Lightning" rotations (`rev_*`) change nothing, and that is the finding: a bolt's hit lands
+while the next bolt is already casting, and that cast takes the buff as it completes. Keeping it for another spell
+means stopping the cast in progress, which the rotation engine cannot do, so that play is not simmed.
+
+**Stat weights for the caster-first 29/22** (`nov10-weights-caster-results.csv`, `TestNov10WeightsCaster`, 10,000
+iterations; each row's build label names the rotation, the stat and the bump). Bolts and shocks on a staff, 5
+minutes, as a multiple of a point of spell power:
+
+| Stat | Full raid | Lighter |
+|---|---|---|
+| Spell Piercing | 4.65 | 4.75 |
+| Hit rating | 2.0 | 1.8 |
+| Mana per 5 | 1.7 | 2.1 |
+| Intellect | 1.2 (0.6 at 2 minutes, 1.0 at 10) | 1.33 |
+| Spell power | 1.0 | 1.0 |
+| Crit rating | 0.86 | 1.0 |
+| Haste rating | 0.8 | 0.4 |
+| Strength | 0.04 | 0.18 |
+| Attack power | 0.02 | 0.09 |
+
+**Run 9: the 4 December hotfix** (5 December 2026; `shaman.SetDec4Hotfix`, `TestDec4Hotfix`, `TestDec4Weights`,
+`TestDec4WeightsCaster`, `dec4-*.csv`). Call of Thunder halves the cost of Lightning Bolt and Chain Lightning, Lightning
+Mastery is on a 2 minute cooldown, and Maelstrom Weapon adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt
+damage a stack. The hit is read as passive and the damage as per stack held (5 points, 5 stacks: +75%); no log
+confirms either yet. Full raid buffs, BiS sets, Spell Piercing under the share rule, 5,000 iterations, DPS at 2, 5 and
+10 minutes.
+
+| Build | Before | After |
+|---|---|---|
+| 8/36/7, no hard casts | 996 / 986 / 981 | 1088 / 1077 / 1073 |
+| 8/35/8 Maelstrom 5 (no Rage of the Farseer) | 954 / 955 / 950 | 1042 / 1044 / 1039 |
+| Enhancement preset 19/32/0 | 947 / 939 / 934 | 1038 / 1030 / 1025 |
+| 21/30 Maelstrom 5, no hard casts, Enhancement gear | 906 / 907 / 903 | 996 / 999 / 995 |
+| 21/30 Maelstrom 5, no hard casts, hybrid gear | 855 / 851 / 851 | 974 / 970 / 971 |
+| 21/30 Maelstrom 5, bolt-chain, hybrid gear | 778 / 770 / 768 | 863 / 854 / 853 |
+| 29/22 Flurry, bolt-chain | 912 / 900 / 862 | 913 / 902 / 902 |
+| 29/22 caster-first, bolts and shocks, staff | 949 / 905 / 837 | 950 / 944 / 945 |
+| Elemental 32/0/19, bolts and shocks | 969 / 788 / 681 | 969 / 976 / 964 |
+| Elemental 32/0/19, rank 10 gated at 5 mana/s | 903 / 898 / 872 | 896 / 898 / 903 |
+
+Stat weights for 8/36/7 on the Enhancement set, 5 minutes, per point of attack power (20,000 iterations): Strength
+2.2, Agility 2.0 to 1.9, Intellect 1.8 to 2.0, spell power 1.0 to 1.4, crit rating 3.3 to 3.3, hit rating 1.7 to 0
+(the set was already at the melee cap, and Maelstrom Weapon's 9% takes spells to theirs). The 21/30 on the same set:
+spell power 1.1 to 1.5, crit 3.3 to 3.6, hit 8 to 9 (it has no hit talents).
+
+Caster-first 29/22 after the hotfix, per point of spell power, full raid: Spell Piercing 2.6, hit 1.9, haste 1.2 to
+1.4, crit 0.83, Intellect 0.6, mana per 5 nothing. Lighter buffs at 10 minutes: Intellect 1.1, mana per 5 3.4.
+
+**Run 9, Chain Lightning after Stormstrike on the Maelstrom builds** (`TestDec4Rotation`, `dec4-rotation-*.csv`,
+`apls/mw_cl*`; after the hotfix, Enhancement BiS set, full raid buffs, 5,000 iterations). One target at 2, 5 and 10
+minutes: instants only against Chain Lightning hard cast after Stormstrike while below 5 stacks.
+
+| Build | Instants only | Chain Lightning below 5 stacks |
+|---|---|---|
+| 21/30 Call of Flame | 1000 / 1001 / 998 | 865 / 872 / 870 |
+| 21/30 Reverberation | 996 / 999 / 995 | 860 / 866 / 864 |
+| 8/35/8 | 1042 / 1044 / 1039 | 864 / 876 / 874 |
+| 8/36/7 | 1088 / 1077 / 1073 | 890 / 893 / 896 |
+
+Three targets at 1, 2 and 5 minutes: instants only, Chain Lightning after Stormstrike, Chain Lightning on cooldown.
+
+| Build | Instants only | After Stormstrike | On cooldown |
+|---|---|---|---|
+| 21/30 Call of Flame | 1392 / 1393 / 1371 | 1347 / 1380 / 1307 | 1405 / 1402 / 1325 |
+| 21/30 Reverberation | 1277 / 1227 / 1215 | 1230 / 1233 / 1174 | 1260 / 1256 / 1184 |
+| 8/35/8 | 1331 / 1286 / 1296 | 1236 / 1238 / 1217 | 1262 / 1253 / 1208 |
+| 8/36/7 | 1419 / 1332 / 1331 | 1299 / 1268 / 1223 | 1321 / 1270 / 1214 |
+
+**BiS search after the 4 December hotfix** (5 December 2026; `bis_tools/search_bis.sh full mw8358|mw2130`,
+`testdata/forever-mw8358-bis-fullbuffs.gear.json`, `testdata/forever-mw2130-bis-fullbuffs.gear.json`,
+`dec4-rotation-<targets>-mw2130set-fullbuffs.csv`). Started from the Enhancement BiS set. The 8/35/8 search changed
+nothing. The 21/30 search changed four slots: Bloodvine Goggles for Stormcaller's Diadem, Fury of the Forgotten Swarm
+for Gem of Trapped Innocents, Earthweave Cloak for Cloak of the Fallen God, Gloves of Enforcement for Gauntlets of
+Kalimdor. Instants only, one target, 2 / 5 / 10 minutes, on the Enhancement set and then on the 21/30 set:
+
+| Build | Enhancement BiS | 21/30 set |
+|---|---|---|
+| 21/30 Call of Flame | 1000 / 1001 / 998 | 1022 / 1022 / 1016 |
+| 21/30 Reverberation | 996 / 999 / 995 | 1015 / 1019 / 1014 |
+| 8/35/8 | 1042 / 1044 / 1039 | 988 / 990 / 985 |
+| 8/36/7 | 1088 / 1077 / 1073 | 1032 / 1023 / 1018 |
+
+**Elemental variants on one, three and five targets** (5 December 2026; `TestEleVariants`,
+`ele-variants-<targets>[-fullbuffs].csv`). After the 4 December hotfix, Elemental BiS set, share rule, 5,000
+iterations. 34/12/5 is `4500331023121351-053030001-05`, 40/6/5 is `5505331023121351-15-05`. Full raid buffs; one
+target at 2 / 5 / 10 minutes, three and five at 1 / 2 / 5.
+
+| Build | 1 target | 3 targets | 5 targets |
+|---|---|---|---|
+| 32/0/19 preset | 969 / 976 / 964 | 1688 / 1487 / 1428 | 1941 / 1728 / 1681 |
+| 34/12/5 | 1010 / 1010 / 1002 | 1841 / 1614 / 1596 | 2153 / 1914 / 1899 |
+| 40/6/5 | 1010 / 992 / 944 | 1836 / 1609 / 1560 | 2146 / 1908 / 1873 |
+| 35/11/5 (`5500331023121351-055000001-05`) | 1012 / 1012 / 1004 | 1846 / 1617 / 1610 | 2158 / 1919 / 1906 |
+
+Light buffs:
+
+| Build | 1 target | 3 targets | 5 targets |
+|---|---|---|---|
+| 32/0/19 preset | 910 / 791 / 686 | 1533 / 1276 / 999 | 1761 / 1467 / 1125 |
+| 34/12/5 | 936 / 900 / 738 | 1651 / 1396 / 1021 | 1923 / 1652 / 1185 |
+| 40/6/5 | 910 / 715 / 597 | 1646 / 1338 / 992 | 1916 / 1583 / 1150 |
+| 35/11/5 | 938 / 931 / 768 | 1654 / 1442 / 1050 | 1927 / 1706 / 1219 |
+
+**13/33/5 against 8/36/7** (5 December 2026; `TestDec5Enh`, `dec5-enh-<targets>[-fullbuffs].csv`). After the
+4 December hotfix, Enhancement BiS set, instants only, 5,000 iterations. 13/33/5 is
+`2505001-055032031005102051-05`: Concussion and Reverberation for Spirit Weapons, Improved Stormstrike and two points
+of Restoration. One target at 1 / 2 / 5 / 10 minutes, three and five at 1 / 2 / 5.
+
+| Fight | 8/36/7 | 13/33/5 |
+|---|---|---|
+| 1 target, full buffs | 1161 / 1088 / 1077 / 1073 | 1159 / 1080 / 1076 / 1070 |
+| 3 targets, full buffs | 1419 / 1332 / 1331 | 1420 / 1328 / 1318 |
+| 5 targets, full buffs | 1631 / 1535 / 1540 | 1637 / 1531 / 1534 |
+| 1 target, light buffs | 1056 / 991 / 979 / 935 | 1061 / 989 / 980 / 935 |
+| 3 targets, light buffs | 1309 / 1113 / 1014 | 1312 / 1124 / 1020 |
+| 5 targets, light buffs | 1513 / 1266 / 1131 | 1518 / 1282 / 1146 |
+
+A tie. At 5 minutes on one target the 13/33/5 gains 28 DPS of Earth Shock and loses 25 of swings and Windfury.
+
+A third build, `0534001-055032031005102051-05`, moves Convection and a point of Reverberation into Elemental
+Devastation and beats both by about 3%: one target, full buffs 1190 / 1114 / 1107 / 1102, light 1088 / 1019 / 1003 /
+954; three targets 1452 / 1356 / 1344 and 1337 / 1142 / 1037; five targets 1670 / 1560 / 1560 and 1546 / 1298 / 1161.
+Its BiS search at full buffs (`search_bis.sh full mw13335`, `testdata/forever-mw13335-bis-fullbuffs.gear.json`) started
+from the Enhancement BiS set and changed nothing.
+
+**Two-handers and weapon enchants on the Elemental Devastation 13/33/5** (5 December 2026; `TestDec5EnhWeapons`,
+`dec5-enh-weapons-fullbuffs.csv`, `dec5-enh-weapon-enchants-fullbuffs.csv`). Enhancement BiS set, full buffs, 5
+minutes. With Crusader: High Warlord's Destroyer 1111, Dark Edge of Insanity 1107, High Warlord's Battle Axe 1098,
+Atiesh (crit) 1098, High Warlord's War Staff (new) 1045, Blessed Qiraji Acolyte Staff 1045, High Warlord's War Staff
+(old) 1028, Ironbark Staff 1003, Jin'do's Judgement 996, Premier High Warlord's War Staff 995. Weapon damage scaled by
+(speed / 3.0)^1.2 at 14 attack power per DPS fits these within 8 DPS, Dark Edge of Insanity apart (19 under). On Dark
+Edge of Insanity: no enchant 1087, Crusader 1107, Spellblasting 1106, Mighty Spell Power 1104, Grand Arcanist 1099,
+Strength 25 1098, Agility 25 1097, Revelation 1095; Grand Crusader is not modelled.
+
+**The 34/12/5 Elemental against the 29/22** (5 December 2026; `bis_tools/search_bis.sh full|light ele34`,
+`testdata/forever-ele34-bis[-fullbuffs].gear.json`, `TestDec5Ele34`, `dec5-ele34-<targets>[-fullbuffs].csv`). The
+search started from the Elemental BiS set and changed a trinket (The Restrained Essence of Sapphiron) and the glove,
+chest and bracer enchants; the result is 6 DPS ahead at 5 minutes on one target and behind on short fights and packs,
+so the Elemental set stays the 34/12/5's set here. One target at 1 / 2 / 5 / 10 minutes, three and five at 1 / 2 / 5.
+
+| Fight | 34/12/5, Elemental set | 34/12/5, searched set | 29/22 Flurry | 29/22 caster-first |
+|---|---|---|---|---|
+| 1 target, full | 1076 / 1010 / 1010 / 1002 | 1019 / 995 / 1016 / 1013 | 942 / 913 / 902 / 902 | 998 / 950 / 944 / 945 |
+| 3 targets, full | 1841 / 1614 / 1596 | 1668 / 1594 / 1586 | 1629 / 1560 / 1438 | 1566 / 1494 / 1450 |
+| 5 targets, full | 2153 / 1914 / 1899 | 1946 / 1891 / 1888 | 2003 / 1906 / 1796 | 1917 / 1825 / 1792 |
+| 1 target, light | 990 / 936 / 900 / 738 | 956 / 933 / 896 / 737 | 878 / 853 / 812 / 737 | 939 / 897 / 888 / 806 |
+| 3 targets, light | 1651 / 1396 / 1021 | 1573 / 1346 / 1016 | 1440 / 1148 / 939 | 1470 / 1280 / 1011 |
+| 5 targets, light | 1923 / 1652 / 1185 | 1832 / 1595 / 1179 | 1778 / 1393 / 1118 | 1796 / 1560 / 1202 |
+
+**BiS searches with haste, piercing and hit in the pool** (5 December 2026; `search_bis.sh full ele35|flurry|mw13335`
+with `BIS_HIT_WEIGHTS` and `BIS_HASTE_WEIGHTS`, `TestDec5Trinket`, `dec5-trinket-<targets>-fullbuffs.csv`,
+`flurry-haste-fullbuffs.csv`). The pool used to be ranked with spell haste and piercing at nothing, and hit at nothing
+on a capped set. With them weighed, the 35/11/5 Elemental and the Flurry 29/22 searches both make the same two changes
+to their sets: Natural Power for Minor Haste on the gloves, and The Restrained Essence of Sapphiron for Eye of Moam.
+Resimmed at 1 / 2 / 5 / 10 minutes on one target and 1 / 2 / 5 on three, neither holds up across fights:
+
+| Build and set | 1 target | 3 targets |
+|---|---|---|
+| Elemental 35/11/5, old set | 1078 / 1012 / 1012 / 1004 | 1846 / 1617 / 1610 |
+| Elemental 35/11/5, Natural Power only | 1066 / 1007 / 1013 / 1013 | 1764 / 1628 / 1607 |
+| Elemental 35/11/5, searched set | 1021 / 997 / 1018 / 1015 | 1672 / 1598 / 1602 |
+| 29/22 Flurry, old set | 942 / 913 / 902 / 902 | 1629 / 1560 / 1438 |
+| 29/22 Flurry, Natural Power only | 948 / 922 / 917 / 918 | 1548 / 1476 / 1357 |
+| 29/22 Flurry, searched set | 922 / 918 / 920 / 919 | 1490 / 1458 / 1354 |
+
+Haste on the Flurry 29/22's bolt-chain weave is erratic (5 minutes, one target): none 902, 10 rating to swings and casts
+910, 20 to both 862, 40 to both 892, 20 to swings 851, 20 to casts 912.
+
+**The 4 December hotfix for the casters, change by change** (5 December 2026; `shaman.SetDec4Parts`,
+`TestDec4Casters`, `dec4-casters-<state>-<targets>[-fullbuffs].csv`). Elemental 32/0/19 on the Elemental BiS set
+against the 29/22 on the hybrid BiS set, share rule for Spell Piercing, 5,000 iterations. Neither build has Maelstrom
+Weapon, so the hotfix is Call of Thunder's cost and Lightning Mastery's cooldown only. DPS, then seconds out of mana.
+
+One target, full raid buffs, 2 / 5 / 10 minutes:
+
+| Build | Before | After |
+|---|---|---|
+| Elemental, bolts and shocks | 969 / 788 / 681 (0 / 63 / 203 s) | 969 / 976 / 964 (0 / 0 / 9 s) |
+| Elemental, rank 10 gated at 5 mana/s | 903 / 898 / 872 | 896 / 898 / 903 |
+| 29/22 caster-first, staff | 949 / 905 / 837 (0 / 30 / 145 s) | 950 / 944 / 945 (0 / 0 / 0 s) |
+| 29/22 Flurry, bolt-chain | 912 / 900 / 862 (0 / 2 / 67 s) | 913 / 902 / 902 (0 s) |
+
+One target, light buffs:
+
+| Build | Before | After |
+|---|---|---|
+| Elemental, bolts and shocks | 737 / 554 / 456 (29 / 130 / 326 s) | 910 / 791 / 686 (0 / 43 / 156 s) |
+| Elemental, gated | 832 / 759 / 715 | 835 / 859 / 819 |
+| 29/22 caster-first, staff | 876 / 720 / 635 (7 / 110 / 331 s) | 897 / 888 / 806 (0 / 1 / 74 s) |
+| 29/22 Flurry, bolt-chain | 846 / 717 / 633 (2 / 87 / 273 s) | 853 / 812 / 737 (0 / 24 / 147 s) |
+
+Three targets, full raid buffs, 1 / 2 / 5 minutes:
+
+| Build | Before | After |
+|---|---|---|
+| Elemental, cast everything | 1686 / 1297 / 959 (0 / 16 / 95 s) | 1688 / 1487 / 1428 (0 / 0 / 4 s) |
+| 29/22 caster-first, staff | 1563 / 1441 / 1153 (0 / 9 / 94 s) | 1566 / 1494 / 1450 (0 / 0 / 7 s) |
+| 29/22 Flurry, melee and Chain Lightning | 1632 / 1524 / 1246 (0 / 9 / 109 s) | 1629 / 1560 / 1438 (0 / 0 / 54 s) |
+
+Three targets, light buffs: Elemental 1505 / 896 / 653 to 1533 / 1276 / 999; caster-first 1470 / 1040 / 838 to
+1470 / 1280 / 1011; Flurry 1433 / 1034 / 861 to 1440 / 1148 / 939.
+
+The cost change is the whole of it. The Lightning Mastery cooldown alone moves Elemental by 5 to 10 DPS on fights of
+5 minutes or more and nothing shorter, and the 29/22 cannot reach the talent. After the hotfix, per point of spell
+power at 5 minutes, full buffs: Elemental piercing 2.6, haste 1.0, crit 0.9, Intellect 0.3, mana per 5 0.1, hit 0
+(capped); 29/22 caster-first piercing 2.6, hit 1.9, haste 1.3, crit 0.8, Intellect 0.6, mana per 5 0. Light buffs:
+Elemental mana per 5 3.2, hit 1.8, Intellect 0.6, haste 0.5; 29/22 mana per 5 0.2, hit 1.95, Intellect 0.6, haste 0.6.
+
+**Most piercing against the top-ranked set** (1 December 2026, `TestNov10PiercingSets`, `nov10-piercing-linear.csv` and
+`nov10-piercing-share.csv`; caster-first 29/22, bolts and shocks, full raid buffs, no enchants on any set, 5,000
+iterations). The sets are in `testdata/pen-sets`. "Share" is `core.SpellPiercingShareModel`: piercing past the
+resistance adds P / (P + 8 x level + 19) to the damage, the reading in wowsims/forever issue #76 as of 27 November
+(build 71037; the constant is not re-verified on the live build). "Linear" is the 1 / (5 x target level) per point
+every earlier run used.
+
+| Set | Piercing | 2 min | 5 min | 10 min | 2 min, share | 5 min, share | 10 min, share |
+|---|---|---|---|---|---|---|---|
+| Before raids, top-ranked | 8 | 709 | 674 | 627 | 702 | 668 | 621 |
+| Before raids, most piercing | 52 | 564 | 530 | 501 | 541 | 509 | 482 |
+| Raid, top-ranked | 26 | 1014 | 966 | 887 | 983 | 938 | 861 |
+| Raid, most piercing | 73 | 757 | 711 | 664 | 703 | 662 | 620 |
+
+The most-piercing set loses 20 to 21% before raids and 25 to 26% with raid gear under the linear rule, 23 to 24% and
+28 to 29% under the share rule. On the BiS set, one point of piercing is worth 4.65 spell power under the linear rule
+and 2.6 under the share rule.
+
+**Two-hand caster enchants** (1 December 2026, `TestNov10WeaponEnchants`, `nov10-weapon-enchants.csv`; caster-first
+29/22, bolts and shocks, Jin'do's Judgement, full raid buffs, 5,000 iterations).
+
+| Enchant | 2 min | 5 min | 10 min |
+|---|---|---|---|
+| none | 971 | 920 | 851 |
+| Mighty Spell Power, +55 | 1004 | 952 | 878 |
+| Spellblasting, +65 | 1010 | 957 | 883 |
+| Grand Arcanist | 1011 | 958 | 881 |
+| Revelation | 991 | 938 | 866 |
+| Mighty Intellect, +22 | 978 | 935 | 861 |
+
+Grand Arcanist's row counts only its spell power: the time out of mana does not move, so the 350 to 450 mana a proc
+restores is not in the sim's version of it.
+
+**Two-hand enchants on the Flurry 29/22** (1 December 2026, `TestNov10FlurryEnchants`, `nov10-flurry-enchants*.csv`;
+bolt-chain, Demolisher, own Windfury Totem, 5,000 iterations). Full raid buffs at 2, 5 and 10 minutes, then lighter
+buffs at 5 minutes. A quarter of the build's damage is physical in a full raid, a third with lighter buffs.
+
+| Enchant | 2 min | 5 min | 10 min | Lighter, 5 min |
+|---|---|---|---|---|
+| none | 925 | 909 | 869 | 720 |
+| Spellblasting, +65 | 954 | 938 | 896 | 740 |
+| Mighty Spell Power, +55 | 950 | 933 | 892 | 737 |
+| Grand Arcanist (its mana not modelled) | 946 | 932 | 890 | 733 |
+| Revelation | 938 | 923 | 884 | 731 |
+| Crusader | 930 | 914 | 876 | 724 |
+| Strength, +25 | 929 | 913 | 874 | 725 |
+| Agility, +25 | 927 | 911 | 873 | 723 |
+
+**Flurry 29/22: a melee-first set against a caster set** (1 December 2026, `TestNov10FlurryBurst`,
+`nov10-flurry-burst-*.csv`; before raids, no enchants, own Windfury Totem, 5,000 iterations; the sets are
+`testdata/pen-sets/flurry_burst` with an Arcanite Reaper and `flurry_caster` with an Ironbark Staff). Full raid buffs,
+DPS at 30 seconds, 1 minute and 3 minutes.
+
+| Targets | Rotation | Melee-first set | Caster set |
+|---|---|---|---|
+| 1 | Stormstrike and shocks, no hard casts | 652 / 651 / 642 | 618 / 618 / 608 |
+| 1 | bolt-chain | 680 / 671 / 673 | 691 / 694 / 699 |
+| 1 | Stormstrike into Chain Lightning, bolts | 611 / 617 / 591 | 682 / 696 / 666 |
+| 3 | melee, Chain Lightning on cooldown | 1150 / 1131 / 990 | 1281 / 1286 / 1134 |
+| 3 | Stormstrike into Chain Lightning, Fire Nova, bolts | 1107 / 1033 / 854 | 1254 / 1179 / 986 |
+| 3 | melee, swap to a caster staff for Chain Lightning | 1147 / 1151 / 1005 | |
+
+The melee-first set leads only where nothing is hard cast (5%). Swapping to the staff for Chain Lightning moves it by
+0 to 2%. Lighter buffs keep the same order.
 
 **Melee hybrids** (`nov10-state-*.csv`, `nov10-mw1-*.csv`), Enhancement BiS set, full raid, 2 / 5 / 10 min. None of
 them reaches 8/36/7. With free instants they are 25/26 967 / 974 / 968, 30/21 937 / 941 / 933 and 29/22 with no hard

@@ -1,0 +1,34 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+8/36/7 free instants,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,996.0,1.2,711.2,284.8,0.714,4.83,24.42,0.0
+8/36/7 free instants,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,986.3,0.8,700.8,285.4,0.711,4.86,24.06,0.0
+8/36/7 free instants,testdata/forever-enh-bis-fullbuffs.gear.json,false,600,150,on,5000,981.2,0.5,695.4,285.9,0.709,4.87,23.91,0.0
+"8/35/8 Maelstrom 5, no hard casts",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,953.9,1.2,673.4,280.4,0.706,4.58,22.87,0.0
+"8/35/8 Maelstrom 5, no hard casts",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,954.7,0.8,672.8,281.9,0.705,4.67,22.88,0.0
+"8/35/8 Maelstrom 5, no hard casts",testdata/forever-enh-bis-fullbuffs.gear.json,false,600,150,on,5000,950.1,0.5,667.5,282.6,0.703,4.68,22.74,0.0
+"Enh preset 19/32/0 talents, free instants",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,947.1,1.2,629.9,317.2,0.665,4.46,24.07,0.0
+"Enh preset 19/32/0 talents, free instants",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,939.2,0.7,621.6,317.5,0.662,4.49,23.70,0.0
+"Enh preset 19/32/0 talents, free instants",testdata/forever-enh-bis-fullbuffs.gear.json,false,600,150,on,5000,934.4,0.5,616.5,317.9,0.660,4.51,23.56,0.0
+"21/30 Maelstrom 5, no hard casts, Enhancement gear",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,905.7,1.2,624.2,281.4,0.689,4.26,22.81,0.0
+"21/30 Maelstrom 5, no hard casts, Enhancement gear",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,907.4,0.8,624.7,282.8,0.688,4.35,22.82,0.0
+"21/30 Maelstrom 5, no hard casts, Enhancement gear",testdata/forever-enh-bis-fullbuffs.gear.json,false,600,150,on,5000,903.0,0.5,619.9,283.1,0.687,4.36,22.68,0.0
+"21/30 Maelstrom 5, no hard casts, hybrid gear",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,854.8,1.0,465.8,389.0,0.545,4.39,19.95,0.0
+"21/30 Maelstrom 5, no hard casts, hybrid gear",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,851.0,0.6,463.0,388.0,0.544,4.46,19.85,0.0
+"21/30 Maelstrom 5, no hard casts, hybrid gear",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,850.9,0.5,461.9,389.0,0.543,4.48,19.82,0.0
+"21/30 Maelstrom 5, bolt-chain, hybrid gear",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,778.2,0.8,257.4,520.7,0.331,17.19,9.52,0.0
+"21/30 Maelstrom 5, bolt-chain, hybrid gear",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,769.6,0.5,252.9,516.7,0.329,17.17,9.38,0.0
+"21/30 Maelstrom 5, bolt-chain, hybrid gear",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,768.3,0.4,254.1,514.2,0.331,17.08,9.40,3.9
+"29/22 Flurry, bolt-chain",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,911.5,0.8,233.5,678.0,0.256,16.02,8.26,0.0
+"29/22 Flurry, bolt-chain",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,900.2,0.5,230.3,670.0,0.256,15.96,8.16,2.0
+"29/22 Flurry, bolt-chain",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,861.9,0.4,248.9,613.1,0.289,14.53,9.12,67.2
+"29/22 caster-first, bolts and shocks, staff",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,949.4,0.7,6.4,943.0,0.007,24.00,0.50,0.0
+"29/22 caster-first, bolts and shocks, staff",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,905.0,0.5,22.1,882.9,0.024,21.77,1.78,30.2
+"29/22 caster-first, bolts and shocks, staff",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,837.0,0.4,49.6,787.4,0.059,18.46,3.97,145.4
+"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,902.6,0.6,0.0,902.6,0.000,25.07,0.00,0.0
+"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,897.9,0.4,0.0,897.9,0.000,23.13,0.00,1.0
+"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,872.2,0.3,0.0,872.2,0.000,19.11,0.00,0.7
+"Ele 32/0/19, bolts and shocks",testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,969.4,0.6,0.0,969.4,0.000,22.98,0.00,0.4
+"Ele 32/0/19, bolts and shocks",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,788.3,0.5,0.0,788.3,0.000,19.37,0.00,62.7
+"Ele 32/0/19, bolts and shocks",testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,681.4,0.3,0.0,681.4,0.000,17.20,0.00,202.8
+Ele preset 32/0/19,testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,902.6,0.6,0.0,902.6,0.000,25.07,0.00,0.0
+Ele preset 32/0/19,testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,812.5,0.4,0.0,812.5,0.000,13.91,0.00,0.0
+Ele preset 32/0/19,testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,769.7,0.2,0.0,769.7,0.000,8.20,0.00,0.0
