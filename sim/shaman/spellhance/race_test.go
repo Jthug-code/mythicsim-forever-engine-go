@@ -50,7 +50,7 @@ const talentsEle34 = "4500331023121351-053030001-05"
 // Windfury Totem. Every other build keeps the state its set was first searched in.
 func bisAir() string {
 	switch os.Getenv("BIS_BUILD") {
-	case "mw2130", "mw8358":
+	case "mw2130", "mw8358", "mw13335":
 		shaman.SetNov10Hotfix(true)
 		shaman.SetDec4Hotfix(true)
 		core.SpellPiercingShareModel = true
@@ -71,6 +71,8 @@ func bisBuild() (build, proto.Race, proto.Stat) {
 		return weave2922, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
 	case "ele34":
 		return build{"Elemental 34/12/5, bolts and shocks", talentsEle34, "apls/caster_no_ss.apl.json", true}, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
+	case "mw13335":
+		return build{"13/33/5 Elemental Devastation, instants only", talents13335EDev, "apls/melee_free.apl.json", false}, proto.Race_RaceUnknown, proto.Stat_StatAttackPower
 	case "mw2130":
 		return build{"21/30 Call of Flame, instants only", talents2130CoF, "apls/melee_free.apl.json", false}, proto.Race_RaceUnknown, proto.Stat_StatAttackPower
 	case "mw8358":
