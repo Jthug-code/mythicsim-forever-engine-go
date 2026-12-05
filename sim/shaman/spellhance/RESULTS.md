@@ -405,6 +405,46 @@ Three targets at 1, 2 and 5 minutes: instants only, Chain Lightning after Storms
 | 8/35/8 | 1331 / 1286 / 1296 | 1236 / 1238 / 1217 | 1262 / 1253 / 1208 |
 | 8/36/7 | 1419 / 1332 / 1331 | 1299 / 1268 / 1223 | 1321 / 1270 / 1214 |
 
+**The 4 December hotfix for the casters, change by change** (5 December 2026; `shaman.SetDec4Parts`,
+`TestDec4Casters`, `dec4-casters-<state>-<targets>[-fullbuffs].csv`). Elemental 32/0/19 on the Elemental BiS set
+against the 29/22 on the hybrid BiS set, share rule for Spell Piercing, 5,000 iterations. Neither build has Maelstrom
+Weapon, so the hotfix is Call of Thunder's cost and Lightning Mastery's cooldown only. DPS, then seconds out of mana.
+
+One target, full raid buffs, 2 / 5 / 10 minutes:
+
+| Build | Before | After |
+|---|---|---|
+| Elemental, bolts and shocks | 969 / 788 / 681 (0 / 63 / 203 s) | 969 / 976 / 964 (0 / 0 / 9 s) |
+| Elemental, rank 10 gated at 5 mana/s | 903 / 898 / 872 | 896 / 898 / 903 |
+| 29/22 caster-first, staff | 949 / 905 / 837 (0 / 30 / 145 s) | 950 / 944 / 945 (0 / 0 / 0 s) |
+| 29/22 Flurry, bolt-chain | 912 / 900 / 862 (0 / 2 / 67 s) | 913 / 902 / 902 (0 s) |
+
+One target, light buffs:
+
+| Build | Before | After |
+|---|---|---|
+| Elemental, bolts and shocks | 737 / 554 / 456 (29 / 130 / 326 s) | 910 / 791 / 686 (0 / 43 / 156 s) |
+| Elemental, gated | 832 / 759 / 715 | 835 / 859 / 819 |
+| 29/22 caster-first, staff | 876 / 720 / 635 (7 / 110 / 331 s) | 897 / 888 / 806 (0 / 1 / 74 s) |
+| 29/22 Flurry, bolt-chain | 846 / 717 / 633 (2 / 87 / 273 s) | 853 / 812 / 737 (0 / 24 / 147 s) |
+
+Three targets, full raid buffs, 1 / 2 / 5 minutes:
+
+| Build | Before | After |
+|---|---|---|
+| Elemental, cast everything | 1686 / 1297 / 959 (0 / 16 / 95 s) | 1688 / 1487 / 1428 (0 / 0 / 4 s) |
+| 29/22 caster-first, staff | 1563 / 1441 / 1153 (0 / 9 / 94 s) | 1566 / 1494 / 1450 (0 / 0 / 7 s) |
+| 29/22 Flurry, melee and Chain Lightning | 1632 / 1524 / 1246 (0 / 9 / 109 s) | 1629 / 1560 / 1438 (0 / 0 / 54 s) |
+
+Three targets, light buffs: Elemental 1505 / 896 / 653 to 1533 / 1276 / 999; caster-first 1470 / 1040 / 838 to
+1470 / 1280 / 1011; Flurry 1433 / 1034 / 861 to 1440 / 1148 / 939.
+
+The cost change is the whole of it. The Lightning Mastery cooldown alone moves Elemental by 5 to 10 DPS on fights of
+5 minutes or more and nothing shorter, and the 29/22 cannot reach the talent. After the hotfix, per point of spell
+power at 5 minutes, full buffs: Elemental piercing 2.6, haste 1.0, crit 0.9, Intellect 0.3, mana per 5 0.1, hit 0
+(capped); 29/22 caster-first piercing 2.6, hit 1.9, haste 1.3, crit 0.8, Intellect 0.6, mana per 5 0. Light buffs:
+Elemental mana per 5 3.2, hit 1.8, Intellect 0.6, haste 0.5; 29/22 mana per 5 0.2, hit 1.95, Intellect 0.6, haste 0.6.
+
 **Most piercing against the top-ranked set** (1 December 2026, `TestNov10PiercingSets`, `nov10-piercing-linear.csv` and
 `nov10-piercing-share.csv`; caster-first 29/22, bolts and shocks, full raid buffs, no enchants on any set, 5,000
 iterations). The sets are in `testdata/pen-sets`. "Share" is `core.SpellPiercingShareModel`: piercing past the

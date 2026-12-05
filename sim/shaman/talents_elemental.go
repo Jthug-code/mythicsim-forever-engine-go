@@ -336,7 +336,7 @@ func (shaman *Shaman) applyCallOfThunder() {
 		FloatValue: spellData.CallOfThunder.Highest().Effect(dbcenums.A_ADD_FLAT_MODIFIER, int32(dbcenums.SPELLMOD_CRITICAL_CHANCE)).BasePoints,
 		ClassMask:  SpellMaskLightningBolt | SpellMaskChainLightning | SpellMaskOverload,
 	})
-	if dec4Hotfix {
+	if dec4CallOfThunderCost {
 		shaman.AddStaticMod(core.SpellModConfig{
 			Kind:       core.SpellMod_PowerCost_Pct_Add,
 			FloatValue: -0.5,

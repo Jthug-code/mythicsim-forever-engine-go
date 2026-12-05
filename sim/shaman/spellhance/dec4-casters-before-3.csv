@@ -1,0 +1,10 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+"Elemental 32/0/19, cast everything",testdata/forever-ele-bis.gear.json,false,60,150,on,5000,1505.3,1.4,0.0,1505.3,0.000,23.31,0.00,2.2
+"Elemental 32/0/19, cast everything",testdata/forever-ele-bis.gear.json,false,120,150,on,5000,896.1,0.9,0.0,896.1,0.000,16.28,0.00,46.3
+"Elemental 32/0/19, cast everything",testdata/forever-ele-bis.gear.json,false,300,150,on,5000,653.0,0.5,0.0,653.0,0.000,13.48,0.00,154.7
+"29/22 caster-first, cast everything, staff",testdata/forever-hyb-bis.gear.json,false,60,150,on,5000,1470.1,1.4,117.2,1352.9,0.080,16.98,3.88,0.1
+"29/22 caster-first, cast everything, staff",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,1040.0,1.0,173.3,866.7,0.167,10.48,9.22,47.4
+"29/22 caster-first, cast everything, staff",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,838.3,0.6,198.0,640.3,0.236,7.30,11.72,175.3
+"29/22 Flurry, melee with Chain Lightning on cooldown",testdata/forever-hyb-bis.gear.json,false,60,150,on,5000,1433.2,1.5,229.6,1203.7,0.160,7.89,7.20,0.2
+"29/22 Flurry, melee with Chain Lightning on cooldown",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,1033.7,1.0,295.3,738.4,0.286,4.24,12.59,51.3
+"29/22 Flurry, melee with Chain Lightning on cooldown",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,860.7,0.6,317.7,543.0,0.369,3.02,14.60,189.8

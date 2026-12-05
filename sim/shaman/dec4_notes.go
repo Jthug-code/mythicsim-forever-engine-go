@@ -11,13 +11,19 @@ import "time"
 //   - "Maelstrom Weapon now also increases Spell Hit chance by 1/3/5/7/9% and increases damage done by Lightning Bolt
 //     per stack of Maelstrom by 3/6/9/12/15%": the hit is taken as passive, by rank; the damage as that much per stack
 //     held when the bolt lands, by rank (5 points and 5 stacks: +75%). Neither reading is confirmed by a log.
-var dec4Hotfix bool
+var dec4Hotfix, dec4CallOfThunderCost, dec4LightningMastery bool
 
 // SetDec4Hotfix applies or undoes the hotfix. Call it between sims, never while one is being built.
-func SetDec4Hotfix(on bool) { dec4Hotfix = on }
+func SetDec4Hotfix(on bool) { dec4Hotfix, dec4CallOfThunderCost, dec4LightningMastery = on, on, on }
+
+// SetDec4Parts applies the hotfix's two Elemental changes one at a time, to see what each is worth. It leaves the
+// Maelstrom Weapon change as SetDec4Hotfix last set it.
+func SetDec4Parts(callOfThunderCost, lightningMastery bool) {
+	dec4CallOfThunderCost, dec4LightningMastery = callOfThunderCost, lightningMastery
+}
 
 func dec4LightningMasteryCooldown(d time.Duration) time.Duration {
-	if dec4Hotfix {
+	if dec4LightningMastery {
 		return 2 * time.Minute
 	}
 	return d
