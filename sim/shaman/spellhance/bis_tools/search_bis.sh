@@ -41,6 +41,16 @@ fi
 echo "== $mode $which: weights on $start"
 BIS_WEIGHTS_GEAR=$(win "$start") BIS_WEIGHTS_OUT=$(win "$work/weights.json") SPELLHANCE_ITERATIONS=20000 \
 	gotest -run '^TestBisStatWeights$' >/dev/null
+# A set at the hit cap weighs hit at nothing, which keeps hit pieces out of the pool. BIS_HIT_WEIGHTS="melee spell" sets
+# what a rating point of each is worth below the cap, in the weights' own unit, so the sim can trade them.
+if [ -n "${BIS_HIT_WEIGHTS:-}" ]; then
+	py - "$work/weights.json" $BIS_HIT_WEIGHTS <<'EOF'
+import json, sys
+w = json.load(open(sys.argv[1]))
+w['PseudoStatMeleeHitPercent'], w['PseudoStatSpellHitPercent'] = float(sys.argv[2]) * 10, float(sys.argv[3]) * 10
+json.dump(w, open(sys.argv[1], 'w'), indent=1)
+EOF
+fi
 py bis_tools/gen_candidates.py "$work/data" bis_tools "$db" "$work/weights.json" "$work/search_in.json" >/dev/null
 py bis_tools/fix_enchants.py "$work/search_in.json" $caster >/dev/null
 if [ -f "$bis" ] || [ -n "$given" ]; then
