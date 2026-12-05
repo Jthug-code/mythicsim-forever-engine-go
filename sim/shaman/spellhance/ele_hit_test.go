@@ -50,3 +50,29 @@ func TestEnhHitCap(t *testing.T) {
 	}
 	runMatrix(t, runs, out)
 }
+
+// TestFlurryHaste adds haste rating to the Flurry 29/22 on the hybrid BiS set, to swings, to casts and to both, to
+// check the weight the BiS search measures for it. It writes to $SPELLHANCE_FLURRY_HASTE_OUT.
+func TestFlurryHaste(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_FLURRY_HASTE_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_FLURRY_HASTE_OUT to run the comparison")
+	}
+	defer afterDec4()()
+	base := run{Build: build{"29/22 Flurry", weave2922AK.Talents, "apls/chain.apl.json", false}, Gear: foreverHybBisGear(), Duration: 5 * time.Minute,
+		ReactionMs: 150, Iterations: matrixIterations(t), Seed: 7, Air: "own"}
+	var runs []run
+	for _, c := range []struct {
+		name         string
+		melee, spell float64
+	}{{"no more haste", 0, 0}, {"10 both", 10, 10}, {"20 both", 20, 20}, {"40 both", 40, 40}, {"20 melee", 20, 0}, {"20 spell", 0, 20}, {"50 spell power", 0, 0}} {
+		r := base
+		r.Build.Label = "29/22 Flurry, " + c.name
+		r.Bonus[stats.MeleeHasteRating], r.Bonus[stats.SpellHasteRating] = c.melee, c.spell
+		if c.name == "50 spell power" {
+			r.Bonus[stats.SpellDamage] = 50
+		}
+		runs = append(runs, r)
+	}
+	runMatrix(t, runs, out)
+}

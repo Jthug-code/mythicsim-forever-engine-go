@@ -55,7 +55,12 @@ func bisAir() string {
 		shaman.SetDec4Hotfix(true)
 		core.SpellPiercingShareModel = true
 		return "own"
-	case "ele34":
+	case "flurry":
+		shaman.SetNov10Hotfix(true)
+		shaman.SetDec4Hotfix(true)
+		core.SpellPiercingShareModel = true
+		return "own"
+	case "ele34", "ele35":
 		shaman.SetNov10Hotfix(true)
 		shaman.SetDec4Hotfix(true)
 		core.SpellPiercingShareModel = true
@@ -69,6 +74,10 @@ func bisBuild() (build, proto.Race, proto.Stat) {
 		return elePreset, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
 	case "hyb":
 		return weave2922, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
+	case "ele35":
+		return build{"Elemental 35/11/5, bolts and shocks", "5500331023121351-055000001-05", "apls/caster_no_ss.apl.json", true}, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
+	case "flurry":
+		return build{"29/22 Flurry, bolt-chain", weave2922AK.Talents, "apls/chain.apl.json", false}, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
 	case "ele34":
 		return build{"Elemental 34/12/5, bolts and shocks", talentsEle34, "apls/caster_no_ss.apl.json", true}, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
 	case "mw13335":
@@ -88,7 +97,7 @@ var weighedStats = []proto.Stat{
 	proto.Stat_StatStrength, proto.Stat_StatAgility, proto.Stat_StatIntellect, proto.Stat_StatSpellDamage,
 	proto.Stat_StatNatureDamage, proto.Stat_StatFireDamage, proto.Stat_StatSpellHitRating, proto.Stat_StatSpellCritRating,
 	proto.Stat_StatAttackPower, proto.Stat_StatMeleeHitRating, proto.Stat_StatMeleeCritRating,
-	proto.Stat_StatMeleeHasteRating, proto.Stat_StatExpertiseRating, proto.Stat_StatArmorPenetration, proto.Stat_StatMP5,
+	proto.Stat_StatMeleeHasteRating, proto.Stat_StatSpellHasteRating, proto.Stat_StatSpellPiercing, proto.Stat_StatExpertiseRating, proto.Stat_StatArmorPenetration, proto.Stat_StatMP5,
 }
 
 // TestBisStatWeights writes the stat weights of bisBuild (EP, its reference stat = 1) on the gear in
@@ -103,17 +112,17 @@ func TestBisStatWeights(t *testing.T) {
 		Race: race, Air: bisAir()}
 	request := r.request()
 	result := core.StatWeights(&proto.StatWeightsRequest{
-		Player:             request.Raid.Parties[0].Players[0],
-		RaidBuffs:          request.Raid.Buffs,
-		PartyBuffs:         request.Raid.Parties[0].Buffs,
-		Debuffs:            request.Raid.Debuffs,
-		Encounter:          request.Encounter,
-		SimOptions:         request.SimOptions,
-		StatsToWeigh:       weighedStats,
+		Player:       request.Raid.Parties[0].Players[0],
+		RaidBuffs:    request.Raid.Buffs,
+		PartyBuffs:   request.Raid.Parties[0].Buffs,
+		Debuffs:      request.Raid.Debuffs,
+		Encounter:    request.Encounter,
+		SimOptions:   request.SimOptions,
+		StatsToWeigh: weighedStats,
 		// Hit rating as a bonus stat moves nothing here, so hit is weighed in percent.
 		PseudoStatsToWeigh: []proto.PseudoStat{proto.PseudoStat_PseudoStatMainHandDps,
 			proto.PseudoStat_PseudoStatMeleeHitPercent, proto.PseudoStat_PseudoStatSpellHitPercent},
-		EpReferenceStat:    reference,
+		EpReferenceStat: reference,
 	})
 	if result.Error != nil {
 		t.Fatal(result.Error.Message)
