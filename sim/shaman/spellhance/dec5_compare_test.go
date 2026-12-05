@@ -125,3 +125,43 @@ func TestDec5EnhWeapons(t *testing.T) {
 	}
 	runMatrix(t, runs, out)
 }
+
+// TestDec5Trinket resims the 35/11/5 Elemental and the Flurry 29/22 on their sets before the 5 December search, with
+// Natural Power on the gloves and Eye of Moam kept, and on the searched sets with The Restrained Essence of Sapphiron,
+// across fight lengths and target counts. It writes <targets>/ under $SPELLHANCE_DEC5_TRINKET_OUT.
+func TestDec5Trinket(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_DEC5_TRINKET_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_DEC5_TRINKET_OUT to run the comparison")
+	}
+	iterations := matrixIterations(t)
+	defer afterDec4()()
+	ele := build{"Elemental 35/11/5", "5500331023121351-055000001-05", "apls/caster_no_ss.apl.json", true}
+	flurry := build{"29/22 Flurry", weave2922AK.Talents, "apls/chain.apl.json", false}
+	rows := []dec4Row{
+		{ele, foreverEleBisGear(), "", nil}, {ele, "testdata/pen-sets/ele35-moam.gear.json", "", nil}, {ele, "testdata/forever-ele35-bis-fullbuffs.gear.json", "", nil},
+		{flurry, foreverHybBisGear(), "own", nil}, {flurry, "testdata/pen-sets/flurry-moam.gear.json", "own", nil}, {flurry, "testdata/forever-flurry-bis-fullbuffs.gear.json", "own", nil},
+	}
+	names := []string{"old set", "Natural Power, Eye of Moam", "searched set"}
+	for _, targets := range []int{1, 3} {
+		durations := []time.Duration{time.Minute, 2 * time.Minute, 5 * time.Minute, 10 * time.Minute}
+		if targets > 1 {
+			durations = durations[:3]
+		}
+		var runs []run
+		for i, row := range rows {
+			b := row.b
+			b.Label += ", " + names[i%3]
+			if targets > 1 {
+				b.APL = "apls/caster_aoe.apl.json"
+				if !b.Elemental {
+					b.APL = "apls/melee_cl_aoe.apl.json"
+				}
+			}
+			for _, d := range durations {
+				runs = append(runs, run{Build: b, Gear: row.gear, Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: row.air, Targets: targets})
+			}
+		}
+		runMatrix(t, runs, filepath.Join(out, fmt.Sprint(targets)))
+	}
+}

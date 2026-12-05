@@ -486,6 +486,25 @@ so the Elemental set stays the 34/12/5's set here. One target at 1 / 2 / 5 / 10 
 | 3 targets, light | 1651 / 1396 / 1021 | 1573 / 1346 / 1016 | 1440 / 1148 / 939 | 1470 / 1280 / 1011 |
 | 5 targets, light | 1923 / 1652 / 1185 | 1832 / 1595 / 1179 | 1778 / 1393 / 1118 | 1796 / 1560 / 1202 |
 
+**BiS searches with haste, piercing and hit in the pool** (5 December 2026; `search_bis.sh full ele35|flurry|mw13335`
+with `BIS_HIT_WEIGHTS` and `BIS_HASTE_WEIGHTS`, `TestDec5Trinket`, `dec5-trinket-<targets>-fullbuffs.csv`,
+`flurry-haste-fullbuffs.csv`). The pool used to be ranked with spell haste and piercing at nothing, and hit at nothing
+on a capped set. With them weighed, the 35/11/5 Elemental and the Flurry 29/22 searches both make the same two changes
+to their sets: Natural Power for Minor Haste on the gloves, and The Restrained Essence of Sapphiron for Eye of Moam.
+Resimmed at 1 / 2 / 5 / 10 minutes on one target and 1 / 2 / 5 on three, neither holds up across fights:
+
+| Build and set | 1 target | 3 targets |
+|---|---|---|
+| Elemental 35/11/5, old set | 1078 / 1012 / 1012 / 1004 | 1846 / 1617 / 1610 |
+| Elemental 35/11/5, Natural Power only | 1066 / 1007 / 1013 / 1013 | 1764 / 1628 / 1607 |
+| Elemental 35/11/5, searched set | 1021 / 997 / 1018 / 1015 | 1672 / 1598 / 1602 |
+| 29/22 Flurry, old set | 942 / 913 / 902 / 902 | 1629 / 1560 / 1438 |
+| 29/22 Flurry, Natural Power only | 948 / 922 / 917 / 918 | 1548 / 1476 / 1357 |
+| 29/22 Flurry, searched set | 922 / 918 / 920 / 919 | 1490 / 1458 / 1354 |
+
+Haste on the Flurry 29/22's bolt-chain weave is erratic (5 minutes, one target): none 902, 10 rating to swings and casts
+910, 20 to both 862, 40 to both 892, 20 to swings 851, 20 to casts 912.
+
 **The 4 December hotfix for the casters, change by change** (5 December 2026; `shaman.SetDec4Parts`,
 `TestDec4Casters`, `dec4-casters-<state>-<targets>[-fullbuffs].csv`). Elemental 32/0/19 on the Elemental BiS set
 against the 29/22 on the hybrid BiS set, share rule for Spell Piercing, 5,000 iterations. Neither build has Maelstrom
