@@ -462,6 +462,15 @@ Devastation and beats both by about 3%: one target, full buffs 1190 / 1114 / 110
 Its BiS search at full buffs (`search_bis.sh full mw13335`, `testdata/forever-mw13335-bis-fullbuffs.gear.json`) started
 from the Enhancement BiS set and changed nothing.
 
+**Two-handers and weapon enchants on the Elemental Devastation 13/33/5** (5 December 2026; `TestDec5EnhWeapons`,
+`dec5-enh-weapons-fullbuffs.csv`, `dec5-enh-weapon-enchants-fullbuffs.csv`). Enhancement BiS set, full buffs, 5
+minutes. With Crusader: High Warlord's Destroyer 1111, Dark Edge of Insanity 1107, High Warlord's Battle Axe 1098,
+Atiesh (crit) 1098, High Warlord's War Staff (new) 1045, Blessed Qiraji Acolyte Staff 1045, High Warlord's War Staff
+(old) 1028, Ironbark Staff 1003, Jin'do's Judgement 996, Premier High Warlord's War Staff 995. Weapon damage scaled by
+(speed / 3.0)^1.2 at 14 attack power per DPS fits these within 8 DPS, Dark Edge of Insanity apart (19 under). On Dark
+Edge of Insanity: no enchant 1087, Crusader 1107, Spellblasting 1106, Mighty Spell Power 1104, Grand Arcanist 1099,
+Strength 25 1098, Agility 25 1097, Revelation 1095; Grand Crusader is not modelled.
+
 **The 34/12/5 Elemental against the 29/22** (5 December 2026; `bis_tools/search_bis.sh full|light ele34`,
 `testdata/forever-ele34-bis[-fullbuffs].gear.json`, `TestDec5Ele34`, `dec5-ele34-<targets>[-fullbuffs].csv`). The
 search started from the Elemental BiS set and changed a trinket (The Restrained Essence of Sapphiron) and the glove,

@@ -4,10 +4,12 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"strings"
 	"testing"
 	"time"
 
 	"github.com/wowsims/forever/sim/core"
+	"github.com/wowsims/forever/sim/core/proto"
 	"github.com/wowsims/forever/sim/shaman"
 )
 
@@ -100,4 +102,26 @@ func TestDec5Ele34(t *testing.T) {
 		}
 		runMatrix(t, runs, filepath.Join(out, fmt.Sprint(targets)))
 	}
+}
+
+// TestDec5EnhWeapons swaps two-handers into the Enhancement BiS set under the Elemental Devastation 13/33/5, each with
+// Crusader unless id:enchant says otherwise, to check the gear page's weapon ranking. SPELLHANCE_DEC5_WEAPONS lists item ids; it writes to
+// $SPELLHANCE_DEC5_WEAPONS_OUT.
+func TestDec5EnhWeapons(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_DEC5_WEAPONS_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_DEC5_WEAPONS_OUT to run the comparison")
+	}
+	iterations := matrixIterations(t)
+	defer afterDec4()()
+	var runs []run
+	for _, f := range strings.Fields(os.Getenv("SPELLHANCE_DEC5_WEAPONS")) {
+		id, enchant := 0, 1900
+		if _, err := fmt.Sscanf(strings.ReplaceAll(f, ":", " "), "%d %d", &id, &enchant); err != nil && id == 0 {
+			t.Fatal(err)
+		}
+		runs = append(runs, run{Build: build{"13/33/5 Elemental Devastation, weapon " + f, talents13335EDev, "apls/melee_free.apl.json", false}, Gear: foreverBisGear(),
+			Duration: 5 * time.Minute, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: "own", MainHand: &proto.ItemSpec{Id: int32(id), Enchant: int32(enchant)}})
+	}
+	runMatrix(t, runs, out)
 }
