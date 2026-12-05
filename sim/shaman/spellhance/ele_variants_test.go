@@ -29,6 +29,7 @@ func TestEleVariants(t *testing.T) {
 		{"Elemental 32/0/19", talentsElePreset},
 		{"Elemental 34/12/5", "4500331023121351-053030001-05"},
 		{"Elemental 40/6/5", "5505331023121351-15-05"},
+		{"Elemental 35/11/5", "5500331023121351-055000001-05"},
 	}
 	for _, targets := range []int{1, 3, 5} {
 		apl, durations := "apls/caster_aoe.apl.json", []time.Duration{time.Minute, 2 * time.Minute, 5 * time.Minute}
