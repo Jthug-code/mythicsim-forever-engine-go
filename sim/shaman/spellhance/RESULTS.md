@@ -419,6 +419,25 @@ Kalimdor. Instants only, one target, 2 / 5 / 10 minutes, on the Enhancement set 
 | 8/35/8 | 1042 / 1044 / 1039 | 988 / 990 / 985 |
 | 8/36/7 | 1088 / 1077 / 1073 | 1032 / 1023 / 1018 |
 
+**Elemental variants on one, three and five targets** (5 December 2026; `TestEleVariants`,
+`ele-variants-<targets>[-fullbuffs].csv`). After the 4 December hotfix, Elemental BiS set, share rule, 5,000
+iterations. 34/12/5 is `4500331023121351-053030001-05`, 40/6/5 is `5505331023121351-15-05`. Full raid buffs; one
+target at 2 / 5 / 10 minutes, three and five at 1 / 2 / 5.
+
+| Build | 1 target | 3 targets | 5 targets |
+|---|---|---|---|
+| 32/0/19 preset | 969 / 976 / 964 | 1688 / 1487 / 1428 | 1941 / 1728 / 1681 |
+| 34/12/5 | 1010 / 1010 / 1002 | 1841 / 1614 / 1596 | 2153 / 1914 / 1899 |
+| 40/6/5 | 1010 / 992 / 944 | 1836 / 1609 / 1560 | 2146 / 1908 / 1873 |
+
+Light buffs:
+
+| Build | 1 target | 3 targets | 5 targets |
+|---|---|---|---|
+| 32/0/19 preset | 910 / 791 / 686 | 1533 / 1276 / 999 | 1761 / 1467 / 1125 |
+| 34/12/5 | 936 / 900 / 738 | 1651 / 1396 / 1021 | 1923 / 1652 / 1185 |
+| 40/6/5 | 910 / 715 / 597 | 1646 / 1338 / 992 | 1916 / 1583 / 1150 |
+
 **The 4 December hotfix for the casters, change by change** (5 December 2026; `shaman.SetDec4Parts`,
 `TestDec4Casters`, `dec4-casters-<state>-<targets>[-fullbuffs].csv`). Elemental 32/0/19 on the Elemental BiS set
 against the 29/22 on the hybrid BiS set, share rule for Spell Piercing, 5,000 iterations. Neither build has Maelstrom

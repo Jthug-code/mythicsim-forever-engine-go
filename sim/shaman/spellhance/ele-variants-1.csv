@@ -1,0 +1,10 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+Elemental 32/0/19,testdata/forever-ele-bis.gear.json,false,120,150,on,5000,909.6,0.6,0.0,909.6,0.000,22.60,0.00,0.2
+Elemental 32/0/19,testdata/forever-ele-bis.gear.json,false,300,150,on,5000,790.8,0.5,0.0,790.8,0.000,21.35,0.00,43.4
+Elemental 32/0/19,testdata/forever-ele-bis.gear.json,false,600,150,on,5000,686.3,0.3,0.0,686.3,0.000,19.45,0.00,156.1
+Elemental 34/12/5,testdata/forever-ele-bis.gear.json,false,120,150,on,5000,936.5,0.7,0.0,936.5,0.000,24.50,0.00,0.0
+Elemental 34/12/5,testdata/forever-ele-bis.gear.json,false,300,150,on,5000,899.6,0.5,0.0,899.6,0.000,23.26,0.00,16.5
+Elemental 34/12/5,testdata/forever-ele-bis.gear.json,false,600,150,on,5000,738.5,0.3,0.0,738.5,0.000,19.44,0.00,140.6
+Elemental 40/6/5,testdata/forever-ele-bis.gear.json,false,120,150,on,5000,909.8,0.7,0.0,909.8,0.000,22.09,0.00,7.1
+Elemental 40/6/5,testdata/forever-ele-bis.gear.json,false,300,150,on,5000,715.2,0.5,0.0,715.2,0.000,18.53,0.00,78.7
+Elemental 40/6/5,testdata/forever-ele-bis.gear.json,false,600,150,on,5000,596.9,0.3,0.0,596.9,0.000,16.15,0.00,228.4
