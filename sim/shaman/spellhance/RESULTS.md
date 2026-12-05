@@ -438,6 +438,22 @@ Light buffs:
 | 34/12/5 | 936 / 900 / 738 | 1651 / 1396 / 1021 | 1923 / 1652 / 1185 |
 | 40/6/5 | 910 / 715 / 597 | 1646 / 1338 / 992 | 1916 / 1583 / 1150 |
 
+**13/33/5 against 8/36/7** (5 December 2026; `TestDec5Enh`, `dec5-enh-<targets>[-fullbuffs].csv`). After the
+4 December hotfix, Enhancement BiS set, instants only, 5,000 iterations. 13/33/5 is
+`2505001-055032031005102051-05`: Concussion and Reverberation for Spirit Weapons, Improved Stormstrike and two points
+of Restoration. One target at 1 / 2 / 5 / 10 minutes, three and five at 1 / 2 / 5.
+
+| Fight | 8/36/7 | 13/33/5 |
+|---|---|---|
+| 1 target, full buffs | 1161 / 1088 / 1077 / 1073 | 1159 / 1080 / 1076 / 1070 |
+| 3 targets, full buffs | 1419 / 1332 / 1331 | 1420 / 1328 / 1318 |
+| 5 targets, full buffs | 1631 / 1535 / 1540 | 1637 / 1531 / 1534 |
+| 1 target, light buffs | 1056 / 991 / 979 / 935 | 1061 / 989 / 980 / 935 |
+| 3 targets, light buffs | 1309 / 1113 / 1014 | 1312 / 1124 / 1020 |
+| 5 targets, light buffs | 1513 / 1266 / 1131 | 1518 / 1282 / 1146 |
+
+A tie. At 5 minutes on one target the 13/33/5 gains 28 DPS of Earth Shock and loses 25 of swings and Windfury.
+
 **The 4 December hotfix for the casters, change by change** (5 December 2026; `shaman.SetDec4Parts`,
 `TestDec4Casters`, `dec4-casters-<state>-<targets>[-fullbuffs].csv`). Elemental 32/0/19 on the Elemental BiS set
 against the 29/22 on the hybrid BiS set, share rule for Spell Piercing, 5,000 iterations. Neither build has Maelstrom

@@ -41,6 +41,10 @@ func foreverHybBisGear() string {
 // bisBuild is what the BiS weights and search score: 8/36/7 with no hard casts as an Orc, weighed against attack
 // power; with BIS_BUILD=ele the Elemental preset, or with BIS_BUILD=hyb the 29/22 weave, as the default Windshaper
 // Skyborne, weighed against spell power.
+// talentsEle34 is the 34/12/5 Elemental build of 5 December: Eye of the Storm, Elemental Reach and Lightning Mastery, with
+// Ancestral Knowledge 3 and Mental Dexterity 3.
+const talentsEle34 = "4500331023121351-053030001-05"
+
 // bisAir sets up the game state the BiS build is searched in and returns its air totem: the two Maelstrom builds of 5
 // December run after the 10 November and 4 December hotfixes, under the share rule for piercing, with their own
 // Windfury Totem. Every other build keeps the state its set was first searched in.
@@ -51,6 +55,10 @@ func bisAir() string {
 		shaman.SetDec4Hotfix(true)
 		core.SpellPiercingShareModel = true
 		return "own"
+	case "ele34":
+		shaman.SetNov10Hotfix(true)
+		shaman.SetDec4Hotfix(true)
+		core.SpellPiercingShareModel = true
 	}
 	return ""
 }
@@ -61,6 +69,8 @@ func bisBuild() (build, proto.Race, proto.Stat) {
 		return elePreset, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
 	case "hyb":
 		return weave2922, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
+	case "ele34":
+		return build{"Elemental 34/12/5, bolts and shocks", talentsEle34, "apls/caster_no_ss.apl.json", true}, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
 	case "mw2130":
 		return build{"21/30 Call of Flame, instants only", talents2130CoF, "apls/melee_free.apl.json", false}, proto.Race_RaceUnknown, proto.Stat_StatAttackPower
 	case "mw8358":

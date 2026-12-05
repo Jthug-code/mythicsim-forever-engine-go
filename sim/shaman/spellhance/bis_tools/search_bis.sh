@@ -16,10 +16,10 @@ full) export SPELLHANCE_BUFFS=full; suffix=-fullbuffs ;;
 esac
 case $which in
 enh) unset BIS_BUILD; caster= ;;
-ele) export BIS_BUILD=ele; caster=caster ;;
+ele | ele34) export BIS_BUILD=$which; caster=caster ;;
 hyb) export BIS_BUILD=hyb; caster=caster ;;
 mw2130 | mw8358) export BIS_BUILD=$which; caster= ;;
-*) echo "build must be enh, ele, hyb, mw2130 or mw8358" >&2; exit 2 ;;
+*) echo "build must be enh, ele, ele34, hyb, mw2130 or mw8358" >&2; exit 2 ;;
 esac
 bis=testdata/forever-$which-bis$suffix.gear.json
 mkdir -p "$work/data"
