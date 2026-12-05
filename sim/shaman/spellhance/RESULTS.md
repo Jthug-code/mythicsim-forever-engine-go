@@ -405,6 +405,20 @@ Three targets at 1, 2 and 5 minutes: instants only, Chain Lightning after Storms
 | 8/35/8 | 1331 / 1286 / 1296 | 1236 / 1238 / 1217 | 1262 / 1253 / 1208 |
 | 8/36/7 | 1419 / 1332 / 1331 | 1299 / 1268 / 1223 | 1321 / 1270 / 1214 |
 
+**BiS search after the 4 December hotfix** (5 December 2026; `bis_tools/search_bis.sh full mw8358|mw2130`,
+`testdata/forever-mw8358-bis-fullbuffs.gear.json`, `testdata/forever-mw2130-bis-fullbuffs.gear.json`,
+`dec4-rotation-<targets>-mw2130set-fullbuffs.csv`). Started from the Enhancement BiS set. The 8/35/8 search changed
+nothing. The 21/30 search changed four slots: Bloodvine Goggles for Stormcaller's Diadem, Fury of the Forgotten Swarm
+for Gem of Trapped Innocents, Earthweave Cloak for Cloak of the Fallen God, Gloves of Enforcement for Gauntlets of
+Kalimdor. Instants only, one target, 2 / 5 / 10 minutes, on the Enhancement set and then on the 21/30 set:
+
+| Build | Enhancement BiS | 21/30 set |
+|---|---|---|
+| 21/30 Call of Flame | 1000 / 1001 / 998 | 1022 / 1022 / 1016 |
+| 21/30 Reverberation | 996 / 999 / 995 | 1015 / 1019 / 1014 |
+| 8/35/8 | 1042 / 1044 / 1039 | 988 / 990 / 985 |
+| 8/36/7 | 1088 / 1077 / 1073 | 1032 / 1023 / 1018 |
+
 **The 4 December hotfix for the casters, change by change** (5 December 2026; `shaman.SetDec4Parts`,
 `TestDec4Casters`, `dec4-casters-<state>-<targets>[-fullbuffs].csv`). Elemental 32/0/19 on the Elemental BiS set
 against the 29/22 on the hybrid BiS set, share rule for Spell Piercing, 5,000 iterations. Neither build has Maelstrom

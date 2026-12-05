@@ -104,7 +104,7 @@ func TestDec4Rotation(t *testing.T) {
 		var runs []run
 		for _, b := range builds {
 			gear := foreverBisGear()
-			if g := os.Getenv("SPELLHANCE_DEC4_GEAR_" + b[1][:3]); g != "" {
+			if g := os.Getenv("SPELLHANCE_DEC4_GEAR"); g != "" {
 				gear = g
 			}
 			for _, rot := range rotations {
