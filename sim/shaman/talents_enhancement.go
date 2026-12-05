@@ -333,6 +333,17 @@ func (shaman *Shaman) applyMaelstromWeapon() {
 		Kind:      core.SpellMod_PowerCost_Pct_Add,
 		ClassMask: SpellMaskLightningBolt,
 	})
+	// 4 December: spell hit by rank, and Lightning Bolt damage per stack by rank.
+	damagePerStack := 0.0
+	if dec4Hotfix {
+		rank := float64(shaman.Talents.MaelstromWeapon)
+		shaman.AddStat(stats.SpellHitRating, (2*rank-1)*core.SpellHitRatingPerHitPercent)
+		damagePerStack = 0.03 * rank
+	}
+	damageMod := shaman.AddDynamicMod(core.SpellModConfig{
+		Kind:      core.SpellMod_DamageDone_Pct,
+		ClassMask: SpellMaskLightningBolt | SpellMaskLightningBoltOverload,
+	})
 
 	aura := shaman.RegisterAura(core.Aura{
 		Label:     "Maelstrom Weapon",
@@ -344,10 +355,15 @@ func (shaman *Shaman) applyMaelstromWeapon() {
 			costMod.UpdateFloatValue(perStack * float64(newStacks))
 			castMod.Activate()
 			costMod.Activate()
+			if damagePerStack != 0 {
+				damageMod.UpdateFloatValue(damagePerStack * float64(newStacks))
+				damageMod.Activate()
+			}
 		},
 		OnExpire: func(aura *core.Aura, sim *core.Simulation) {
 			castMod.Deactivate()
 			costMod.Deactivate()
+			damageMod.Deactivate()
 		},
 		OnCastComplete: func(aura *core.Aura, sim *core.Simulation, spell *core.Spell) {
 			if spell.Matches(SpellMaskLightningBolt) {

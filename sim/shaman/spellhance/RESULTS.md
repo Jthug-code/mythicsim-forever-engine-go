@@ -357,6 +357,34 @@ minutes, as a multiple of a point of spell power:
 | Strength | 0.04 | 0.18 |
 | Attack power | 0.02 | 0.09 |
 
+**Run 9: the 4 December hotfix** (5 December 2026; `shaman.SetDec4Hotfix`, `TestDec4Hotfix`, `TestDec4Weights`,
+`TestDec4WeightsCaster`, `dec4-*.csv`). Call of Thunder halves the cost of Lightning Bolt and Chain Lightning, Lightning
+Mastery is on a 2 minute cooldown, and Maelstrom Weapon adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt
+damage a stack. The hit is read as passive and the damage as per stack held (5 points, 5 stacks: +75%); no log
+confirms either yet. Full raid buffs, BiS sets, Spell Piercing under the share rule, 5,000 iterations, DPS at 2, 5 and
+10 minutes.
+
+| Build | Before | After |
+|---|---|---|
+| 8/36/7, no hard casts | 996 / 986 / 981 | 1088 / 1077 / 1073 |
+| 8/35/8 Maelstrom 5 (no Rage of the Farseer) | 954 / 955 / 950 | 1042 / 1044 / 1039 |
+| Enhancement preset 19/32/0 | 947 / 939 / 934 | 1038 / 1030 / 1025 |
+| 21/30 Maelstrom 5, no hard casts, Enhancement gear | 906 / 907 / 903 | 996 / 999 / 995 |
+| 21/30 Maelstrom 5, no hard casts, hybrid gear | 855 / 851 / 851 | 974 / 970 / 971 |
+| 21/30 Maelstrom 5, bolt-chain, hybrid gear | 778 / 770 / 768 | 863 / 854 / 853 |
+| 29/22 Flurry, bolt-chain | 912 / 900 / 862 | 913 / 902 / 902 |
+| 29/22 caster-first, bolts and shocks, staff | 949 / 905 / 837 | 950 / 944 / 945 |
+| Elemental 32/0/19, bolts and shocks | 969 / 788 / 681 | 969 / 976 / 964 |
+| Elemental 32/0/19, rank 10 gated at 5 mana/s | 903 / 898 / 872 | 896 / 898 / 903 |
+
+Stat weights for 8/36/7 on the Enhancement set, 5 minutes, per point of attack power (20,000 iterations): Strength
+2.2, Agility 2.0 to 1.9, Intellect 1.8 to 2.0, spell power 1.0 to 1.4, crit rating 3.3 to 3.3, hit rating 1.7 to 0
+(the set was already at the melee cap, and Maelstrom Weapon's 9% takes spells to theirs). The 21/30 on the same set:
+spell power 1.1 to 1.5, crit 3.3 to 3.6, hit 8 to 9 (it has no hit talents).
+
+Caster-first 29/22 after the hotfix, per point of spell power, full raid: Spell Piercing 2.6, hit 1.9, haste 1.2 to
+1.4, crit 0.83, Intellect 0.6, mana per 5 nothing. Lighter buffs at 10 minutes: Intellect 1.1, mana per 5 3.4.
+
 **Most piercing against the top-ranked set** (1 December 2026, `TestNov10PiercingSets`, `nov10-piercing-linear.csv` and
 `nov10-piercing-share.csv`; caster-first 29/22, bolts and shocks, full raid buffs, no enchants on any set, 5,000
 iterations). The sets are in `testdata/pen-sets`. "Share" is `core.SpellPiercingShareModel`: piercing past the
