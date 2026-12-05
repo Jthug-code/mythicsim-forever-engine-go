@@ -459,6 +459,8 @@ A tie. At 5 minutes on one target the 13/33/5 gains 28 DPS of Earth Shock and lo
 A third build, `0534001-055032031005102051-05`, moves Convection and a point of Reverberation into Elemental
 Devastation and beats both by about 3%: one target, full buffs 1190 / 1114 / 1107 / 1102, light 1088 / 1019 / 1003 /
 954; three targets 1452 / 1356 / 1344 and 1337 / 1142 / 1037; five targets 1670 / 1560 / 1560 and 1546 / 1298 / 1161.
+Its BiS search at full buffs (`search_bis.sh full mw13335`, `testdata/forever-mw13335-bis-fullbuffs.gear.json`) started
+from the Enhancement BiS set and changed nothing.
 
 **The 34/12/5 Elemental against the 29/22** (5 December 2026; `bis_tools/search_bis.sh full|light ele34`,
 `testdata/forever-ele34-bis[-fullbuffs].gear.json`, `TestDec5Ele34`, `dec5-ele34-<targets>[-fullbuffs].csv`). The
