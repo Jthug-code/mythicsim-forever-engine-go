@@ -454,6 +454,25 @@ of Restoration. One target at 1 / 2 / 5 / 10 minutes, three and five at 1 / 2 / 
 
 A tie. At 5 minutes on one target the 13/33/5 gains 28 DPS of Earth Shock and loses 25 of swings and Windfury.
 
+A third build, `0534001-055032031005102051-05`, moves Convection and a point of Reverberation into Elemental
+Devastation and beats both by about 3%: one target, full buffs 1190 / 1114 / 1107 / 1102, light 1088 / 1019 / 1003 /
+954; three targets 1452 / 1356 / 1344 and 1337 / 1142 / 1037; five targets 1670 / 1560 / 1560 and 1546 / 1298 / 1161.
+
+**The 34/12/5 Elemental against the 29/22** (5 December 2026; `bis_tools/search_bis.sh full|light ele34`,
+`testdata/forever-ele34-bis[-fullbuffs].gear.json`, `TestDec5Ele34`, `dec5-ele34-<targets>[-fullbuffs].csv`). The
+search started from the Elemental BiS set and changed a trinket (The Restrained Essence of Sapphiron) and the glove,
+chest and bracer enchants; the result is 6 DPS ahead at 5 minutes on one target and behind on short fights and packs,
+so the Elemental set stays the 34/12/5's set here. One target at 1 / 2 / 5 / 10 minutes, three and five at 1 / 2 / 5.
+
+| Fight | 34/12/5, Elemental set | 34/12/5, searched set | 29/22 Flurry | 29/22 caster-first |
+|---|---|---|---|---|
+| 1 target, full | 1076 / 1010 / 1010 / 1002 | 1019 / 995 / 1016 / 1013 | 942 / 913 / 902 / 902 | 998 / 950 / 944 / 945 |
+| 3 targets, full | 1841 / 1614 / 1596 | 1668 / 1594 / 1586 | 1629 / 1560 / 1438 | 1566 / 1494 / 1450 |
+| 5 targets, full | 2153 / 1914 / 1899 | 1946 / 1891 / 1888 | 2003 / 1906 / 1796 | 1917 / 1825 / 1792 |
+| 1 target, light | 990 / 936 / 900 / 738 | 956 / 933 / 896 / 737 | 878 / 853 / 812 / 737 | 939 / 897 / 888 / 806 |
+| 3 targets, light | 1651 / 1396 / 1021 | 1573 / 1346 / 1016 | 1440 / 1148 / 939 | 1470 / 1280 / 1011 |
+| 5 targets, light | 1923 / 1652 / 1185 | 1832 / 1595 / 1179 | 1778 / 1393 / 1118 | 1796 / 1560 / 1202 |
+
 **The 4 December hotfix for the casters, change by change** (5 December 2026; `shaman.SetDec4Parts`,
 `TestDec4Casters`, `dec4-casters-<state>-<targets>[-fullbuffs].csv`). Elemental 32/0/19 on the Elemental BiS set
 against the 29/22 on the hybrid BiS set, share rule for Spell Piercing, 5,000 iterations. Neither build has Maelstrom

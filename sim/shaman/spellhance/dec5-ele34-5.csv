@@ -1,0 +1,16 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+"Elemental 34/12/5, own set",testdata/forever-ele34-bis.gear.json,false,60,150,on,5000,1831.7,1.3,0.0,1831.7,0.000,24.00,0.00,0.0
+"Elemental 34/12/5, own set",testdata/forever-ele34-bis.gear.json,false,120,150,on,5000,1594.6,1.1,0.0,1594.6,0.000,21.36,0.00,15.0
+"Elemental 34/12/5, own set",testdata/forever-ele34-bis.gear.json,false,300,150,on,5000,1178.7,0.7,0.0,1178.7,0.000,18.04,0.00,94.8
+"Elemental 34/12/5, Elemental set",testdata/forever-ele-bis.gear.json,false,60,150,on,5000,1923.0,1.4,0.0,1923.0,0.000,24.00,0.00,0.0
+"Elemental 34/12/5, Elemental set",testdata/forever-ele-bis.gear.json,false,120,150,on,5000,1652.1,1.1,0.0,1652.1,0.000,21.72,0.00,12.7
+"Elemental 34/12/5, Elemental set",testdata/forever-ele-bis.gear.json,false,300,150,on,5000,1184.6,0.7,0.0,1184.6,0.000,18.21,0.00,92.3
+"Elemental 32/0/19, Elemental set",testdata/forever-ele-bis.gear.json,false,60,150,on,5000,1760.6,1.3,0.0,1760.6,0.000,24.00,0.00,0.0
+"Elemental 32/0/19, Elemental set",testdata/forever-ele-bis.gear.json,false,120,150,on,5000,1466.9,1.1,0.0,1466.9,0.000,22.76,0.00,10.1
+"Elemental 32/0/19, Elemental set",testdata/forever-ele-bis.gear.json,false,300,150,on,5000,1125.1,0.7,0.0,1125.1,0.000,20.68,0.00,73.1
+"29/22 Flurry, melee with Chain Lightning",testdata/forever-hyb-bis.gear.json,false,60,150,on,5000,1777.5,1.8,227.1,1550.4,0.128,8.00,7.01,0.0
+"29/22 Flurry, melee with Chain Lightning",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,1392.6,1.5,265.9,1126.7,0.191,5.87,10.40,34.7
+"29/22 Flurry, melee with Chain Lightning",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,1117.7,0.8,294.5,823.2,0.264,4.37,12.92,156.9
+"29/22 caster-first, staff",testdata/forever-hyb-bis.gear.json,false,60,150,on,5000,1796.4,1.7,116.8,1679.6,0.065,16.98,3.87,0.0
+"29/22 caster-first, staff",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,1560.4,1.2,110.1,1450.3,0.071,16.34,4.25,16.2
+"29/22 caster-first, staff",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,1201.8,0.8,109.7,1092.1,0.091,14.75,5.50,95.4

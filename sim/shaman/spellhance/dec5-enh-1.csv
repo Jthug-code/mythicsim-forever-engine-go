@@ -7,3 +7,7 @@ build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,ph
 "13/33/5, instants only",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,989.0,1.2,605.5,383.5,0.612,4.77,23.98,0.0
 "13/33/5, instants only",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,979.5,0.7,598.7,380.8,0.611,4.80,23.62,9.7
 "13/33/5, instants only",testdata/forever-enh-bis.gear.json,false,600,150,on,5000,934.9,0.5,588.0,346.9,0.629,4.78,23.45,150.6
+"13/33/5 Elemental Devastation, instants only",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,1088.5,1.8,700.1,388.4,0.643,5.04,26.57,0.0
+"13/33/5 Elemental Devastation, instants only",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,1018.9,1.2,637.8,381.0,0.626,4.82,24.30,0.0
+"13/33/5 Elemental Devastation, instants only",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,1003.0,0.8,628.3,374.7,0.626,4.84,23.92,18.1
+"13/33/5 Elemental Devastation, instants only",testdata/forever-enh-bis.gear.json,false,600,150,on,5000,953.8,0.5,614.4,339.4,0.644,4.82,23.73,169.3

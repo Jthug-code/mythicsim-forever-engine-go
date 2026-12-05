@@ -15,6 +15,9 @@ import (
 // of Restoration for Concussion and Reverberation.
 const talents13335 = "2505001-055032031005102051-05"
 
+// talents13335EDev moves Convection and a point of Reverberation into Elemental Devastation.
+const talents13335EDev = "0534001-055032031005102051-05"
+
 func afterDec4() func() {
 	shaman.SetNov10Hotfix(true)
 	shaman.SetDec4Hotfix(true)
@@ -50,7 +53,7 @@ func TestDec5Enh(t *testing.T) {
 			durations = []time.Duration{time.Minute, 2 * time.Minute, 5 * time.Minute}
 		}
 		var runs []run
-		for _, b := range [][2]string{{"8/36/7", talents8367}, {"13/33/5", talents13335}} {
+		for _, b := range [][2]string{{"8/36/7", talents8367}, {"13/33/5", talents13335}, {"13/33/5 Elemental Devastation", talents13335EDev}} {
 			for _, rot := range rotations {
 				for _, d := range durations {
 					runs = append(runs, run{Build: build{b[0] + ", " + rot[0], b[1], "apls/" + rot[1] + ".apl.json", false}, Gear: foreverBisGear(),
