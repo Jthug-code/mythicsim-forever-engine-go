@@ -1941,3 +1941,52 @@ Shield below 70% mana does 1029 / 1024 in full buffs and 925 / 908 / 876 at 5 / 
 35/5/11 does 1058 / 1049 at 5 / 15 minutes against 1029 / 1024, about 3% more. In light buffs it is ahead to 5 minutes
 (950 against 925) and behind after (853 against 908 at 10 minutes, 812 against 876 at 15): recasting every 20 seconds
 drains mana. The sim always has the boss inside the totem's 8 yards.
+
+### When to recast Water Shield (TestDec7WaterShieldRule)
+
+The 70% above was a guess. This run tries 18 recast rules on the 35/5/11 at fight lengths of 1, 2, 3, 5, 8 and 12
+minutes, three rotations and three buff levels ("no buffs" is the shaman's own Mana Spring Totem and nothing else),
+2,000 fights per row. Water Shield is always up before the pull. Each cell is the rule's worst result across the six
+fight lengths, as a percentage of the best rule at that length.
+
+| Recast when down and mana is | No buffs, bolts | No buffs, bolts + Flame Shock | No buffs, 3-target pack | Light, bolts | Light, bolts + Flame Shock | Light, 3-target pack | Full, bolts | Full, bolts + Flame Shock | Full, 3-target pack | Worst |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Never | 84.2 | 85.1 | 85.8 | 96.6 | 83.3 | 83.8 | 100.0 | 100.0 | 92.4 | 83.3 |
+| Under 20% | 91.4 | 93.6 | 98.0 | 99.7 | 94.4 | 96.5 | 100.0 | 100.0 | 97.4 | 91.4 |
+| Under 40% | 94.5 | 96.1 | 98.8 | 99.0 | 96.8 | 96.5 | 100.0 | 100.0 | 97.4 | 94.5 |
+| Under 50% | 96.3 | 97.4 | 99.5 | 98.5 | 97.7 | 96.7 | 100.0 | 100.0 | 97.4 | 96.3 |
+| Under 60% | 97.6 | 99.0 | 99.7 | 98.1 | 97.6 | 98.2 | 100.0 | 100.0 | 97.4 | 97.4 |
+| Under 70% | 96.7 | 98.9 | 99.7 | 97.6 | 97.1 | 98.8 | 100.0 | 100.0 | 97.4 | 96.7 |
+| Under 80% | 95.9 | 98.7 | 99.5 | 97.0 | 96.4 | 97.3 | 99.9 | 98.7 | 97.2 | 95.9 |
+| Under 90% | 95.8 | 98.7 | 99.5 | 95.8 | 95.6 | 96.2 | 98.1 | 96.6 | 96.2 | 95.6 |
+| Always | 95.8 | 98.7 | 99.5 | 95.1 | 95.3 | 94.1 | 94.4 | 94.8 | 94.7 | 94.1 |
+| Runs dry at 20 mana/sec | 95.3 | 96.8 | 98.2 | 98.1 | 100.0 | 96.3 | 97.2 | 97.4 | 97.4 | 95.3 |
+| Runs dry at 30 mana/sec | 100.0 | 98.7 | 98.4 | 97.1 | 98.8 | 96.5 | 96.3 | 96.5 | 97.4 | 96.3 |
+
+- **The answer depends on whether mana will last.** Where it will (raid buffs on one target, or any fight under about
+  2 minutes), every recast is a wasted global cooldown: keeping the shield up always costs 5%. Where it will not (no
+  buffs, or packs), recasting early is best and "never" loses up to 17%.
+- **One number:** 60% has the best worst case of the fixed thresholds, 2.6% behind at most; 70% is 3.3% and 50% is
+  3.7%. The guess was close.
+- **Two numbers do better:** under 80% in a dungeon group (within 1.3% with Flame Shock or on packs, 4% behind only on
+  a 1-minute bolts-only fight) and under 40% in a raid (within 1% on bosses to 8 minutes).
+- "Runs dry" recasts when current mana is less than the time left in the fight times that many mana a second. It needs
+  the fight's length, so it is a bound: 20 to 30 mana a second is within 5% everywhere and level with the best rule at most lengths.
+- Same caveat as above: the Water Shield model has not been checked against a log.
+
+### 35/5/11 stat weights (TestDec7Ele35511Weights)
+
+One bump of each stat on the Elemental BiS set, 8,000 fights each, as a multiple of one point of spell power.
+
+| Stat | Raid boss: full buffs, bolts + Flame Shock, shield under 40%, 5 min | Dungeon: no buffs, 3-target pack, shield under 80%, 3 min |
+| --- | --- | --- |
+| Spell power | 1.00 (0.65 DPS) | 1.00 (0.38 DPS) |
+| Spell Penetration | 2.82 | 2.88 |
+| Hit rating (below the cap) | 1.74 | 1.84 |
+| Haste rating | 1.28 | -0.73 |
+| Crit rating | 0.86 | 1.39 |
+| Intellect | 0.23 | 2.75 |
+| Mana per 5 sec | 0.01 | 6.41 |
+
+The dungeon column casts flat out and is out of mana for 77 of 180 seconds, so mana stats dominate and haste only
+empties the pool sooner. A player who drinks between pulls sits between the two columns.

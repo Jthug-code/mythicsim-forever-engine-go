@@ -236,6 +236,12 @@ func (r run) request() *proto.RaidSimRequest {
 	if fullBuffs() {
 		partyBuffs, raidBuffs, debuffs = applyFullBuffs(b, player)
 	}
+	if noBuffs() {
+		// A dungeon group with nothing but the shaman's own Mana Spring Totem: no consumables, raid buffs or debuffs.
+		player.Consumables = &proto.ConsumesSpec{}
+		partyBuffs = &proto.PartyBuffs{ManaSpringTotem: proto.TristateEffect_TristateEffectRegular}
+		raidBuffs, debuffs = &proto.RaidBuffs{}, &proto.Debuffs{}
+	}
 	player.Buffs.Innervates += r.Innervates
 	player.Buffs.PowerInfusions += r.PowerInfusions
 	if r.Bonus != (stats.Stats{}) {
