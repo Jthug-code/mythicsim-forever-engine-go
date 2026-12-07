@@ -1,0 +1,73 @@
+buffs,build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+full,"29/22 bolt-chain, Demolisher [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,949.5,0.8,233.5,716.1,0.246,16.02,8.26,0.0
+full,"29/22 bolt-chain, Demolisher [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,933.1,0.5,230.3,702.9,0.247,15.96,8.16,2.0
+full,"29/22 bolt-chain, Demolisher [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,892.0,0.4,248.9,643.1,0.279,14.53,9.12,67.2
+full,"29/22 loop A, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,949.6,0.8,182.8,766.8,0.193,15.00,7.50,0.0
+full,"29/22 loop A, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,932.6,0.5,187.8,744.8,0.201,14.72,7.78,3.5
+full,"29/22 loop A, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,882.6,0.4,202.1,680.5,0.229,13.18,9.09,74.3
+full,"29/22 loop B, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,997.0,0.9,130.8,866.2,0.131,20.50,3.90,0.0
+full,"29/22 loop B, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,932.3,0.6,152.5,779.8,0.164,18.32,5.58,37.2
+full,"29/22 loop B, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,866.8,0.5,172.7,694.1,0.199,16.20,7.19,146.8
+full,"29/22 bolt-chain, Demolisher [Innervate]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,949.5,0.8,233.5,716.1,0.246,16.02,8.26,0.0
+full,"29/22 bolt-chain, Demolisher [Innervate]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,934.3,0.5,228.9,705.3,0.245,16.04,8.11,0.0
+full,"29/22 bolt-chain, Demolisher [Innervate]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,914.3,0.4,237.5,676.8,0.260,15.36,8.54,30.5
+full,"29/22 loop A, staff [Innervate]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,949.6,0.8,182.8,766.8,0.193,15.00,7.50,0.0
+full,"29/22 loop A, staff [Innervate]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,936.3,0.5,187.2,749.0,0.200,14.80,7.73,0.0
+full,"29/22 loop A, staff [Innervate]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,908.2,0.4,193.3,714.9,0.213,14.01,8.33,37.5
+full,"29/22 loop B, staff [Innervate]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,997.0,0.9,130.8,866.2,0.131,20.50,3.90,0.0
+full,"29/22 loop B, staff [Innervate]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,977.2,0.6,134.3,842.9,0.137,20.06,4.15,7.8
+full,"29/22 loop B, staff [Innervate]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,909.3,0.4,156.7,752.5,0.172,17.76,5.93,96.1
+full,"29/22 bolt-chain, Demolisher [Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,970.8,0.9,233.5,737.3,0.240,16.02,8.26,0.0
+full,"29/22 bolt-chain, Demolisher [Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,950.3,0.6,230.3,720.1,0.242,15.96,8.16,2.0
+full,"29/22 bolt-chain, Demolisher [Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,907.2,0.4,248.9,658.3,0.274,14.53,9.12,67.2
+full,"29/22 loop A, staff [Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,972.9,0.8,182.8,790.1,0.188,15.00,7.50,0.0
+full,"29/22 loop A, staff [Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,950.7,0.5,187.8,762.9,0.198,14.72,7.78,3.5
+full,"29/22 loop A, staff [Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,898.6,0.4,202.1,696.4,0.225,13.18,9.09,74.3
+full,"29/22 loop B, staff [Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1021.2,0.9,130.8,890.4,0.128,20.50,3.90,0.0
+full,"29/22 loop B, staff [Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,951.8,0.6,152.5,799.4,0.160,18.32,5.58,37.2
+full,"29/22 loop B, staff [Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,884.4,0.5,172.7,711.7,0.195,16.20,7.19,146.8
+full,"29/22 bolt-chain, Demolisher [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,970.8,0.9,233.5,737.3,0.240,16.02,8.26,0.0
+full,"29/22 bolt-chain, Demolisher [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,951.5,0.6,228.9,722.6,0.241,16.04,8.11,0.0
+full,"29/22 bolt-chain, Demolisher [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,930.1,0.4,237.5,692.6,0.255,15.36,8.54,30.5
+full,"29/22 loop A, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,972.9,0.8,182.8,790.1,0.188,15.00,7.50,0.0
+full,"29/22 loop A, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,954.3,0.5,187.2,767.1,0.196,14.80,7.73,0.0
+full,"29/22 loop A, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,924.5,0.4,193.3,731.2,0.209,14.01,8.33,37.5
+full,"29/22 loop B, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1021.2,0.9,130.8,890.4,0.128,20.50,3.90,0.0
+full,"29/22 loop B, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,996.9,0.6,134.3,862.5,0.135,20.06,4.15,7.8
+full,"29/22 loop B, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,927.4,0.4,156.7,770.7,0.169,17.76,5.93,96.1
+light,"29/22 bolt-chain, Demolisher [no externals]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,881.8,0.9,215.8,666.0,0.245,15.88,8.45,2.2
+light,"29/22 bolt-chain, Demolisher [no externals]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,736.8,0.5,254.2,482.6,0.345,11.39,11.25,87.4
+light,"29/22 bolt-chain, Demolisher [no externals]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,649.2,0.4,273.8,375.4,0.422,8.59,13.00,272.9
+light,"29/22 loop A, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,872.8,0.8,172.0,700.8,0.197,14.44,8.03,3.9
+light,"29/22 loop A, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,714.3,0.5,212.3,501.9,0.297,9.76,12.13,92.5
+light,"29/22 loop A, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,625.1,0.3,235.1,389.9,0.376,6.89,14.75,286.1
+light,"29/22 loop B, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,874.8,0.9,145.4,729.4,0.166,17.60,6.25,16.6
+light,"29/22 loop B, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,704.8,0.5,186.9,517.8,0.265,12.51,10.23,116.3
+light,"29/22 loop B, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,610.3,0.3,211.2,399.0,0.346,9.23,12.87,321.0
+light,"29/22 bolt-chain, Demolisher [Innervate]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,887.8,0.9,213.8,674.0,0.241,16.09,8.33,0.0
+light,"29/22 bolt-chain, Demolisher [Innervate]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,785.3,0.6,238.8,546.5,0.304,12.96,10.21,58.3
+light,"29/22 bolt-chain, Demolisher [Innervate]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,695.8,0.4,258.6,437.2,0.372,10.16,11.98,215.7
+light,"29/22 loop A, staff [Innervate]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,890.7,0.8,165.7,725.0,0.186,15.00,7.50,0.0
+light,"29/22 loop A, staff [Innervate]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,767.3,0.5,197.7,569.6,0.258,11.36,10.68,62.6
+light,"29/22 loop A, staff [Innervate]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,676.5,0.4,220.2,456.3,0.325,8.52,13.25,228.0
+light,"29/22 loop B, staff [Innervate]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,930.0,0.8,116.6,813.5,0.125,20.50,3.69,0.0
+light,"29/22 loop B, staff [Innervate]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,751.3,0.5,168.1,583.2,0.224,14.39,8.52,88.0
+light,"29/22 loop B, staff [Innervate]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,657.1,0.3,193.4,463.7,0.294,11.12,11.21,267.7
+light,"29/22 bolt-chain, Demolisher [Power Infusion]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,901.3,0.9,215.8,685.4,0.239,15.88,8.45,2.2
+light,"29/22 bolt-chain, Demolisher [Power Infusion]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,746.5,0.6,254.2,492.3,0.341,11.39,11.25,87.4
+light,"29/22 bolt-chain, Demolisher [Power Infusion]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,656.9,0.4,273.8,383.1,0.417,8.59,13.00,272.9
+light,"29/22 loop A, staff [Power Infusion]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,894.8,0.8,172.0,722.8,0.192,14.44,8.03,3.9
+light,"29/22 loop A, staff [Power Infusion]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,725.2,0.5,212.3,512.9,0.293,9.76,12.13,92.5
+light,"29/22 loop A, staff [Power Infusion]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,633.4,0.3,235.1,398.3,0.371,6.89,14.75,286.1
+light,"29/22 loop B, staff [Power Infusion]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,897.8,0.9,145.4,752.3,0.162,17.60,6.25,16.6
+light,"29/22 loop B, staff [Power Infusion]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,715.1,0.5,186.9,528.2,0.261,12.51,10.23,116.3
+light,"29/22 loop B, staff [Power Infusion]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,618.3,0.3,211.2,407.1,0.342,9.23,12.87,321.0
+light,"29/22 bolt-chain, Demolisher [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,907.3,0.9,213.8,693.4,0.236,16.09,8.33,0.0
+light,"29/22 bolt-chain, Demolisher [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,799.2,0.6,238.8,560.4,0.299,12.96,10.21,58.3
+light,"29/22 bolt-chain, Demolisher [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,706.5,0.4,258.6,447.9,0.366,10.16,11.98,215.7
+light,"29/22 loop A, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,912.7,0.8,165.7,747.0,0.182,15.00,7.50,0.0
+light,"29/22 loop A, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,782.1,0.5,197.7,584.4,0.253,11.36,10.68,62.6
+light,"29/22 loop A, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,687.5,0.4,220.2,467.3,0.320,8.52,13.25,228.0
+light,"29/22 loop B, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,953.0,0.9,116.6,836.4,0.122,20.50,3.69,0.0
+light,"29/22 loop B, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,762.3,0.5,168.1,594.2,0.221,14.39,8.52,88.0
+light,"29/22 loop B, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,665.4,0.4,193.4,472.1,0.291,11.12,11.21,267.7

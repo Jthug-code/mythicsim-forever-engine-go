@@ -118,6 +118,14 @@ type run struct {
 	Air string
 	// Targets in the encounter; one unless set.
 	Targets int
+	// Extra stats on top of the gear, for stat weights.
+	Bonus stats.Stats
+	// MainHand replaces the gear's main hand (and takes its off hand off) when set.
+	MainHand *proto.ItemSpec
+	// SwapMH and SwapOH are the weapons the rotation's item swap puts on (Swap1). Both hold Windfury Weapon.
+	SwapMH, SwapOH *proto.ItemSpec
+	// Innervates and Power Infusions other players spend on the shaman.
+	Innervates, PowerInfusions int32
 }
 
 func (r run) request() *proto.RaidSimRequest {
@@ -142,7 +150,7 @@ func (r run) request() *proto.RaidSimRequest {
 		player.Spec = &proto.Player_EnhancementShaman{EnhancementShaman: &proto.EnhancementShaman{
 			Options: &proto.EnhancementShaman_Options{
 				SyncType:     proto.ShamanSyncType_Auto,
-				ClassOptions: &proto.ShamanOptions{ImbueMh: proto.ShamanImbue_WindfuryWeapon},
+				ClassOptions: &proto.ShamanOptions{ImbueMh: proto.ShamanImbue_WindfuryWeapon, ImbueMhSwap: proto.ShamanImbue_WindfuryWeapon},
 			},
 		}}
 		player.DistanceFromTarget = 5
@@ -203,11 +211,45 @@ func (r run) request() *proto.RaidSimRequest {
 		}
 	}
 
+	if r.MainHand != nil {
+		for len(player.Equipment.Items) <= int(proto.ItemSlot_ItemSlotOffHand) {
+			player.Equipment.Items = append(player.Equipment.Items, &proto.ItemSpec{})
+		}
+		player.Equipment.Items[proto.ItemSlot_ItemSlotMainHand] = r.MainHand
+		player.Equipment.Items[proto.ItemSlot_ItemSlotOffHand] = &proto.ItemSpec{}
+	}
+	if r.SwapMH != nil {
+		items := make([]*proto.ItemSpec, int(proto.ItemSlot_ItemSlotRanged)+1)
+		for i := range items {
+			items[i] = &proto.ItemSpec{}
+		}
+		items[proto.ItemSlot_ItemSlotMainHand] = r.SwapMH
+		if r.SwapOH != nil {
+			items[proto.ItemSlot_ItemSlotOffHand] = r.SwapOH
+		}
+		player.EnableItemSwap = true
+		player.ItemSwap = &proto.ItemSwap{Items: items}
+	}
 	if r.Race != proto.Race_RaceUnknown {
 		player.Race = r.Race
 	}
 	if fullBuffs() {
 		partyBuffs, raidBuffs, debuffs = applyFullBuffs(b, player)
+	}
+	if noBuffs() {
+		// A dungeon group with nothing but the shaman's own Mana Spring Totem: no consumables, raid buffs or debuffs.
+		player.Consumables = &proto.ConsumesSpec{}
+		partyBuffs = &proto.PartyBuffs{ManaSpringTotem: proto.TristateEffect_TristateEffectRegular}
+		raidBuffs, debuffs = &proto.RaidBuffs{}, &proto.Debuffs{}
+	}
+	player.Buffs.Innervates += r.Innervates
+	player.Buffs.PowerInfusions += r.PowerInfusions
+	if r.Bonus != (stats.Stats{}) {
+		bonus := r.Bonus
+		if player.BonusStats != nil {
+			bonus = bonus.Add(stats.FromProtoArray(player.BonusStats.Stats))
+		}
+		player.BonusStats = &proto.UnitStats{Stats: bonus.ToProtoArray()}
 	}
 	if r.Air == "party" {
 		partyBuffs.WindfuryTotem = true

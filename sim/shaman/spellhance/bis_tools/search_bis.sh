@@ -16,9 +16,10 @@ full) export SPELLHANCE_BUFFS=full; suffix=-fullbuffs ;;
 esac
 case $which in
 enh) unset BIS_BUILD; caster= ;;
-ele) export BIS_BUILD=ele; caster=caster ;;
+ele | ele34 | ele35 | flurry) export BIS_BUILD=$which; caster=caster ;;
 hyb) export BIS_BUILD=hyb; caster=caster ;;
-*) echo "build must be enh, ele or hyb" >&2; exit 2 ;;
+mw2130 | mw8358 | mw13335) export BIS_BUILD=$which; caster= ;;
+*) echo "build must be enh, ele, ele34, hyb, mw2130, mw8358 or mw13335" >&2; exit 2 ;;
 esac
 bis=testdata/forever-$which-bis$suffix.gear.json
 mkdir -p "$work/data"
@@ -40,6 +41,26 @@ fi
 echo "== $mode $which: weights on $start"
 BIS_WEIGHTS_GEAR=$(win "$start") BIS_WEIGHTS_OUT=$(win "$work/weights.json") SPELLHANCE_ITERATIONS=20000 \
 	gotest -run '^TestBisStatWeights$' >/dev/null
+# A set at the hit cap weighs hit at nothing, which keeps hit pieces out of the pool. BIS_HIT_WEIGHTS="melee spell" sets
+# what a rating point of each is worth below the cap, in the weights' own unit, so the sim can trade them.
+# BIS_HASTE_WEIGHTS="melee spell" does the same for haste rating, where one bump misleads: on the Flurry 29/22's
+# bolt-chain weave a little swing haste breaks the timing, and the measured weight comes out large with the wrong sign.
+if [ -n "${BIS_HASTE_WEIGHTS:-}" ]; then
+	py - "$work/weights.json" $BIS_HASTE_WEIGHTS <<'EOF'
+import json, sys
+w = json.load(open(sys.argv[1]))
+w['StatMeleeHasteRating'], w['StatSpellHasteRating'] = float(sys.argv[2]), float(sys.argv[3])
+json.dump(w, open(sys.argv[1], 'w'), indent=1)
+EOF
+fi
+if [ -n "${BIS_HIT_WEIGHTS:-}" ]; then
+	py - "$work/weights.json" $BIS_HIT_WEIGHTS <<'EOF'
+import json, sys
+w = json.load(open(sys.argv[1]))
+w['PseudoStatMeleeHitPercent'], w['PseudoStatSpellHitPercent'] = float(sys.argv[2]) * 10, float(sys.argv[3]) * 10
+json.dump(w, open(sys.argv[1], 'w'), indent=1)
+EOF
+fi
 py bis_tools/gen_candidates.py "$work/data" bis_tools "$db" "$work/weights.json" "$work/search_in.json" >/dev/null
 py bis_tools/fix_enchants.py "$work/search_in.json" $caster >/dev/null
 if [ -f "$bis" ] || [ -n "$given" ]; then
