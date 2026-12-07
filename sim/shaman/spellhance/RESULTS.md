@@ -1915,3 +1915,19 @@ in brackets. "Kept up" recasts Water Shield whenever it drops; "below 70%" recas
 - **Full raid buffs:** mana is not the limit until a 10-minute pack fight, so the swap costs 3 to 6%.
 - The Water Shield model (2% of maximum mana per globe, own spell crits spend globes) is from the beta notes and the
   client's proc flags; it has not been checked against a log.
+
+### Lightning Bolt only (TestDec7EleBoltOnly)
+
+Jesse casts only Lightning Bolt on a boss and holds shocks for interrupts. One target, same set, 3,000 fights per row.
+
+| Fight | 35/11/5, with shocks | 35/11/5, bolts only | 35/5/11, shield kept up | 35/5/11, shield below 70% | 35/5/11, never cast |
+| --- | --- | --- | --- | --- | --- |
+| Light buffs, 5 min | 910 (14) | 908 (0) | 861 (0) | 889 (0) | 902 (0) |
+| Light buffs, 10 min | 748 (135) | 891 (8) | 852 (0) | 873 (0) | 887 (7) |
+| Light buffs, 15 min | 703 (248) | 819 (82) | 854 (0) | 873 (0) | 823 (73) |
+| Full buffs, 5 min | 1018 (0) | 978 (0) | 922 (0) | 973 (0) | 973 (0) |
+| Full buffs, 15 min | 1016 (0) | 972 (0) | 915 (0) | 967 (0) | 967 (0) |
+
+- Shocks are the mana sink: bolts alone last about 10 minutes in light buffs on either build.
+- Without shocks the two builds are within 1%, and Water Shield cast only when mana is low never runs dry.
+- Shocks add about 4% in full raid buffs, where mana holds.

@@ -43,3 +43,28 @@ func TestDec7EleSustain(t *testing.T) {
 		runMatrix(t, runs, filepath.Join(out, fmt.Sprint(targets)))
 	}
 }
+
+// TestDec7EleBoltOnly is the same comparison on one target with Lightning Bolt alone: no Flame Shock or Earth Shock,
+// which Jesse holds back for interrupts. It writes to $SPELLHANCE_DEC7_BOLT_OUT.
+func TestDec7EleBoltOnly(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_DEC7_BOLT_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_DEC7_BOLT_OUT to run the comparison")
+	}
+	iterations := matrixIterations(t)
+	defer afterDec4()()
+	gear := "testdata/forever-ele35-bis-fullbuffs.gear.json"
+	var runs []run
+	for _, b := range []build{
+		{"Elemental 35/11/5, bolts and shocks", "5500331023121351-055000001-05", "apls/caster_no_ss.apl.json", true},
+		{"Elemental 35/11/5, bolts only", "5500331023121351-055000001-05", "apls/lb_only.apl.json", true},
+		{"Elemental 35/5/11, bolts only, Water Shield", talentsEle35511, "apls/lb_only_ws.apl.json", true},
+		{"Elemental 35/5/11, bolts only, Water Shield below 70% mana", talentsEle35511, "apls/lb_only_ws70.apl.json", true},
+		{"Elemental 35/5/11, bolts only, no Water Shield cast", talentsEle35511, "apls/lb_only.apl.json", true},
+	} {
+		for _, d := range []time.Duration{2 * time.Minute, 5 * time.Minute, 10 * time.Minute, 15 * time.Minute} {
+			runs = append(runs, run{Build: b, Gear: gear, Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Targets: 1})
+		}
+	}
+	runMatrix(t, runs, out)
+}
