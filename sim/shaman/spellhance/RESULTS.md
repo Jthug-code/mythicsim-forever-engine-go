@@ -1886,3 +1886,32 @@ Physical DPS / spell DPS (physical share).
 | Enh preset 19/32/0 | 473 | 473 | 442 | 442 |
 | Ele preset 32/0/19 | 394 | 394 | 324 | 324 |
 
+
+## 7 December: Elemental 35/5/11 for sustain (TestDec7EleSustain)
+
+Jesse's dungeon build gives up Ancestral Knowledge 5/5 and Shamanistic Focus for Totemic Focus 5/5 and Water Shield.
+Both builds on the Elemental BiS set after the 4 December hotfix, 3,000 fights per row. DPS, with seconds out of mana
+in brackets. "Kept up" recasts Water Shield whenever it drops; "below 70%" recasts it only under 70% mana.
+
+| Fight | 35/11/5 | 35/5/11, kept up | 35/5/11, below 70% | 35/5/11, never cast |
+| --- | --- | --- | --- | --- |
+| Light buffs, 1 target, 2 min | 926 (0) | 894 (0) | 907 (0) | 919 (1) |
+| Light buffs, 1 target, 5 min | 910 (14) | 822 (30) | 818 (33) | 746 (70) |
+| Light buffs, 1 target, 10 min | 748 (135) | 720 (131) | 717 (135) | 617 (223) |
+| Light buffs, 1 target, 15 min | 703 (248) | 700 (217) | 699 (221) | 600 (353) |
+| Light buffs, 3 targets, 2 min | 1369 (13) | 1418 (2) | 1411 (5) | 1318 (17) |
+| Light buffs, 3 targets, 5 min | 1029 (93) | 1161 (54) | 1152 (56) | 1014 (96) |
+| Light buffs, 3 targets, 10 min | 813 (254) | 978 (168) | 967 (169) | 812 (254) |
+| Full buffs, 1 target, 5 min | 1018 (0) | 965 (0) | 986 (0) | 1012 (1) |
+| Full buffs, 1 target, 10 min | 1015 (0) | 958 (0) | 970 (0) | 980 (21) |
+| Full buffs, 1 target, 15 min | 1016 (0) | 959 (0) | 968 (0) | 965 (51) |
+| Full buffs, 3 targets, 5 min | 1602 (1) | 1529 (0) | 1551 (0) | 1565 (5) |
+| Full buffs, 3 targets, 10 min | 1473 (35) | 1509 (0) | 1519 (1) | 1422 (40) |
+
+- **Packs with thin buffs:** the swap wins by 4% at 2 minutes, 13% at 5 and 20% at 10.
+- **One target:** it loses at every length. Shocks cost 45% more without Shamanistic Focus, the mana pool is smaller
+  without Ancestral Knowledge, and each Water Shield recast is a global cooldown (the sim spends a globe on a spell
+  crit every 3.5 sec, so the shield lasts about 10 sec).
+- **Full raid buffs:** mana is not the limit until a 10-minute pack fight, so the swap costs 3 to 6%.
+- The Water Shield model (2% of maximum mana per globe, own spell crits spend globes) is from the beta notes and the
+  client's proc flags; it has not been checked against a log.
