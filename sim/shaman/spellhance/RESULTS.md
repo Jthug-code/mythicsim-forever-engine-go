@@ -1931,3 +1931,8 @@ Jesse casts only Lightning Bolt on a boss and holds shocks for interrupts. One t
 - Shocks are the mana sink: bolts alone last about 10 minutes in light buffs on either build.
 - Without shocks the two builds are within 1%, and Water Shield cast only when mana is low never runs dry.
 - Shocks add about 4% in full raid buffs, where mana holds.
+
+**Flame Shock kept up, Earth Shock still held** (same test): 35/11/5 does 1035 / 1029 at 5 / 15 minutes in full buffs
+against 978 / 972 with bolts only, about 6% more and ahead of casting both shocks (1018 / 1016). 35/5/11 with Water
+Shield below 70% mana does 1029 / 1024 in full buffs and 925 / 908 / 876 at 5 / 10 / 15 minutes in light buffs, against
+889 / 873 / 873 with bolts only. In light buffs the 35/11/5 with Flame Shock runs dry after 5 minutes (962 / 871 / 802).
