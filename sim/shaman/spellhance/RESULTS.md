@@ -1936,3 +1936,8 @@ Jesse casts only Lightning Bolt on a boss and holds shocks for interrupts. One t
 against 978 / 972 with bolts only, about 6% more and ahead of casting both shocks (1018 / 1016). 35/5/11 with Water
 Shield below 70% mana does 1029 / 1024 in full buffs and 925 / 908 / 876 at 5 / 10 / 15 minutes in light buffs, against
 889 / 873 / 873 with bolts only. In light buffs the 35/11/5 with Flame Shock runs dry after 5 minutes (962 / 871 / 802).
+
+**Magma Totem in place of Searing Totem, one target** (same test, on top of bolts and Flame Shock): in full buffs
+35/5/11 does 1058 / 1049 at 5 / 15 minutes against 1029 / 1024, about 3% more. In light buffs it is ahead to 5 minutes
+(950 against 925) and behind after (853 against 908 at 10 minutes, 812 against 876 at 15): recasting every 20 seconds
+drains mana. The sim always has the boss inside the totem's 8 yards.

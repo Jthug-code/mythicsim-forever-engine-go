@@ -45,7 +45,8 @@ func TestDec7EleSustain(t *testing.T) {
 }
 
 // TestDec7EleBoltOnly is the same comparison on one target with Lightning Bolt alone: no Flame Shock or Earth Shock,
-// which Jesse holds back for interrupts. Two more rows keep Flame Shock up and still hold Earth Shock. It writes to $SPELLHANCE_DEC7_BOLT_OUT.
+// which Jesse holds back for interrupts. Two more rows keep Flame Shock up and still hold Earth Shock, and two
+// swap Searing Totem for Magma Totem on top of that. It writes to $SPELLHANCE_DEC7_BOLT_OUT.
 func TestDec7EleBoltOnly(t *testing.T) {
 	out := os.Getenv("SPELLHANCE_DEC7_BOLT_OUT")
 	if out == "" {
@@ -63,6 +64,8 @@ func TestDec7EleBoltOnly(t *testing.T) {
 		{"Elemental 35/5/11, bolts only, no Water Shield cast", talentsEle35511, "apls/lb_only.apl.json", true},
 		{"Elemental 35/11/5, bolts and Flame Shock", "5500331023121351-055000001-05", "apls/lb_fs.apl.json", true},
 		{"Elemental 35/5/11, bolts and Flame Shock, Water Shield below 70% mana", talentsEle35511, "apls/lb_fs_ws70.apl.json", true},
+		{"Elemental 35/11/5, bolts and Flame Shock, Magma Totem", "5500331023121351-055000001-05", "apls/lb_fs_magma.apl.json", true},
+		{"Elemental 35/5/11, bolts and Flame Shock, Magma Totem, Water Shield below 70% mana", talentsEle35511, "apls/lb_fs_ws70_magma.apl.json", true},
 	} {
 		for _, d := range []time.Duration{2 * time.Minute, 5 * time.Minute, 10 * time.Minute, 15 * time.Minute} {
 			runs = append(runs, run{Build: b, Gear: gear, Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Targets: 1})
