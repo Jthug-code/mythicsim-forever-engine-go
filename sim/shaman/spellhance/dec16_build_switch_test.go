@@ -6,6 +6,7 @@ import (
 	"time"
 
 	"github.com/wowsims/forever/sim/core/buffs"
+	"github.com/wowsims/forever/sim/core/stats"
 )
 
 // talentsEle31416 is the 31/4/16 Jesse weighed against his 35/5/11 on 16 December: it drops Eye of the Storm, one
@@ -45,6 +46,43 @@ func TestDec16BuildSwitch(t *testing.T) {
 			runs = append(runs, run{Build: build{b.name, b.talents, s.apl, true}, Gear: "testdata/forever-ele35-bis-fullbuffs.gear.json",
 				Duration: s.d, ReactionMs: 150, Iterations: iterations, Seed: 7, Targets: s.targets})
 		}
+	}
+	runMatrix(t, runs, out)
+}
+
+// TestDec16Ele31416Weights is TestDec7Ele35511Weights on the 31/4/16, with the 15 December Mana Tide Totem: one bump of
+// each stat on the raid boss (or, with SPELLHANCE_BUFFS=none, the unbuffed three-target pack). It writes to
+// $SPELLHANCE_ELE31416_WEIGHTS_OUT.
+func TestDec16Ele31416Weights(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_ELE31416_WEIGHTS_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_ELE31416_WEIGHTS_OUT to run the weights")
+	}
+	iterations := matrixIterations(t)
+	defer afterDec4()()
+	buffs.ManaTideDec15 = true
+	defer func() { buffs.ManaTideDec15 = false }()
+	apl, targets, d := "apls/ws/lb_fs_pct40.apl.json", 1, 5*time.Minute
+	if noBuffs() {
+		apl, targets, d = "apls/ws/caster_aoe_pct80.apl.json", 3, 3*time.Minute
+	}
+	bumps := []struct {
+		name  string
+		bonus stats.Stats
+	}{
+		{"base|0", stats.Stats{}},
+		{"Intellect|50", stats.Stats{stats.Intellect: 50}},
+		{"Spell power|50", stats.Stats{stats.SpellDamage: 50}},
+		{"Crit rating|28", stats.Stats{stats.SpellCritRating: 28}},
+		{"Hit rating|-20", stats.Stats{stats.SpellHitRating: -20}},
+		{"Haste rating|20", stats.Stats{stats.SpellHasteRating: 20}},
+		{"Mana per 5|20", stats.Stats{stats.MP5: 20}},
+		{"Spell piercing|20", stats.Stats{stats.SpellPiercing: 20}},
+	}
+	var runs []run
+	for _, bump := range bumps {
+		runs = append(runs, run{Build: build{"weights|" + bump.name, talentsEle31416, apl, true}, Gear: "testdata/forever-ele35-bis-fullbuffs.gear.json",
+			Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Targets: targets, Bonus: bump.bonus})
 	}
 	runMatrix(t, runs, out)
 }

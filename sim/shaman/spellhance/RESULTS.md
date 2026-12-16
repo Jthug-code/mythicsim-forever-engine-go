@@ -2021,3 +2021,8 @@ With `SPELLHANCE_MANA_TIDE=dec15` the dungeon rows become:
 
 The raid rows do not move: mana does not run out there. The sim scores no healing, so what the totem gives a raid's
 healers is not in these numbers.
+
+`TestDec16Ele31416Weights` (8,000 iterations, 15 December Mana Tide) puts the 31/4/16's stat weights within 0.03 of
+the 35/5/11's on the raid boss: Spell Penetration 2.83, hit 1.73, haste 1.28, crit 0.88, Intellect 0.23, mana per
+5 sec 0.02, at 0.65 DPS a point of spell power. Unbuffed on the three-target pack: Spell Penetration 2.90, hit 2.00,
+crit 1.36, Intellect 2.95, mana per 5 sec 5.68, haste -1.52. `TestGearSheet` now also writes the 31/4/16's sheet.
