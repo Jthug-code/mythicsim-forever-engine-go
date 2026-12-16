@@ -1990,3 +1990,23 @@ One bump of each stat on the Elemental BiS set, 8,000 fights each, as a multiple
 
 The dungeon column casts flat out and is out of mana for 77 of 180 seconds, so mana stats dominate and haste only
 empties the pool sooner. A player who drinks between pulls sits between the two columns.
+
+## 35/5/11 against 31/4/16 with Mana Tide Totem (16 December)
+
+`TestDec16BuildSwitch`, 8,000 iterations, the Elemental set. The 31/4/16 drops Eye of the Storm 3/3, one point of
+Elemental Reach and one of Thundering Strikes for Mana Tide Totem and four Restoration filler points. Mana Tide needs
+16 Restoration points and Lightning Mastery 31 Elemental, so Thundering Strikes 4/5 is forced. The filler is
+Natural Grace 1 with Healing Focus 3 as linked, or with Mindfulness 3.
+
+| Fight | 35/5/11 | 31/4/16, Healing Focus | 31/4/16, Mindfulness |
+| --- | --- | --- | --- |
+| Raid boss, full buffs, 5 min | 1028.9 | 1021.3 | 1021.0 |
+| Raid boss, full buffs, 10 min | 1020.6 | 1013.0 | 1012.8 |
+| Dungeon, no buffs, 3 targets, 3 min | 618.5 (out of mana 77 s) | 669.8 (68 s) | 773.0 (49 s) |
+| Dungeon, no buffs, 1 target, 5 min | 455.6 (116 s) | 498.9 (96 s) | 600.1 (48 s) |
+
+With raid buffs mana never runs out, so the switch only costs the 1% crit: 0.7%. Without buffs the totem (290 mana
+every 3 seconds for 12 seconds, once per 5 minutes) is worth 8 to 10%, and Mindfulness (half of Spirit regeneration
+keeps running while casting) a further 15 to 20%. The sim has no spell pushback, so Eye of the Storm costs nothing
+here; in play its loss is felt whenever the shaman is being hit. Mindfulness rests on the sim's regeneration model
+and has not been checked in game.
