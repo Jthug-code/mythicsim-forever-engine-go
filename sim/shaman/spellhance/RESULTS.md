@@ -2010,3 +2010,14 @@ every 3 seconds for 12 seconds, once per 5 minutes) is worth 8 to 10%, and Mindf
 keeps running while casting) a further 15 to 20%. The sim has no spell pushback, so Eye of the Storm costs nothing
 here; in play its loss is felt whenever the shaman is being hit. Mindfulness rests on the sim's regeneration model
 and has not been checked in game.
+
+The 15 December hotfixes made Mana Tide Totem grant 25% more mana on every rank (362 a tick at level 58 and up).
+With `SPELLHANCE_MANA_TIDE=dec15` the dungeon rows become:
+
+| Fight | 35/5/11 | 31/4/16, Healing Focus | 31/4/16, Mindfulness |
+| --- | --- | --- | --- |
+| Dungeon, no buffs, 3 targets, 3 min | 618.5 (out of mana 77 s) | 686.0 (66 s) | 790.8 (47 s) |
+| Dungeon, no buffs, 1 target, 5 min | 455.6 (116 s) | 509.6 (91 s) | 610.7 (43 s) |
+
+The raid rows do not move: mana does not run out there. The sim scores no healing, so what the totem gives a raid's
+healers is not in these numbers.

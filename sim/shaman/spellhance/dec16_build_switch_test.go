@@ -4,6 +4,8 @@ import (
 	"os"
 	"testing"
 	"time"
+
+	"github.com/wowsims/forever/sim/core/buffs"
 )
 
 // talentsEle31416 is the 31/4/16 Jesse weighed against his 35/5/11 on 16 December: it drops Eye of the Storm, one
@@ -24,6 +26,9 @@ func TestDec16BuildSwitch(t *testing.T) {
 	}
 	iterations := matrixIterations(t)
 	defer afterDec4()()
+	// SPELLHANCE_MANA_TIDE=dec15 adds the 15 December buff: 25% more mana from the totem.
+	buffs.ManaTideDec15 = os.Getenv("SPELLHANCE_MANA_TIDE") == "dec15"
+	defer func() { buffs.ManaTideDec15 = false }()
 	type scene struct {
 		apl     string
 		targets int
