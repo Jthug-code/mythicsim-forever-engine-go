@@ -68,6 +68,13 @@ func TestDec16Ele31416Weights(t *testing.T) {
 	if noBuffs() {
 		apl, targets, d = "apls/ws/caster_aoe_pct80.apl.json", 3, 3*time.Minute
 	}
+	hasteBump := 20.0
+	if os.Getenv("SPELLHANCE_WEIGHTS_SCENE") == "pack" {
+		// A raid pack: three targets with full buffs, Chain Lightning on cooldown and spammed during Lightning Mastery.
+		// Haste is bumped by 100, past the step at about 20 where one more Chain Lightning fits in Lightning Mastery,
+		// so the weight is its value over a stretch and not that one step.
+		apl, targets, hasteBump = "apls/ws/lb_fs_pct40_cl.apl.json", 3, 100
+	}
 	bumps := []struct {
 		name  string
 		bonus stats.Stats
@@ -77,7 +84,7 @@ func TestDec16Ele31416Weights(t *testing.T) {
 		{"Spell power|50", stats.Stats{stats.SpellDamage: 50}},
 		{"Crit rating|28", stats.Stats{stats.SpellCritRating: 28}},
 		{"Hit rating|-20", stats.Stats{stats.SpellHitRating: -20}},
-		{"Haste rating|20", stats.Stats{stats.SpellHasteRating: 20}},
+		{fmt.Sprintf("Haste rating|%.0f", hasteBump), stats.Stats{stats.SpellHasteRating: hasteBump}},
 		{"Mana per 5|20", stats.Stats{stats.MP5: 20}},
 		{"Spell piercing|20", stats.Stats{stats.SpellPiercing: 20}},
 	}

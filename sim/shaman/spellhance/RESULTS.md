@@ -2066,3 +2066,10 @@ on three targets with Chain Lightning spammed during Lightning Mastery. In DPS i
 20 on one target, 46 to 78 on three). During Lightning Mastery a bolt casts in 1.5 seconds divided by haste, so the
 15 seconds hold 10 bolts at no haste, one more for each 10% haste, and 15 at the 50% where the cast reaches the one
 second floor.
+
+## Pack-fight stat weights on the 31/4/16 (19 December)
+
+`TestDec16Ele31416Weights` with `SPELLHANCE_WEIGHTS_SCENE=pack` and full buffs, 10,000 iterations: three targets for
+5 minutes, Chain Lightning on cooldown and spammed during Lightning Mastery (1318 DPS, 47% of it Chain Lightning).
+One spell power is 0.76 DPS. Per point: Spell Penetration 3.12, hit 1.94, haste 1.53 (over 100 rating), crit 0.96,
+Intellect 0.25, mana per 5 sec nothing. Against the lone-boss weights haste rises most (1.28 to 1.53).
