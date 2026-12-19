@@ -2026,3 +2026,11 @@ healers is not in these numbers.
 the 35/5/11's on the raid boss: Spell Penetration 2.83, hit 1.73, haste 1.28, crit 0.88, Intellect 0.23, mana per
 5 sec 0.02, at 0.65 DPS a point of spell power. Unbuffed on the three-target pack: Spell Penetration 2.90, hit 2.00,
 crit 1.36, Intellect 2.95, mana per 5 sec 5.68, haste -1.52. `TestGearSheet` now also writes the 31/4/16's sheet.
+
+## The Spiritcaller's Storm set bonuses (19 December)
+
+`TestDec19SpiritcallerStorm`, 10,000 iterations, the 31/4/16 on the raid boss with full buffs. The five-piece bonus
+(Lightning Mastery's cooldown 30 seconds shorter, so 90 seconds after the 4 December hotfix) adds 9.3 DPS over 5
+minutes (1021.2 to 1030.5) and 12.0 over 10 (1013.0 to 1025.0): 0.9 to 1.2%, or about 16 spell power at 0.65 DPS a
+point. The four-piece 14 spell power adds 9.0. The two-piece 1% hit adds nothing on this set, which is already at
+the cap.

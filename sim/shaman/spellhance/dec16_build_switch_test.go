@@ -7,6 +7,7 @@ import (
 
 	"github.com/wowsims/forever/sim/core/buffs"
 	"github.com/wowsims/forever/sim/core/stats"
+	"github.com/wowsims/forever/sim/shaman"
 )
 
 // talentsEle31416 is the 31/4/16 Jesse weighed against his 35/5/11 on 16 December: it drops Eye of the Storm, one
@@ -85,4 +86,40 @@ func TestDec16Ele31416Weights(t *testing.T) {
 			Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7, Targets: targets, Bonus: bump.bonus})
 	}
 	runMatrix(t, runs, out)
+}
+
+// TestDec19SpiritcallerStorm prices the bonuses of The Spiritcaller's Storm on the 31/4/16 raid boss: the base, 14
+// spell power (four pieces), 1% hit as 10 rating (two pieces; nothing on a set already at the cap), and Lightning
+// Mastery 30 seconds sooner (five pieces), alone and with the other two. $SPELLHANCE_SET_OUT gets one folder a run
+// kind: plain/ and five/.
+func TestDec19SpiritcallerStorm(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_SET_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_SET_OUT to run the set bonus")
+	}
+	iterations := matrixIterations(t)
+	defer afterDec4()()
+	buffs.ManaTideDec15 = true
+	defer func() { buffs.ManaTideDec15 = false }()
+	for _, five := range []bool{false, true} {
+		shaman.SetSpiritcallerStorm5(five)
+		var runs []run
+		for _, d := range []time.Duration{5 * time.Minute, 10 * time.Minute} {
+			for _, b := range []struct {
+				name  string
+				bonus stats.Stats
+			}{{"none", stats.Stats{}}, {"spell power 14", stats.Stats{stats.SpellDamage: 14}}, {"hit rating 10", stats.Stats{stats.SpellHitRating: 10}},
+				{"spell power 50", stats.Stats{stats.SpellDamage: 50}}} {
+				runs = append(runs, run{Build: build{b.name, talentsEle31416, "apls/ws/lb_fs_pct40.apl.json", true},
+					Gear: "testdata/forever-ele35-bis-fullbuffs.gear.json", Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7,
+					Targets: 1, Bonus: b.bonus})
+			}
+		}
+		name := "plain"
+		if five {
+			name = "five"
+		}
+		runMatrix(t, runs, out+"/"+name)
+	}
+	shaman.SetSpiritcallerStorm5(false)
 }

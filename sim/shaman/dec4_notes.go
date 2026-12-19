@@ -22,9 +22,19 @@ func SetDec4Parts(callOfThunderCost, lightningMastery bool) {
 	dec4CallOfThunderCost, dec4LightningMastery = callOfThunderCost, lightningMastery
 }
 
+// spiritcallerStorm5 is the five-piece bonus of The Spiritcaller's Storm, Forever's first Elemental raid set:
+// "Reduces the cooldown of your Lightning Mastery spell by 30 sec." Off by default; set it between sims.
+var spiritcallerStorm5 bool
+
+// SetSpiritcallerStorm5 applies or undoes the set bonus.
+func SetSpiritcallerStorm5(on bool) { spiritcallerStorm5 = on }
+
 func dec4LightningMasteryCooldown(d time.Duration) time.Duration {
 	if dec4LightningMastery {
-		return 2 * time.Minute
+		d = 2 * time.Minute
+	}
+	if spiritcallerStorm5 {
+		d -= 30 * time.Second
 	}
 	return d
 }
