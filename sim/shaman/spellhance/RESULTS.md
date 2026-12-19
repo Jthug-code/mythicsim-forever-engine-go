@@ -2083,3 +2083,11 @@ in this file is a Windshaper Skyborne, so Wind Blessed's 2% haste is already in 
 adds 5% damage. The 31/4/16 goes from 1021.2 to 1072.2 on one target and from 1317.9 to 1383.8 on the pack, 5.0%
 each, and 50 spell power is worth 5% more DPS as well (34.0 against 32.3 on one target). Every stat gains the same
 5%, so the weights relative to spell power do not move.
+
+## Pack-fight weights for the caster-first 29/22 (19 December)
+
+`TestDec19SpellhancePackWeights`, 10,000 iterations: three targets with full buffs for 5 minutes on a staff, the
+gear page's bolts-and-shocks rotation with Chain Lightning on cooldown (1170.5 DPS, against 945.6 without Chain
+Lightning; the build has no Lightning Mastery). One spell power is 0.67 DPS. Per point: Spell Penetration 2.79, hit
+2.01, haste 1.44 (over 100 rating), crit 0.88, Intellect 0.62; mana per 5 sec, Strength, Agility and attack power
+nothing.

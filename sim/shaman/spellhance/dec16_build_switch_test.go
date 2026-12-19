@@ -276,3 +276,42 @@ func TestDec19ElementalTarget(t *testing.T) {
 	}
 	runMatrix(t, runs, out)
 }
+
+// TestDec19SpellhancePackWeights is the raid pack for the caster-first 29/22 the Spellhance gear page ranks for:
+// three targets with full buffs for 5 minutes on a staff, the page's bolts-and-shocks rotation with Chain Lightning
+// on cooldown (the build has no Lightning Mastery). One bump of each stat the page weighs.
+// $SPELLHANCE_29_22_PACK_OUT gets results.csv.
+func TestDec19SpellhancePackWeights(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_29_22_PACK_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_29_22_PACK_OUT to run the pack weights")
+	}
+	iterations := matrixIterations(t)
+	defer afterDec4()()
+	bumps := []struct {
+		name  string
+		bonus stats.Stats
+	}{
+		{"base|0", stats.Stats{}},
+		{"Intellect|50", stats.Stats{stats.Intellect: 50}},
+		{"Spell power|50", stats.Stats{stats.SpellDamage: 50}},
+		{"Crit rating|28", stats.Stats{stats.SpellCritRating: 28, stats.MeleeCritRating: 28}},
+		{"Hit rating|20", stats.Stats{stats.SpellHitRating: 20, stats.MeleeHitRating: 20}},
+		{"Hit rating down|-20", stats.Stats{stats.SpellHitRating: -20, stats.MeleeHitRating: -20}},
+		{"Haste rating|100", stats.Stats{stats.SpellHasteRating: 100, stats.MeleeHasteRating: 100}},
+		{"Strength|50", stats.Stats{stats.Strength: 50}},
+		{"Agility|50", stats.Stats{stats.Agility: 50}},
+		{"Attack power|100", stats.Stats{stats.AttackPower: 100}},
+		{"Mana per 5|20", stats.Stats{stats.MP5: 20}},
+		{"Spell piercing|20", stats.Stats{stats.SpellPiercing: 20}},
+	}
+	var runs []run
+	for _, apl := range []string{"caster_no_ss", "caster_no_ss_cl"} {
+		for _, bump := range bumps {
+			runs = append(runs, run{Build: build{apl + "|" + bump.name, talents2922Convection, "apls/" + apl + ".apl.json", false},
+				Gear: foreverHybBisGear(), Duration: 5 * time.Minute, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: "own",
+				MainHand: &proto.ItemSpec{Id: 19884, Enchant: 8211}, Targets: 3, Bonus: bump.bonus})
+		}
+	}
+	runMatrix(t, runs, out)
+}
