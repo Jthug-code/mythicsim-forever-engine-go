@@ -1,6 +1,7 @@
 package spellhance
 
 import (
+	"fmt"
 	"os"
 	"testing"
 	"time"
@@ -88,10 +89,12 @@ func TestDec16Ele31416Weights(t *testing.T) {
 	runMatrix(t, runs, out)
 }
 
-// TestDec19SpiritcallerStorm prices the bonuses of The Spiritcaller's Storm on the 31/4/16 raid boss: the base, 14
-// spell power (four pieces), 1% hit as 10 rating (two pieces; nothing on a set already at the cap), and Lightning
-// Mastery 30 seconds sooner (five pieces), alone and with the other two. $SPELLHANCE_SET_OUT gets one folder a run
-// kind: plain/ and five/.
+// TestDec19SpiritcallerStorm prices the bonuses of The Spiritcaller's Storm on the 31/4/16 with full buffs. The
+// five-piece bonus brings Lightning Mastery back 30 seconds sooner, and Lightning Mastery's worth is Chain Lightning
+// without its cooldown, so three rotations are run: bolts and Flame Shock only (the rotation the weights use, which
+// never casts Chain Lightning), the same with Chain Lightning spammed while Lightning Mastery is up, and with Chain
+// Lightning on cooldown as well. Each on one and three targets, for 5 minutes, without and with the bonus, plus 50
+// spell power for scale. $SPELLHANCE_SET_OUT gets plain/ and five/.
 func TestDec19SpiritcallerStorm(t *testing.T) {
 	out := os.Getenv("SPELLHANCE_SET_OUT")
 	if out == "" {
@@ -104,15 +107,16 @@ func TestDec19SpiritcallerStorm(t *testing.T) {
 	for _, five := range []bool{false, true} {
 		shaman.SetSpiritcallerStorm5(five)
 		var runs []run
-		for _, d := range []time.Duration{5 * time.Minute, 10 * time.Minute} {
-			for _, b := range []struct {
-				name  string
-				bonus stats.Stats
-			}{{"none", stats.Stats{}}, {"spell power 14", stats.Stats{stats.SpellDamage: 14}}, {"hit rating 10", stats.Stats{stats.SpellHitRating: 10}},
-				{"spell power 50", stats.Stats{stats.SpellDamage: 50}}} {
-				runs = append(runs, run{Build: build{b.name, talentsEle31416, "apls/ws/lb_fs_pct40.apl.json", true},
-					Gear: "testdata/forever-ele35-bis-fullbuffs.gear.json", Duration: d, ReactionMs: 150, Iterations: iterations, Seed: 7,
-					Targets: 1, Bonus: b.bonus})
+		for _, targets := range []int{1, 3} {
+			for _, apl := range []string{"lb_fs_pct40", "lb_fs_pct40_lmcl", "lb_fs_pct40_cl"} {
+				for _, b := range []struct {
+					name  string
+					bonus stats.Stats
+				}{{"none", stats.Stats{}}, {"spell power 50", stats.Stats{stats.SpellDamage: 50}}} {
+					runs = append(runs, run{Build: build{fmt.Sprintf("%s|%d targets|%s", apl, targets, b.name), talentsEle31416, "apls/ws/" + apl + ".apl.json", true},
+						Gear: "testdata/forever-ele35-bis-fullbuffs.gear.json", Duration: 5 * time.Minute, ReactionMs: 150, Iterations: iterations,
+						Seed: 7, Targets: targets, Bonus: b.bonus})
+				}
 			}
 		}
 		name := "plain"

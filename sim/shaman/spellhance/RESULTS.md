@@ -2029,8 +2029,19 @@ crit 1.36, Intellect 2.95, mana per 5 sec 5.68, haste -1.52. `TestGearSheet` now
 
 ## The Spiritcaller's Storm set bonuses (19 December)
 
-`TestDec19SpiritcallerStorm`, 10,000 iterations, the 31/4/16 on the raid boss with full buffs. The five-piece bonus
-(Lightning Mastery's cooldown 30 seconds shorter, so 90 seconds after the 4 December hotfix) adds 9.3 DPS over 5
-minutes (1021.2 to 1030.5) and 12.0 over 10 (1013.0 to 1025.0): 0.9 to 1.2%, or about 16 spell power at 0.65 DPS a
-point. The four-piece 14 spell power adds 9.0. The two-piece 1% hit adds nothing on this set, which is already at
-the cap.
+`TestDec19SpiritcallerStorm`, 6,000 iterations, the 31/4/16 with full buffs for 5 minutes. The five-piece bonus
+brings Lightning Mastery back 30 seconds sooner (90 seconds after the 4 December hotfix). Lightning Mastery takes
+the cooldown off Chain Lightning, so what the bonus is worth depends on whether there is more than one target.
+
+| Rotation | Targets | Without | With five pieces | Gain | In spell power |
+| --- | --- | --- | --- | --- | --- |
+| Bolts and Flame Shock only | 1 | 1021.2 | 1030.4 | 0.9% | 14 |
+| Chain Lightning while Lightning Mastery is up | 1 | 962.0 | 960.8 | -0.1% | -2 |
+| Chain Lightning on cooldown too | 1 | 958.4 | 956.7 | -0.2% | -3 |
+| Bolts and Flame Shock only | 3 | 1021.3 | 1030.6 | 0.9% | 14 |
+| Chain Lightning while Lightning Mastery is up | 3 | 1140.0 | 1185.5 | 4.0% | 67 |
+| Chain Lightning on cooldown too | 3 | 1317.9 | 1357.8 | 3.0% | 53 |
+
+On a lone boss Chain Lightning is a loss against Lightning Bolt in this sim, so the best single-target play keeps
+casting bolts and the bonus is worth about 14 spell power. With three targets the bonus is worth 53 to 67. The
+four-piece 14 spell power adds 9 DPS on one target; the two-piece 1% hit adds nothing on a set already at the cap.
