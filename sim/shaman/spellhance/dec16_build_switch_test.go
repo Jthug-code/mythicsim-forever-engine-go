@@ -7,6 +7,7 @@ import (
 	"time"
 
 	"github.com/wowsims/forever/sim/core/buffs"
+	"github.com/wowsims/forever/sim/core/proto"
 	"github.com/wowsims/forever/sim/core/stats"
 	"github.com/wowsims/forever/sim/shaman"
 )
@@ -208,4 +209,70 @@ func TestDec19SetBonusWithHaste(t *testing.T) {
 		runMatrix(t, runs, out+"/"+name)
 	}
 	shaman.SetSpiritcallerStorm5(false)
+}
+
+// TestDec19PackWeights measures stat weights on a raid pack for all three Elemental builds: three targets with full
+// buffs for 5 minutes, Chain Lightning on cooldown and spammed during Lightning Mastery (the rotation of
+// SPELLHANCE_WEIGHTS_SCENE=pack). The harness's race is Windshaper Skyborne, so Wind Blessed's 2% haste and
+// Elemental Insight are in every run. $SPELLHANCE_PACK_WEIGHTS_OUT gets one folder a build.
+func TestDec19PackWeights(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_PACK_WEIGHTS_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_PACK_WEIGHTS_OUT to run the pack weights")
+	}
+	iterations := matrixIterations(t)
+	defer afterDec4()()
+	buffs.ManaTideDec15 = true
+	defer func() { buffs.ManaTideDec15 = false }()
+	bumps := []struct {
+		name  string
+		bonus stats.Stats
+	}{
+		{"base|0", stats.Stats{}},
+		{"Intellect|50", stats.Stats{stats.Intellect: 50}},
+		{"Spell power|50", stats.Stats{stats.SpellDamage: 50}},
+		{"Crit rating|28", stats.Stats{stats.SpellCritRating: 28}},
+		{"Hit rating|-20", stats.Stats{stats.SpellHitRating: -20}},
+		{"Haste rating|100", stats.Stats{stats.SpellHasteRating: 100}},
+		{"Mana per 5|20", stats.Stats{stats.MP5: 20}},
+		{"Spell piercing|20", stats.Stats{stats.SpellPiercing: 20}},
+	}
+	for _, b := range []struct{ dir, talents string }{{"35-11-5", "5500331023121351-055000001-05"}, {"35-5-11", talentsEle35511}, {"31-4-16", talentsEle31416}} {
+		var runs []run
+		for _, bump := range bumps {
+			runs = append(runs, run{Build: build{"weights|" + bump.name, b.talents, "apls/ws/lb_fs_pct40_cl.apl.json", true},
+				Gear: "testdata/forever-ele35-bis-fullbuffs.gear.json", Duration: 5 * time.Minute, ReactionMs: 150, Iterations: iterations,
+				Seed: 7, Targets: 3, Bonus: bump.bonus})
+		}
+		runMatrix(t, runs, out+"/"+b.dir)
+	}
+}
+
+// TestDec19ElementalTarget puts the 31/4/16 against an Elemental, as most of Molten Core is, to see what the
+// Skyborne's Elemental Insight (5% more damage to Elementals) does to the worth of spell power: the default target
+// and an Elemental, on one target casting bolts and on the three-target pack, at base and with 50 spell power.
+// $SPELLHANCE_ELEMENTAL_OUT gets results.csv.
+func TestDec19ElementalTarget(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_ELEMENTAL_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_ELEMENTAL_OUT to run it")
+	}
+	iterations := matrixIterations(t)
+	defer afterDec4()()
+	buffs.ManaTideDec15 = true
+	defer func() { buffs.ManaTideDec15 = false }()
+	var runs []run
+	for _, sc := range []struct {
+		apl     string
+		targets int
+	}{{"lb_fs_pct40", 1}, {"lb_fs_pct40_cl", 3}} {
+		for _, mob := range []proto.MobType{proto.MobType_MobTypeUnknown, proto.MobType_MobTypeElemental} {
+			for _, sp := range []float64{0, 50} {
+				runs = append(runs, run{Build: build{fmt.Sprintf("%s|%d|%s|%.0f", sc.apl, sc.targets, mob, sp), talentsEle31416,
+					"apls/ws/" + sc.apl + ".apl.json", true}, Gear: "testdata/forever-ele35-bis-fullbuffs.gear.json", Duration: 5 * time.Minute,
+					ReactionMs: 150, Iterations: iterations, Seed: 7, Targets: sc.targets, MobType: mob, Bonus: stats.Stats{stats.SpellDamage: sp}})
+			}
+		}
+	}
+	runMatrix(t, runs, out)
 }

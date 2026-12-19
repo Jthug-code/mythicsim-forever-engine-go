@@ -272,9 +272,14 @@ func (r run) request() *proto.RaidSimRequest {
 		encounter.Targets = append(encounter.Targets, core.NewDefaultTarget())
 	}
 	if r.MobType != proto.MobType_MobTypeUnknown {
-		target := core.FreshDefaultTargetConfig()
-		target.MobType = r.MobType
-		encounter.Targets = []*proto.Target{target}
+		// Every target is of that type: a pack of Elementals stays a pack.
+		n := max(1, len(encounter.Targets))
+		encounter.Targets = nil
+		for i := 0; i < n; i++ {
+			target := core.FreshDefaultTargetConfig()
+			target.MobType = r.MobType
+			encounter.Targets = append(encounter.Targets, target)
+		}
 	}
 	return &proto.RaidSimRequest{
 		Raid:      core.SinglePlayerRaidProto(player, partyBuffs, raidBuffs, debuffs),

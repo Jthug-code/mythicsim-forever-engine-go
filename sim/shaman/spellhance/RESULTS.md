@@ -2073,3 +2073,13 @@ second floor.
 5 minutes, Chain Lightning on cooldown and spammed during Lightning Mastery (1318 DPS, 47% of it Chain Lightning).
 One spell power is 0.76 DPS. Per point: Spell Penetration 3.12, hit 1.94, haste 1.53 (over 100 rating), crit 0.96,
 Intellect 0.25, mana per 5 sec nothing. Against the lone-boss weights haste rises most (1.28 to 1.53).
+
+`TestDec19PackWeights` runs the same pack for all three Elemental builds (10,000 iterations). The weights agree to
+within 0.03: Spell Penetration 3.11 to 3.12, hit 1.90 to 1.94, haste 1.53 to 1.54, crit 0.95 to 0.96, Intellect
+0.24 to 0.27. The pack's DPS is 1334.9 on the 35/11/5, 1327.9 on the 35/5/11 and 1318.0 on the 31/4/16. Every run
+in this file is a Windshaper Skyborne, so Wind Blessed's 2% haste is already in all of them.
+
+`TestDec19ElementalTarget` (8,000 iterations) makes the targets Elementals, where the Skyborne's Elemental Insight
+adds 5% damage. The 31/4/16 goes from 1021.2 to 1072.2 on one target and from 1317.9 to 1383.8 on the pack, 5.0%
+each, and 50 spell power is worth 5% more DPS as well (34.0 against 32.3 on one target). Every stat gains the same
+5%, so the weights relative to spell power do not move.
