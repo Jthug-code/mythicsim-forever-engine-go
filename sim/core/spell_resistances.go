@@ -68,6 +68,13 @@ func (spell *Spell) ResistanceMultiplier(sim *Simulation, isPeriodic bool, attac
 // adds nothing, as there is no evidence for it. False is the old clamp at 0.
 var SpellVulnerabilityBelowZeroResistance = true
 
+// SpellPiercingShareModel switches Spell Vulnerability from the linear 1 / (5 x target level) per point to the
+// share wowsims/forever issue #76 describes (body of 21 November 2026, comment of 27 November, build 71037):
+// piercing past the resistance is "the negative side of the partial resist roll", paid as +10% / +20% bins
+// whose average is the share a = P / (P + K), K = 8 x attacker level + 19 (499 at level 60). The sim applies
+// the average, not the bins. K is the sim community's working value, not yet re-verified on the live build.
+var SpellPiercingShareModel = false
+
 // The target's resistance to the spell's school, before the attacker's penetration.
 func (unit *Unit) rawMagicResistance(spell *Spell) float64 {
 	// Frostfire Bolt explicitly checks the lower resistance, even when both are nonzero.
@@ -89,6 +96,9 @@ func (unit *Unit) spellVulnerabilityMultiplier(spell *Spell, attacker *Unit) flo
 	beyond := attacker.stats[stats.SpellPiercing] - max(0, unit.rawMagicResistance(spell))
 	if beyond <= 0 {
 		return 1
+	}
+	if SpellPiercingShareModel {
+		return 1 + beyond/(beyond+8*float64(attacker.Level)+19)
 	}
 	return 1 + beyond/(5*float64(unit.Level))
 }

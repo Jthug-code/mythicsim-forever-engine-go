@@ -1,0 +1,19 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+flurry_burst: Stormstrike and shocks,testdata/pen-sets/flurry_burst.gear.json,false,30,150,on,5000,651.6,1.6,414.0,237.6,0.635,0.00,19.75,0.0
+flurry_burst: bolt-chain,testdata/pen-sets/flurry_burst.gear.json,false,30,150,on,5000,680.0,1.4,228.8,451.2,0.336,16.00,9.42,0.0
+"flurry_burst: Stormstrike into Chain Lightning, bolts",testdata/pen-sets/flurry_burst.gear.json,false,30,150,on,5000,610.8,1.2,138.2,472.6,0.226,19.97,2.00,0.0
+flurry_caster: Stormstrike and shocks,testdata/pen-sets/flurry_caster.gear.json,false,30,150,on,5000,618.4,1.3,342.7,275.7,0.554,0.00,21.61,0.0
+flurry_caster: bolt-chain,testdata/pen-sets/flurry_caster.gear.json,false,30,150,on,5000,691.1,1.2,178.5,512.6,0.258,16.50,9.84,0.0
+"flurry_caster: Stormstrike into Chain Lightning, bolts",testdata/pen-sets/flurry_caster.gear.json,false,30,150,on,5000,681.6,1.2,115.5,566.2,0.169,19.99,2.53,0.0
+flurry_burst: Stormstrike and shocks,testdata/pen-sets/flurry_burst.gear.json,false,60,150,on,5000,651.2,1.1,410.5,240.8,0.630,0.00,19.55,0.0
+flurry_burst: bolt-chain,testdata/pen-sets/flurry_burst.gear.json,false,60,150,on,5000,671.3,1.0,217.2,454.1,0.324,16.09,8.82,0.0
+"flurry_burst: Stormstrike into Chain Lightning, bolts",testdata/pen-sets/flurry_burst.gear.json,false,60,150,on,5000,617.3,0.8,110.7,506.7,0.179,21.96,1.00,0.0
+flurry_caster: Stormstrike and shocks,testdata/pen-sets/flurry_caster.gear.json,false,60,150,on,5000,617.6,0.9,337.2,280.4,0.546,0.00,21.28,0.0
+flurry_caster: bolt-chain,testdata/pen-sets/flurry_caster.gear.json,false,60,150,on,5000,693.5,0.8,165.7,527.8,0.239,16.90,8.99,0.0
+"flurry_caster: Stormstrike into Chain Lightning, bolts",testdata/pen-sets/flurry_caster.gear.json,false,60,150,on,5000,696.3,0.8,91.0,605.3,0.131,21.99,1.28,0.0
+flurry_burst: Stormstrike and shocks,testdata/pen-sets/flurry_burst.gear.json,false,180,150,on,5000,642.3,0.7,400.2,242.1,0.623,0.00,19.34,0.0
+flurry_burst: bolt-chain,testdata/pen-sets/flurry_burst.gear.json,false,180,150,on,5000,673.4,0.6,206.5,467.0,0.307,16.33,8.32,0.1
+"flurry_burst: Stormstrike into Chain Lightning, bolts",testdata/pen-sets/flurry_burst.gear.json,false,180,150,on,5000,590.7,0.5,147.0,443.7,0.249,18.68,3.47,33.6
+flurry_caster: Stormstrike and shocks,testdata/pen-sets/flurry_caster.gear.json,false,180,150,on,5000,607.6,0.5,327.2,280.5,0.538,0.00,21.03,0.0
+flurry_caster: bolt-chain,testdata/pen-sets/flurry_caster.gear.json,false,180,150,on,5000,698.6,0.5,160.7,537.9,0.230,16.90,8.63,0.0
+"flurry_caster: Stormstrike into Chain Lightning, bolts",testdata/pen-sets/flurry_caster.gear.json,false,180,150,on,5000,665.9,0.5,109.4,556.5,0.164,19.90,2.96,24.8

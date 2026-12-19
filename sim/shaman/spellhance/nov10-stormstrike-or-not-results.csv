@@ -1,0 +1,109 @@
+buffs,build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+full,"29/22 loop B, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,997.0,0.9,130.8,866.2,0.131,20.50,3.90,0.0
+full,"29/22 loop B, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,932.3,0.6,152.5,779.8,0.164,18.32,5.58,37.2
+full,"29/22 loop B, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,866.8,0.5,172.7,694.1,0.199,16.20,7.19,146.8
+full,"29/22 loop A, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,949.6,0.8,182.8,766.8,0.193,15.00,7.50,0.0
+full,"29/22 loop A, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,932.6,0.5,187.8,744.8,0.201,14.72,7.78,3.5
+full,"29/22 loop A, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,882.6,0.4,202.1,680.5,0.229,13.18,9.09,74.3
+full,"29/22 bolt-chain, Demolisher [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,949.5,0.8,233.5,716.1,0.246,16.02,8.26,0.0
+full,"29/22 bolt-chain, Demolisher [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,933.1,0.5,230.3,702.9,0.247,15.96,8.16,2.0
+full,"29/22 bolt-chain, Demolisher [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,892.0,0.4,248.9,643.1,0.279,14.53,9.12,67.2
+full,"29/22 no Stormstrike, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1001.1,0.8,6.5,994.7,0.006,24.00,0.50,0.0
+full,"29/22 no Stormstrike, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,891.0,0.5,49.2,841.8,0.055,19.51,3.79,60.1
+full,"29/22 no Stormstrike, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,818.1,0.4,82.4,735.7,0.101,16.24,6.39,209.5
+full,"29/22 no Stormstrike or Earth Shock, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1003.0,0.8,6.5,996.6,0.006,27.97,0.50,0.0
+full,"29/22 no Stormstrike or Earth Shock, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,907.7,0.6,32.2,875.5,0.035,24.26,2.47,43.7
+full,"29/22 no Stormstrike or Earth Shock, staff [no externals]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,831.6,0.4,57.3,774.2,0.069,20.82,4.42,166.5
+full,Ele preset 32/0/19 [no externals],testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,951.9,0.6,0.0,951.9,0.000,25.07,0.00,0.0
+full,Ele preset 32/0/19 [no externals],testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,850.4,0.4,0.0,850.4,0.000,13.91,0.00,0.0
+full,Ele preset 32/0/19 [no externals],testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,806.4,0.2,0.0,806.4,0.000,8.20,0.00,0.0
+full,"Ele 32/0/19, rank 10 gate 5 mana/s [no externals]",testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,951.9,0.6,0.0,951.9,0.000,25.07,0.00,0.0
+full,"Ele 32/0/19, rank 10 gate 5 mana/s [no externals]",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,940.9,0.4,0.0,940.9,0.000,23.13,0.00,1.0
+full,"Ele 32/0/19, rank 10 gate 5 mana/s [no externals]",testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,914.0,0.3,0.0,914.0,0.000,19.11,0.00,0.7
+full,"Ele 32/0/19, rank 10 gate 10 mana/s [no externals]",testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,951.9,0.6,0.0,951.9,0.000,25.07,0.00,0.0
+full,"Ele 32/0/19, rank 10 gate 10 mana/s [no externals]",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,936.0,0.4,0.0,936.0,0.000,22.46,0.00,0.1
+full,"Ele 32/0/19, rank 10 gate 10 mana/s [no externals]",testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,874.9,0.3,0.0,874.9,0.000,15.45,0.00,0.4
+full,Ele 32/0/19 + Earth Shock [no externals],testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,943.6,0.6,0.0,943.6,0.000,18.15,0.00,0.4
+full,Ele 32/0/19 + Earth Shock [no externals],testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,812.4,0.3,0.0,812.4,0.000,2.92,0.00,1.5
+full,Ele 32/0/19 + Earth Shock [no externals],testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,819.0,0.2,0.0,819.0,0.000,2.35,0.00,6.1
+full,"29/22 loop B, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1021.2,0.9,130.8,890.4,0.128,20.50,3.90,0.0
+full,"29/22 loop B, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,996.9,0.6,134.3,862.5,0.135,20.06,4.15,7.8
+full,"29/22 loop B, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,927.4,0.4,156.7,770.7,0.169,17.76,5.93,96.1
+full,"29/22 loop A, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,972.9,0.8,182.8,790.1,0.188,15.00,7.50,0.0
+full,"29/22 loop A, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,954.3,0.5,187.2,767.1,0.196,14.80,7.73,0.0
+full,"29/22 loop A, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,924.5,0.4,193.3,731.2,0.209,14.01,8.33,37.5
+full,"29/22 bolt-chain, Demolisher [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,970.8,0.9,233.5,737.3,0.240,16.02,8.26,0.0
+full,"29/22 bolt-chain, Demolisher [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,951.5,0.6,228.9,722.6,0.241,16.04,8.11,0.0
+full,"29/22 bolt-chain, Demolisher [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,930.1,0.4,237.5,692.6,0.255,15.36,8.54,30.5
+full,"29/22 no Stormstrike, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1034.1,0.8,6.5,1027.6,0.006,24.00,0.50,0.0
+full,"29/22 no Stormstrike, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,973.6,0.5,25.5,948.1,0.026,21.76,1.96,30.6
+full,"29/22 no Stormstrike, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,897.0,0.4,59.1,837.9,0.066,18.47,4.55,150.5
+full,"29/22 no Stormstrike or Earth Shock, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1030.5,0.8,6.5,1024.1,0.006,27.97,0.50,0.0
+full,"29/22 no Stormstrike or Earth Shock, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,984.5,0.6,11.3,973.2,0.011,26.85,0.88,14.5
+full,"29/22 no Stormstrike or Earth Shock, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,905.0,0.4,37.6,867.4,0.042,23.26,2.91,111.2
+full,Ele preset 32/0/19 [Innervate + Power Infusion],testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,983.0,0.7,0.0,983.0,0.000,25.08,0.00,0.0
+full,Ele preset 32/0/19 [Innervate + Power Infusion],testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,873.6,0.4,0.0,873.6,0.000,13.90,0.00,0.0
+full,Ele preset 32/0/19 [Innervate + Power Infusion],testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,829.3,0.3,0.0,829.3,0.000,8.19,0.00,0.0
+full,"Ele 32/0/19, rank 10 gate 5 mana/s [Innervate + Power Infusion]",testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,983.0,0.7,0.0,983.0,0.000,25.08,0.00,0.0
+full,"Ele 32/0/19, rank 10 gate 5 mana/s [Innervate + Power Infusion]",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,987.5,0.5,0.0,987.5,0.000,25.61,0.00,0.2
+full,"Ele 32/0/19, rank 10 gate 5 mana/s [Innervate + Power Infusion]",testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,947.1,0.3,0.0,947.1,0.000,20.15,0.00,0.7
+full,"Ele 32/0/19, rank 10 gate 10 mana/s [Innervate + Power Infusion]",testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,983.0,0.7,0.0,983.0,0.000,25.08,0.00,0.0
+full,"Ele 32/0/19, rank 10 gate 10 mana/s [Innervate + Power Infusion]",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,984.0,0.4,0.0,984.0,0.000,25.16,0.00,0.0
+full,"Ele 32/0/19, rank 10 gate 10 mana/s [Innervate + Power Infusion]",testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,905.2,0.3,0.0,905.2,0.000,16.21,0.00,0.2
+full,Ele 32/0/19 + Earth Shock [Innervate + Power Infusion],testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,985.4,0.6,0.0,985.4,0.000,19.15,0.00,0.0
+full,Ele 32/0/19 + Earth Shock [Innervate + Power Infusion],testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,843.8,0.3,0.0,843.8,0.000,4.26,0.00,0.3
+full,Ele 32/0/19 + Earth Shock [Innervate + Power Infusion],testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,844.5,0.2,0.0,844.5,0.000,2.75,0.00,3.8
+light,"29/22 loop B, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,874.8,0.9,145.4,729.4,0.166,17.60,6.25,16.6
+light,"29/22 loop B, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,704.8,0.5,186.9,517.8,0.265,12.51,10.23,116.3
+light,"29/22 loop B, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,610.3,0.3,211.2,399.0,0.346,9.23,12.87,321.0
+light,"29/22 loop A, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,872.8,0.8,172.0,700.8,0.197,14.44,8.03,3.9
+light,"29/22 loop A, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,714.3,0.5,212.3,501.9,0.297,9.76,12.13,92.5
+light,"29/22 loop A, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,625.1,0.3,235.1,389.9,0.376,6.89,14.75,286.1
+light,"29/22 bolt-chain, Demolisher [no externals]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,881.8,0.9,215.8,666.0,0.245,15.88,8.45,2.2
+light,"29/22 bolt-chain, Demolisher [no externals]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,736.8,0.5,254.2,482.6,0.345,11.39,11.25,87.4
+light,"29/22 bolt-chain, Demolisher [no externals]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,649.2,0.4,273.8,375.4,0.422,8.59,13.00,272.9
+light,"29/22 no Stormstrike, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,863.2,0.8,45.9,817.3,0.053,19.55,3.94,22.6
+light,"29/22 no Stormstrike, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,707.5,0.5,99.1,608.3,0.140,13.66,8.56,131.7
+light,"29/22 no Stormstrike, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,629.2,0.3,128.8,500.4,0.205,10.25,11.28,349.5
+light,"29/22 no Stormstrike or Earth Shock, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,880.2,0.8,30.7,849.5,0.035,24.37,2.65,15.3
+light,"29/22 no Stormstrike or Earth Shock, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,716.8,0.5,77.8,639.0,0.109,17.71,6.72,112.3
+light,"29/22 no Stormstrike or Earth Shock, staff [no externals]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,632.4,0.3,106.7,525.7,0.169,13.63,9.37,312.8
+light,Ele preset 32/0/19 [no externals],testdata/forever-ele-bis.gear.json,false,120,150,on,5000,876.6,0.7,0.0,876.6,0.000,22.11,0.00,0.4
+light,Ele preset 32/0/19 [no externals],testdata/forever-ele-bis.gear.json,false,300,150,on,5000,729.2,0.3,0.0,729.2,0.000,5.26,0.00,0.2
+light,Ele preset 32/0/19 [no externals],testdata/forever-ele-bis.gear.json,false,600,150,on,5000,725.9,0.2,0.0,725.9,0.000,3.29,0.00,0.9
+light,"Ele 32/0/19, rank 10 gate 5 mana/s [no externals]",testdata/forever-ele-bis.gear.json,false,120,150,on,5000,877.7,0.7,0.0,877.7,0.000,22.79,0.00,1.8
+light,"Ele 32/0/19, rank 10 gate 5 mana/s [no externals]",testdata/forever-ele-bis.gear.json,false,300,150,on,5000,794.0,0.4,0.0,794.0,0.000,14.76,0.00,11.4
+light,"Ele 32/0/19, rank 10 gate 5 mana/s [no externals]",testdata/forever-ele-bis.gear.json,false,600,150,on,5000,748.9,0.3,0.0,748.9,0.000,8.16,0.00,19.6
+light,"Ele 32/0/19, rank 10 gate 10 mana/s [no externals]",testdata/forever-ele-bis.gear.json,false,120,150,on,5000,878.1,0.7,0.0,878.1,0.000,22.76,0.00,1.6
+light,"Ele 32/0/19, rank 10 gate 10 mana/s [no externals]",testdata/forever-ele-bis.gear.json,false,300,150,on,5000,802.5,0.4,0.0,802.5,0.000,13.46,0.00,3.5
+light,"Ele 32/0/19, rank 10 gate 10 mana/s [no externals]",testdata/forever-ele-bis.gear.json,false,600,150,on,5000,738.7,0.3,0.0,738.7,0.000,5.49,0.00,8.4
+light,Ele 32/0/19 + Earth Shock [no externals],testdata/forever-ele-bis.gear.json,false,120,150,on,5000,815.1,0.6,0.0,815.1,0.000,10.52,0.00,2.4
+light,Ele 32/0/19 + Earth Shock [no externals],testdata/forever-ele-bis.gear.json,false,300,150,on,5000,722.8,0.4,0.0,722.8,0.000,2.65,0.00,13.0
+light,Ele 32/0/19 + Earth Shock [no externals],testdata/forever-ele-bis.gear.json,false,600,150,on,5000,689.4,0.3,0.0,689.4,0.000,1.29,0.00,43.9
+light,"29/22 loop B, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,953.0,0.9,116.6,836.4,0.122,20.50,3.69,0.0
+light,"29/22 loop B, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,762.3,0.5,168.1,594.2,0.221,14.39,8.52,88.0
+light,"29/22 loop B, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,665.4,0.4,193.4,472.1,0.291,11.12,11.21,267.7
+light,"29/22 loop A, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,912.7,0.8,165.7,747.0,0.182,15.00,7.50,0.0
+light,"29/22 loop A, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,782.1,0.5,197.7,584.4,0.253,11.36,10.68,62.6
+light,"29/22 loop A, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,687.5,0.4,220.2,467.3,0.320,8.52,13.25,228.0
+light,"29/22 bolt-chain, Demolisher [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,907.3,0.9,213.8,693.4,0.236,16.09,8.33,0.0
+light,"29/22 bolt-chain, Demolisher [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,799.2,0.6,238.8,560.4,0.299,12.96,10.21,58.3
+light,"29/22 bolt-chain, Demolisher [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,706.5,0.4,258.6,447.9,0.366,10.16,11.98,215.7
+light,"29/22 no Stormstrike, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,974.2,0.8,6.6,967.6,0.007,23.43,0.56,0.7
+light,"29/22 no Stormstrike, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,764.0,0.5,77.8,686.2,0.102,15.72,6.73,104.6
+light,"29/22 no Stormstrike, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,680.9,0.3,107.9,573.1,0.158,12.26,9.48,297.7
+light,"29/22 no Stormstrike or Earth Shock, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,960.6,0.8,5.8,954.8,0.006,27.30,0.50,0.0
+light,"29/22 no Stormstrike or Earth Shock, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,777.9,0.5,57.9,720.0,0.074,20.18,4.99,83.9
+light,"29/22 no Stormstrike or Earth Shock, staff [Innervate + Power Infusion]",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,689.3,0.4,87.3,602.0,0.127,16.05,7.69,259.0
+light,Ele preset 32/0/19 [Innervate + Power Infusion],testdata/forever-ele-bis.gear.json,false,120,150,on,5000,929.7,0.7,0.0,929.7,0.000,25.19,0.00,0.0
+light,Ele preset 32/0/19 [Innervate + Power Infusion],testdata/forever-ele-bis.gear.json,false,300,150,on,5000,755.3,0.4,0.0,755.3,0.000,6.08,0.00,0.0
+light,Ele preset 32/0/19 [Innervate + Power Infusion],testdata/forever-ele-bis.gear.json,false,600,150,on,5000,745.2,0.2,0.0,745.2,0.000,3.57,0.00,0.7
+light,"Ele 32/0/19, rank 10 gate 5 mana/s [Innervate + Power Infusion]",testdata/forever-ele-bis.gear.json,false,120,150,on,5000,933.9,0.7,0.0,933.9,0.000,25.73,0.00,0.0
+light,"Ele 32/0/19, rank 10 gate 5 mana/s [Innervate + Power Infusion]",testdata/forever-ele-bis.gear.json,false,300,150,on,5000,841.0,0.4,0.0,841.0,0.000,17.94,0.00,10.6
+light,"Ele 32/0/19, rank 10 gate 5 mana/s [Innervate + Power Infusion]",testdata/forever-ele-bis.gear.json,false,600,150,on,5000,789.1,0.3,0.0,789.1,0.000,10.18,0.00,15.1
+light,"Ele 32/0/19, rank 10 gate 10 mana/s [Innervate + Power Infusion]",testdata/forever-ele-bis.gear.json,false,120,150,on,5000,933.9,0.7,0.0,933.9,0.000,25.73,0.00,0.0
+light,"Ele 32/0/19, rank 10 gate 10 mana/s [Innervate + Power Infusion]",testdata/forever-ele-bis.gear.json,false,300,150,on,5000,854.8,0.4,0.0,854.8,0.000,16.10,0.00,1.4
+light,"Ele 32/0/19, rank 10 gate 10 mana/s [Innervate + Power Infusion]",testdata/forever-ele-bis.gear.json,false,600,150,on,5000,767.1,0.3,0.0,767.1,0.000,6.55,0.00,7.1
+light,Ele 32/0/19 + Earth Shock [Innervate + Power Infusion],testdata/forever-ele-bis.gear.json,false,120,150,on,5000,890.0,0.7,0.0,890.0,0.000,14.51,0.00,0.8
+light,Ele 32/0/19 + Earth Shock [Innervate + Power Infusion],testdata/forever-ele-bis.gear.json,false,300,150,on,5000,753.2,0.4,0.0,753.2,0.000,2.76,0.00,10.1
+light,Ele 32/0/19 + Earth Shock [Innervate + Power Infusion],testdata/forever-ele-bis.gear.json,false,600,150,on,5000,725.9,0.3,0.0,725.9,0.000,1.43,0.00,33.7

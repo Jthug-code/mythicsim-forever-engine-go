@@ -1,0 +1,5 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+"Elemental 35/11/5, 0 less hit rating",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,20000,1012.4,0.2,0.0,1012.4,0.000,24.80,0.00,0.0
+"Elemental 35/11/5, 10 less hit rating",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,20000,1001.6,0.2,0.0,1001.6,0.000,24.80,0.00,0.0
+"Elemental 35/11/5, 20 less hit rating",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,20000,990.9,0.2,0.0,990.9,0.000,24.80,0.00,0.0
+"Elemental 35/11/5, 30 less hit rating",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,20000,979.9,0.2,0.0,979.9,0.000,24.80,0.00,0.0

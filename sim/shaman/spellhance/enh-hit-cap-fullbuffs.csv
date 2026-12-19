@@ -1,0 +1,19 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+"13/33/5, MeleeHitRating -40",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1056.9,0.4,666.9,390.0,0.631,4.61,24.03,0.0
+"13/33/5, MeleeHitRating -30",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1068.6,0.4,676.2,392.5,0.633,4.67,24.04,0.0
+"13/33/5, MeleeHitRating -20",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1081.7,0.4,687.0,394.8,0.635,4.74,24.05,0.0
+"13/33/5, MeleeHitRating -10",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1093.7,0.4,696.6,397.2,0.637,4.81,24.07,0.0
+"13/33/5, MeleeHitRating 0",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1107.9,0.4,707.9,400.0,0.639,4.88,24.09,0.0
+"13/33/5, MeleeHitRating 10",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1107.9,0.4,707.9,400.0,0.639,4.88,24.09,0.0
+"13/33/5, MeleeHitRating 20",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1107.9,0.4,707.9,400.0,0.639,4.88,24.09,0.0
+"13/33/5, MeleeHitRating 30",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1107.9,0.4,707.9,400.0,0.639,4.88,24.09,0.0
+"13/33/5, MeleeHitRating 40",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1107.9,0.4,707.9,400.0,0.639,4.88,24.09,0.0
+"13/33/5, SpellHitRating -40",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1098.6,0.4,706.8,391.8,0.643,4.88,24.08,0.0
+"13/33/5, SpellHitRating -30",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1103.1,0.4,707.2,395.9,0.641,4.88,24.08,0.0
+"13/33/5, SpellHitRating -20",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1107.9,0.4,707.9,400.0,0.639,4.88,24.09,0.0
+"13/33/5, SpellHitRating -10",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1107.9,0.4,707.9,400.0,0.639,4.88,24.09,0.0
+"13/33/5, SpellHitRating 0",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1107.9,0.4,707.9,400.0,0.639,4.88,24.09,0.0
+"13/33/5, SpellHitRating 10",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1107.9,0.4,707.9,400.0,0.639,4.88,24.09,0.0
+"13/33/5, SpellHitRating 20",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1107.9,0.4,707.9,400.0,0.639,4.88,24.09,0.0
+"13/33/5, SpellHitRating 30",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1107.9,0.4,707.9,400.0,0.639,4.88,24.09,0.0
+"13/33/5, SpellHitRating 40",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1107.9,0.4,707.9,400.0,0.639,4.88,24.09,0.0

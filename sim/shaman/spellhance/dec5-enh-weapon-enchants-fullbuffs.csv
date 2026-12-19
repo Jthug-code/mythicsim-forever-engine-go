@@ -1,0 +1,10 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+"13/33/5 Elemental Devastation, weapon 21134:0",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1086.9,0.8,687.3,399.6,0.632,4.88,24.09,0.0
+"13/33/5 Elemental Devastation, weapon 21134:1900",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1107.2,0.8,707.2,399.9,0.639,4.88,24.08,0.0
+"13/33/5 Elemental Devastation, weapon 21134:7940",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1086.9,0.8,687.3,399.6,0.632,4.88,24.09,0.0
+"13/33/5 Elemental Devastation, weapon 21134:7941",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1098.8,0.8,687.1,411.7,0.625,4.87,24.09,0.0
+"13/33/5 Elemental Devastation, weapon 21134:7662",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1106.5,0.8,687.3,419.2,0.621,4.88,24.09,0.0
+"13/33/5 Elemental Devastation, weapon 21134:8211",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1103.5,0.8,687.3,416.2,0.623,4.88,24.09,0.0
+"13/33/5 Elemental Devastation, weapon 21134:8215",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1098.1,0.8,698.4,399.6,0.636,4.88,24.09,0.0
+"13/33/5 Elemental Devastation, weapon 21134:2646",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1097.0,0.8,696.6,400.3,0.635,4.90,24.17,0.0
+"13/33/5 Elemental Devastation, weapon 21134:8217",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,1094.8,0.8,690.3,404.5,0.631,4.88,24.11,0.0

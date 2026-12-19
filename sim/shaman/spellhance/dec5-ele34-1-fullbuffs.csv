@@ -1,0 +1,21 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+"Elemental 34/12/5, own set",testdata/forever-ele34-bis-fullbuffs.gear.json,false,60,150,on,5000,1019.2,0.9,0.0,1019.2,0.000,25.00,0.00,0.0
+"Elemental 34/12/5, own set",testdata/forever-ele34-bis-fullbuffs.gear.json,false,120,150,on,5000,994.6,0.6,0.0,994.6,0.000,24.50,0.00,0.0
+"Elemental 34/12/5, own set",testdata/forever-ele34-bis-fullbuffs.gear.json,false,300,150,on,5000,1015.7,0.4,0.0,1015.7,0.000,24.40,0.00,0.0
+"Elemental 34/12/5, own set",testdata/forever-ele34-bis-fullbuffs.gear.json,false,600,150,on,5000,1012.8,0.3,0.0,1012.8,0.000,24.40,0.00,0.0
+"Elemental 34/12/5, Elemental set",testdata/forever-ele-bis-fullbuffs.gear.json,false,60,150,on,5000,1076.1,1.0,0.0,1076.1,0.000,25.00,0.00,0.0
+"Elemental 34/12/5, Elemental set",testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,1009.6,0.7,0.0,1009.6,0.000,24.50,0.00,0.0
+"Elemental 34/12/5, Elemental set",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,1010.5,0.4,0.0,1010.5,0.000,24.80,0.00,0.0
+"Elemental 34/12/5, Elemental set",testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,1001.9,0.3,0.0,1001.9,0.000,24.60,0.00,0.0
+"Elemental 32/0/19, Elemental set",testdata/forever-ele-bis-fullbuffs.gear.json,false,60,150,on,5000,1031.5,0.9,0.0,1031.5,0.000,24.00,0.00,0.0
+"Elemental 32/0/19, Elemental set",testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,969.0,0.6,0.0,969.0,0.000,23.00,0.00,0.0
+"Elemental 32/0/19, Elemental set",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,976.3,0.4,0.0,976.3,0.000,23.26,0.00,0.4
+"Elemental 32/0/19, Elemental set",testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,964.1,0.3,0.0,964.1,0.000,23.92,0.00,8.8
+"29/22 Flurry, bolt-chain",testdata/forever-hyb-bis-fullbuffs.gear.json,false,60,150,on,5000,941.5,1.2,239.7,701.8,0.255,15.99,8.52,0.0
+"29/22 Flurry, bolt-chain",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,912.6,0.8,234.2,678.3,0.257,16.02,8.26,0.0
+"29/22 Flurry, bolt-chain",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,902.4,0.5,229.8,672.6,0.255,16.04,8.12,0.0
+"29/22 Flurry, bolt-chain",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,901.9,0.4,228.7,673.2,0.254,16.04,8.06,0.0
+"29/22 caster-first, staff",testdata/forever-hyb-bis-fullbuffs.gear.json,false,60,150,on,5000,997.9,1.1,12.7,985.2,0.013,23.00,1.00,0.0
+"29/22 caster-first, staff",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,950.1,0.7,6.4,943.8,0.007,24.00,0.50,0.0
+"29/22 caster-first, staff",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,944.5,0.4,5.0,939.4,0.005,23.80,0.40,0.0
+"29/22 caster-first, staff",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,944.9,0.3,2.5,942.4,0.003,24.00,0.20,0.0

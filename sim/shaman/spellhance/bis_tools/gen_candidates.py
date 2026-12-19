@@ -37,9 +37,11 @@ def allowed(it, pl):
 def ep_of(stats, weights):
     hit = weights['PseudoStatSpellHitPercent'] / 10 + weights['PseudoStatMeleeHitPercent'] / 10
     crit = weights['StatMeleeCritRating'] + weights['StatSpellCritRating']
+    # Items carry one haste rating that speeds swings and casts alike, as they do hit and crit.
+    haste = weights['StatMeleeHasteRating'] + weights.get('StatSpellHasteRating', 0)
     table = {0: weights['StatStrength'], 1: weights['StatAgility'], 3: weights['StatIntellect'], 5: weights['StatSpellDamage'],
              10: weights['StatNatureDamage'], 7: weights['StatFireDamage'], 17: weights['StatAttackPower'], 20: hit, 12: hit,
-             21: crit, 13: crit, 22: weights['StatMeleeHasteRating'], 24: weights['StatExpertiseRating'],
+             21: crit, 13: crit, 22: haste, 14: haste, 15: weights.get('StatSpellPiercing', 0), 24: weights['StatExpertiseRating'],
              23: weights['StatArmorPenetration'], 34: weights['StatMP5']}
     return sum(table.get(int(k), 0) * v for k, v in stats.items())
 

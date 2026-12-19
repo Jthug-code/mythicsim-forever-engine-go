@@ -105,6 +105,11 @@ func drivePowerInfusions(char *core.Character, individual *proto.IndividualBuffs
 	})
 }
 
+// ManaTideDec15 is "Mana Tide Totem grants 25% more mana on every rank" from the 15 December 2026 hotfixes. The
+// client data the totem is built from still has the old value, so the quarter is added here. Off by default; set it
+// between sims.
+var ManaTideDec15 bool
+
 // A restoration shaman drops Mana Tide once the party has mana to refill, which
 // is 40 seconds in, or halfway through a fight shorter than that.
 func driveManaTideTotems(char *core.Character, party *proto.PartyBuffs) {
@@ -113,7 +118,13 @@ func driveManaTideTotems(char *core.Character, party *proto.PartyBuffs) {
 		initialDelay = min(char.Env.BaseDuration/2, time.Second*40)
 	})
 
-	core.NewGeneratedExternalCD(char, ManaTideTotemsAura(&char.Unit, false, 0), core.GeneratedExternalCD{
+	aura := ManaTideTotemsAura(&char.Unit, false, 0)
+	if ManaTideDec15 {
+		extra := ManaTideTotemsValue(0) * 0.25
+		aura.ApplyOnGain(func(_ *core.Aura, sim *core.Simulation) { char.AddStatDynamic(sim, stats.MP5, extra) })
+		aura.ApplyOnExpire(func(_ *core.Aura, sim *core.Simulation) { char.AddStatDynamic(sim, stats.MP5, -extra) })
+	}
+	core.NewGeneratedExternalCD(char, aura, core.GeneratedExternalCD{
 		NumSources: party.ManaTideTotems,
 		Cooldown:   ManaTideTotemsCooldown(),
 		Type:       core.CooldownTypeMana,

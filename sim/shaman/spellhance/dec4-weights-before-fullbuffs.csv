@@ -1,0 +1,17 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+8/36/7|base|0,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,986.6,0.4,700.3,286.3,0.710,4.86,24.04,0.0
+8/36/7|Attack power|100,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1006.9,0.4,720.7,286.3,0.716,4.86,24.04,0.0
+8/36/7|Strength|50,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1009.0,0.4,722.7,286.3,0.716,4.86,24.04,0.0
+8/36/7|Agility|50,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1006.9,0.4,720.1,286.8,0.715,4.88,24.20,0.0
+8/36/7|Intellect|50,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1004.7,0.4,713.3,291.4,0.710,4.86,24.05,0.0
+8/36/7|Spell power|50,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,997.1,0.4,700.3,296.8,0.702,4.86,24.04,0.0
+8/36/7|Crit rating|28,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,1005.2,0.4,716.0,289.2,0.712,4.88,24.17,0.0
+8/36/7|Hit rating|20,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,993.5,0.4,700.9,292.6,0.706,4.85,24.05,0.0
+21/30|base|0,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,909.4,0.4,625.6,283.9,0.688,4.35,22.82,0.0
+21/30|Attack power|100,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,927.8,0.4,643.9,283.9,0.694,4.35,22.82,0.0
+21/30|Strength|50,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,929.6,0.4,645.7,283.9,0.695,4.35,22.82,0.0
+21/30|Agility|50,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,927.4,0.4,643.1,284.3,0.693,4.37,22.97,0.0
+21/30|Intellect|50,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,926.1,0.4,637.4,288.7,0.688,4.35,22.83,0.0
+21/30|Spell power|50,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,919.5,0.4,625.6,293.9,0.680,4.35,22.82,0.0
+21/30|Crit rating|28,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,926.3,0.4,639.7,286.6,0.691,4.37,22.95,0.0
+21/30|Hit rating|20,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,20000,938.7,0.4,645.7,293.0,0.688,4.49,22.86,0.0
