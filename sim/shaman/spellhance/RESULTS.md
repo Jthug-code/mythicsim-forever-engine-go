@@ -2059,3 +2059,10 @@ damage stays at about 334: no second step is within reach of gear. On one target
 Lightning Bolt casts in 1.5 seconds during Lightning Mastery (2.5 base, Elemental Alacrity, Lightning Mastery) and
 Chain Lightning in 2.0. The sim lets haste shorten the global cooldown, to a floor of 1 second; if the game does
 not, haste adds nothing to bolts cast during Lightning Mastery.
+
+`TestDec19SetBonusWithHaste` (6,000 iterations) runs the five-piece bonus at 0, 10, 20, 30 and 50% haste. As a share
+of damage it barely moves: 0.9, 1.6, 1.6, 1.1 and 1.4% on one target casting bolts, and 4.0, 4.7, 5.2, 4.4 and 4.7%
+on three targets with Chain Lightning spammed during Lightning Mastery. In DPS it grows with everything else (9 to
+20 on one target, 46 to 78 on three). During Lightning Mastery a bolt casts in 1.5 seconds divided by haste, so the
+15 seconds hold 10 bolts at no haste, one more for each 10% haste, and 15 at the 50% where the cast reaches the one
+second floor.

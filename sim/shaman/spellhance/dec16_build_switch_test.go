@@ -163,3 +163,42 @@ func TestDec19HasteStacking(t *testing.T) {
 	}
 	runMatrix(t, runs, out)
 }
+
+// TestDec19SetBonusWithHaste asks whether the five-piece bonus of The Spiritcaller's Storm is worth more as haste is
+// stacked: more casts fit in each Lightning Mastery, and the bonus brings more of them. Haste rating 0, 100, 200,
+// 300 and 500 (the bolt reaches the 1 second floor at 50% during Lightning Mastery), without and with the bonus, on
+// one target casting bolts and on three with Chain Lightning spammed during Lightning Mastery.
+// $SPELLHANCE_SET_HASTE_OUT gets plain/ and five/.
+func TestDec19SetBonusWithHaste(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_SET_HASTE_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_SET_HASTE_OUT to run it")
+	}
+	iterations := matrixIterations(t)
+	defer afterDec4()()
+	buffs.ManaTideDec15 = true
+	defer func() { buffs.ManaTideDec15 = false }()
+	for _, five := range []bool{false, true} {
+		shaman.SetSpiritcallerStorm5(five)
+		var runs []run
+		for _, sc := range []struct {
+			apl     string
+			targets int
+		}{{"lb_fs_pct40", 1}, {"lb_fs_pct40_lmcl", 3}} {
+			for _, haste := range []float64{0, 100, 200, 300, 500} {
+				for _, sp := range []float64{0, 50} {
+					runs = append(runs, run{Build: build{fmt.Sprintf("%s|%d|%.0f|%.0f", sc.apl, sc.targets, haste, sp), talentsEle31416,
+						"apls/ws/" + sc.apl + ".apl.json", true}, Gear: "testdata/forever-ele35-bis-fullbuffs.gear.json", Duration: 5 * time.Minute,
+						ReactionMs: 150, Iterations: iterations, Seed: 7, Targets: sc.targets,
+						Bonus: stats.Stats{stats.SpellHasteRating: haste, stats.SpellDamage: sp}})
+				}
+			}
+		}
+		name := "plain"
+		if five {
+			name = "five"
+		}
+		runMatrix(t, runs, out+"/"+name)
+	}
+	shaman.SetSpiritcallerStorm5(false)
+}
