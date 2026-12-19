@@ -2045,3 +2045,17 @@ the cooldown off Chain Lightning, so what the bonus is worth depends on whether 
 On a lone boss Chain Lightning is a loss against Lightning Bolt in this sim, so the best single-target play keeps
 casting bolts and the bonus is worth about 14 spell power. With three targets the bonus is worth 53 to 67. The
 four-piece 14 spell power adds 9 DPS on one target; the two-piece 1% hit adds nothing on a set already at the cap.
+
+## Stacking haste, and Lightning Mastery's window (19 December)
+
+`TestDec19HasteStacking`, the 31/4/16 with full buffs for 5 minutes. In 50-point steps to +250 haste rating (25%)
+haste keeps its value: 1.2 to 1.4 spell power a point on one target casting bolts, and about the same on three
+targets with Chain Lightning, with no falling off.
+
+In 10-point steps (`SPELLHANCE_HASTE_FINE=1`, 6,000 iterations) the three-target rotation that spams Chain Lightning
+while Lightning Mastery is up shows one step: between +10 and +20 rating Chain Lightning's damage goes from 293 to
+334 DPS and the total from 1140.7 to 1169.4, as one more Chain Lightning fits in the 15 seconds. From +20 to +120 its
+damage stays at about 334: no second step is within reach of gear. On one target casting bolts there is no step.
+Lightning Bolt casts in 1.5 seconds during Lightning Mastery (2.5 base, Elemental Alacrity, Lightning Mastery) and
+Chain Lightning in 2.0. The sim lets haste shorten the global cooldown, to a floor of 1 second; if the game does
+not, haste adds nothing to bolts cast during Lightning Mastery.

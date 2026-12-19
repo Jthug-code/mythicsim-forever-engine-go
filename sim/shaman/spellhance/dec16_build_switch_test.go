@@ -127,3 +127,39 @@ func TestDec19SpiritcallerStorm(t *testing.T) {
 	}
 	shaman.SetSpiritcallerStorm5(false)
 }
+
+// TestDec19HasteStacking asks what haste is worth as it is stacked on the 31/4/16 with full buffs, and whether
+// Lightning Mastery changes that. Lightning Mastery already takes half a second off Lightning Bolt, so while it is
+// up a bolt sits near the global cooldown and more haste may add nothing. Haste rating 0 to 250 in steps of 50, on
+// one target casting bolts and on three targets with Chain Lightning (spammed during Lightning Mastery, and on
+// cooldown too), for 5 minutes. $SPELLHANCE_HASTE_OUT gets results.csv.
+func TestDec19HasteStacking(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_HASTE_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_HASTE_OUT to run the haste ladder")
+	}
+	iterations := matrixIterations(t)
+	defer afterDec4()()
+	buffs.ManaTideDec15 = true
+	defer func() { buffs.ManaTideDec15 = false }()
+	var runs []run
+	for _, sc := range []struct {
+		apl     string
+		targets int
+	}{{"lb_fs_pct40", 1}, {"lb_fs_pct40_lmcl", 3}, {"lb_fs_pct40_cl", 3}} {
+		step, top := 50, 250
+		if os.Getenv("SPELLHANCE_HASTE_FINE") != "" { // 10-point steps to 120, to see where one more cast fits in Lightning Mastery
+			step, top = 10, 120
+		}
+		for haste := 0; haste <= top; haste += step {
+			for _, extra := range []stats.Stats{{}, {stats.SpellDamage: 50}} {
+				bonus := extra
+				bonus[stats.SpellHasteRating] = float64(haste)
+				runs = append(runs, run{Build: build{fmt.Sprintf("%s|%d|%d|%.0f", sc.apl, sc.targets, haste, extra[stats.SpellDamage]), talentsEle31416,
+					"apls/ws/" + sc.apl + ".apl.json", true}, Gear: "testdata/forever-ele35-bis-fullbuffs.gear.json", Duration: 5 * time.Minute,
+					ReactionMs: 150, Iterations: iterations, Seed: 7, Targets: sc.targets, Bonus: bonus})
+			}
+		}
+	}
+	runMatrix(t, runs, out)
+}
