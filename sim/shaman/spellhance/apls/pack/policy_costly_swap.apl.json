@@ -1,0 +1,3072 @@
+{
+ "type": "TypeAPL",
+ "prepullActions": [
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 25361
+     }
+    }
+   },
+   "doAtValue": {
+    "const": {
+     "val": "-4.5s"
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 25359
+     }
+    }
+   },
+   "doAtValue": {
+    "const": {
+     "val": "-3s"
+    }
+   }
+  }
+ ],
+ "priorityList": [
+  {
+   "action": {
+    "autocastOtherCooldowns": {}
+   }
+  },
+  {
+   "action": {
+    "itemSwap": {
+     "swapSet": "Swap1"
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "not": {
+         "val": {
+          "activeItemSwapSet": {
+           "swapSet": "Swap1"
+          }
+         }
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLt",
+            "lhs": {
+             "currentManaPercent": {}
+            },
+            "rhs": {
+             "const": {
+              "val": "0.2"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLt",
+            "lhs": {
+             "max": {
+              "vals": [
+               {
+                "max": {
+                 "vals": [
+                  {
+                   "max": {
+                    "vals": [
+                     {
+                      "max": {
+                       "vals": [
+                        {
+                         "currentHealthPercent": {
+                          "sourceUnit": {
+                           "type": "Target",
+                           "index": 0
+                          }
+                         }
+                        },
+                        {
+                         "currentHealthPercent": {
+                          "sourceUnit": {
+                           "type": "Target",
+                           "index": 1
+                          }
+                         }
+                        }
+                       ]
+                      }
+                     },
+                     {
+                      "currentHealthPercent": {
+                       "sourceUnit": {
+                        "type": "Target",
+                        "index": 2
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  },
+                  {
+                   "currentHealthPercent": {
+                    "sourceUnit": {
+                     "type": "Target",
+                     "index": 3
+                    }
+                   }
+                  }
+                 ]
+                }
+               },
+               {
+                "currentHealthPercent": {
+                 "sourceUnit": {
+                  "type": "Target",
+                  "index": 4
+                 }
+                }
+               }
+              ]
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0.1"
+             }
+            }
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "itemSwap": {
+     "swapSet": "Main"
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "activeItemSwapSet": {
+         "swapSet": "Swap1"
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentManaPercent": {}
+         },
+         "rhs": {
+          "const": {
+           "val": "0.5"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "max": {
+           "vals": [
+            {
+             "max": {
+              "vals": [
+               {
+                "max": {
+                 "vals": [
+                  {
+                   "max": {
+                    "vals": [
+                     {
+                      "currentHealthPercent": {
+                       "sourceUnit": {
+                        "type": "Target",
+                        "index": 0
+                       }
+                      }
+                     },
+                     {
+                      "currentHealthPercent": {
+                       "sourceUnit": {
+                        "type": "Target",
+                        "index": 1
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  },
+                  {
+                   "currentHealthPercent": {
+                    "sourceUnit": {
+                     "type": "Target",
+                     "index": 2
+                    }
+                   }
+                  }
+                 ]
+                }
+               },
+               {
+                "currentHealthPercent": {
+                 "sourceUnit": {
+                  "type": "Target",
+                  "index": 3
+                 }
+                }
+               }
+              ]
+             }
+            },
+            {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 4
+              }
+             }
+            }
+           ]
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0.1"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "math": {
+           "op": "OpAdd",
+           "lhs": {
+            "math": {
+             "op": "OpAdd",
+             "lhs": {
+              "math": {
+               "op": "OpAdd",
+               "lhs": {
+                "math": {
+                 "op": "OpAdd",
+                 "lhs": {
+                  "currentHealthPercent": {
+                   "sourceUnit": {
+                    "type": "Target",
+                    "index": 0
+                   }
+                  }
+                 },
+                 "rhs": {
+                  "currentHealthPercent": {
+                   "sourceUnit": {
+                    "type": "Target",
+                    "index": 1
+                   }
+                  }
+                 }
+                }
+               },
+               "rhs": {
+                "currentHealthPercent": {
+                 "sourceUnit": {
+                  "type": "Target",
+                  "index": 2
+                 }
+                }
+               }
+              }
+             },
+             "rhs": {
+              "currentHealthPercent": {
+               "sourceUnit": {
+                "type": "Target",
+                "index": 3
+               }
+              }
+             }
+            }
+           },
+           "rhs": {
+            "currentHealthPercent": {
+             "sourceUnit": {
+              "type": "Target",
+              "index": 4
+             }
+            }
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "1.0"
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "changeTarget": {
+     "newTarget": {
+      "type": "Target",
+      "index": 0
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "not": {
+         "val": {
+          "activeItemSwapSet": {
+           "swapSet": "Swap1"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "auraIsActive": {
+           "sourceUnit": {
+            "type": "CurrentTarget"
+           },
+           "auraId": {
+            "spellId": 17364
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGt",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 0
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 0
+           }
+          }
+         },
+         "rhs": {
+          "math": {
+           "op": "OpAdd",
+           "lhs": {
+            "currentHealthPercent": {
+             "sourceUnit": {
+              "type": "CurrentTarget"
+             }
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "0.1"
+            }
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 0
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 1
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 0
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 2
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 0
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 3
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 0
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 4
+           }
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "changeTarget": {
+     "newTarget": {
+      "type": "Target",
+      "index": 1
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "not": {
+         "val": {
+          "activeItemSwapSet": {
+           "swapSet": "Swap1"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "auraIsActive": {
+           "sourceUnit": {
+            "type": "CurrentTarget"
+           },
+           "auraId": {
+            "spellId": 17364
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGt",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 1
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 1
+           }
+          }
+         },
+         "rhs": {
+          "math": {
+           "op": "OpAdd",
+           "lhs": {
+            "currentHealthPercent": {
+             "sourceUnit": {
+              "type": "CurrentTarget"
+             }
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "0.1"
+            }
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 1
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 0
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 1
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 2
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 1
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 3
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 1
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 4
+           }
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "changeTarget": {
+     "newTarget": {
+      "type": "Target",
+      "index": 2
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "not": {
+         "val": {
+          "activeItemSwapSet": {
+           "swapSet": "Swap1"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "auraIsActive": {
+           "sourceUnit": {
+            "type": "CurrentTarget"
+           },
+           "auraId": {
+            "spellId": 17364
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGt",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 2
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 2
+           }
+          }
+         },
+         "rhs": {
+          "math": {
+           "op": "OpAdd",
+           "lhs": {
+            "currentHealthPercent": {
+             "sourceUnit": {
+              "type": "CurrentTarget"
+             }
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "0.1"
+            }
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 2
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 0
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 2
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 1
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 2
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 3
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 2
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 4
+           }
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "changeTarget": {
+     "newTarget": {
+      "type": "Target",
+      "index": 3
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "not": {
+         "val": {
+          "activeItemSwapSet": {
+           "swapSet": "Swap1"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "auraIsActive": {
+           "sourceUnit": {
+            "type": "CurrentTarget"
+           },
+           "auraId": {
+            "spellId": 17364
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGt",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 3
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 3
+           }
+          }
+         },
+         "rhs": {
+          "math": {
+           "op": "OpAdd",
+           "lhs": {
+            "currentHealthPercent": {
+             "sourceUnit": {
+              "type": "CurrentTarget"
+             }
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "0.1"
+            }
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 3
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 0
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 3
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 1
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 3
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 2
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 3
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 4
+           }
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "changeTarget": {
+     "newTarget": {
+      "type": "Target",
+      "index": 4
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "not": {
+         "val": {
+          "activeItemSwapSet": {
+           "swapSet": "Swap1"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "auraIsActive": {
+           "sourceUnit": {
+            "type": "CurrentTarget"
+           },
+           "auraId": {
+            "spellId": 17364
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGt",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 4
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 4
+           }
+          }
+         },
+         "rhs": {
+          "math": {
+           "op": "OpAdd",
+           "lhs": {
+            "currentHealthPercent": {
+             "sourceUnit": {
+              "type": "CurrentTarget"
+             }
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "0.1"
+            }
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 4
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 0
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 4
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 1
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 4
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 2
+           }
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 4
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 3
+           }
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "changeTarget": {
+     "newTarget": {
+      "type": "Target",
+      "index": 0
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "activeItemSwapSet": {
+         "swapSet": "Swap1"
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGt",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 0
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpLe",
+         "lhs": {
+          "math": {
+           "op": "OpAdd",
+           "lhs": {
+            "currentHealthPercent": {
+             "sourceUnit": {
+              "type": "Target",
+              "index": 0
+             }
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "0.1"
+            }
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "CurrentTarget"
+           }
+          }
+         }
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 1
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 0
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 1
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 2
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 0
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 2
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 3
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 0
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 3
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 4
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 0
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 4
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "changeTarget": {
+     "newTarget": {
+      "type": "Target",
+      "index": 1
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "activeItemSwapSet": {
+         "swapSet": "Swap1"
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGt",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 1
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpLe",
+         "lhs": {
+          "math": {
+           "op": "OpAdd",
+           "lhs": {
+            "currentHealthPercent": {
+             "sourceUnit": {
+              "type": "Target",
+              "index": 1
+             }
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "0.1"
+            }
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "CurrentTarget"
+           }
+          }
+         }
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 0
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 1
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 0
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 2
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 1
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 2
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 3
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 1
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 3
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 4
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 1
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 4
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "changeTarget": {
+     "newTarget": {
+      "type": "Target",
+      "index": 2
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "activeItemSwapSet": {
+         "swapSet": "Swap1"
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGt",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 2
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpLe",
+         "lhs": {
+          "math": {
+           "op": "OpAdd",
+           "lhs": {
+            "currentHealthPercent": {
+             "sourceUnit": {
+              "type": "Target",
+              "index": 2
+             }
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "0.1"
+            }
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "CurrentTarget"
+           }
+          }
+         }
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 0
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 2
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 0
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 1
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 2
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 1
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 3
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 2
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 3
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 4
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 2
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 4
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "changeTarget": {
+     "newTarget": {
+      "type": "Target",
+      "index": 3
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "activeItemSwapSet": {
+         "swapSet": "Swap1"
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGt",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 3
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpLe",
+         "lhs": {
+          "math": {
+           "op": "OpAdd",
+           "lhs": {
+            "currentHealthPercent": {
+             "sourceUnit": {
+              "type": "Target",
+              "index": 3
+             }
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "0.1"
+            }
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "CurrentTarget"
+           }
+          }
+         }
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 0
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 3
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 0
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 1
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 3
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 1
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 2
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 3
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 2
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 4
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 3
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 4
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "changeTarget": {
+     "newTarget": {
+      "type": "Target",
+      "index": 4
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "activeItemSwapSet": {
+         "swapSet": "Swap1"
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGt",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 4
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpLe",
+         "lhs": {
+          "math": {
+           "op": "OpAdd",
+           "lhs": {
+            "currentHealthPercent": {
+             "sourceUnit": {
+              "type": "Target",
+              "index": 4
+             }
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "0.1"
+            }
+           }
+          }
+         },
+         "rhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "CurrentTarget"
+           }
+          }
+         }
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 0
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 4
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 0
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 1
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 4
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 1
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 2
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 4
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 2
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 3
+              }
+             }
+            },
+            "rhs": {
+             "const": {
+              "val": "0"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpLe",
+            "lhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 4
+              }
+             }
+            },
+            "rhs": {
+             "currentHealthPercent": {
+              "sourceUnit": {
+               "type": "Target",
+               "index": 3
+              }
+             }
+            }
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 17364
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 10587
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "numberTargets": {}
+         },
+         "rhs": {
+          "const": {
+           "val": "2"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpLe",
+         "lhs": {
+          "totemRemainingTime": {
+           "totemType": "Fire"
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0s"
+          }
+         }
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "not": {
+            "val": {
+             "activeItemSwapSet": {
+              "swapSet": "Swap1"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpGe",
+            "lhs": {
+             "currentManaPercent": {}
+            },
+            "rhs": {
+             "const": {
+              "val": "0.5"
+             }
+            }
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 10438
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "cmp": {
+         "op": "OpLe",
+         "lhs": {
+          "totemRemainingTime": {
+           "totemType": "Fire"
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0s"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "cmp": {
+           "op": "OpGe",
+           "lhs": {
+            "numberTargets": {}
+           },
+           "rhs": {
+            "const": {
+             "val": "2"
+            }
+           }
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 25361
+     }
+    },
+    "condition": {
+     "cmp": {
+      "op": "OpLe",
+      "lhs": {
+       "totemRemainingTime": {
+        "totemType": "Earth"
+       }
+      },
+      "rhs": {
+       "const": {
+        "val": "0s"
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 25359
+     }
+    },
+    "condition": {
+     "cmp": {
+      "op": "OpLe",
+      "lhs": {
+       "totemRemainingTime": {
+        "totemType": "Air"
+       }
+      },
+      "rhs": {
+       "const": {
+        "val": "0s"
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 408345
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "numberTargets": {}
+         },
+         "rhs": {
+          "const": {
+           "val": "2"
+          }
+         }
+        }
+       },
+       {
+        "or": {
+         "vals": [
+          {
+           "not": {
+            "val": {
+             "activeItemSwapSet": {
+              "swapSet": "Swap1"
+             }
+            }
+           }
+          },
+          {
+           "cmp": {
+            "op": "OpGe",
+            "lhs": {
+             "currentManaPercent": {}
+            },
+            "rhs": {
+             "const": {
+              "val": "0.5"
+             }
+            }
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 29228
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "CurrentTarget"
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0.15"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "dotIsActive": {
+           "spellId": {
+            "spellId": 29228
+           }
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 29228
+     },
+     "target": {
+      "type": "Target",
+      "index": 0
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 0
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0.15"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "dotIsActive": {
+           "spellId": {
+            "spellId": 29228
+           },
+           "targetUnit": {
+            "type": "Target",
+            "index": 0
+           }
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 29228
+     },
+     "target": {
+      "type": "Target",
+      "index": 1
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 1
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0.15"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "dotIsActive": {
+           "spellId": {
+            "spellId": 29228
+           },
+           "targetUnit": {
+            "type": "Target",
+            "index": 1
+           }
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 29228
+     },
+     "target": {
+      "type": "Target",
+      "index": 2
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 2
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0.15"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "dotIsActive": {
+           "spellId": {
+            "spellId": 29228
+           },
+           "targetUnit": {
+            "type": "Target",
+            "index": 2
+           }
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 29228
+     },
+     "target": {
+      "type": "Target",
+      "index": 3
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 3
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0.15"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "dotIsActive": {
+           "spellId": {
+            "spellId": 29228
+           },
+           "targetUnit": {
+            "type": "Target",
+            "index": 3
+           }
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 29228
+     },
+     "target": {
+      "type": "Target",
+      "index": 4
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "Target",
+            "index": 4
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0.15"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "dotIsActive": {
+           "spellId": {
+            "spellId": 29228
+           },
+           "targetUnit": {
+            "type": "Target",
+            "index": 4
+           }
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 10605
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentTime": {}
+         },
+         "rhs": {
+          "const": {
+           "val": "3.0s"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "CurrentTarget"
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0.1"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "activeItemSwapSet": {
+           "swapSet": "Swap1"
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "action": {
+    "castSpell": {
+     "spellId": {
+      "spellId": 15208
+     }
+    },
+    "condition": {
+     "and": {
+      "vals": [
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentTime": {}
+         },
+         "rhs": {
+          "const": {
+           "val": "3.0s"
+          }
+         }
+        }
+       },
+       {
+        "cmp": {
+         "op": "OpGe",
+         "lhs": {
+          "currentHealthPercent": {
+           "sourceUnit": {
+            "type": "CurrentTarget"
+           }
+          }
+         },
+         "rhs": {
+          "const": {
+           "val": "0.1"
+          }
+         }
+        }
+       },
+       {
+        "not": {
+         "val": {
+          "activeItemSwapSet": {
+           "swapSet": "Swap1"
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

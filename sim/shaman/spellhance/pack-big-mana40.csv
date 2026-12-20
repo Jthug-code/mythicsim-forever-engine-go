@@ -1,0 +1,57 @@
+run,health,fights,clears,mean clear s,sd,mana at clear %,wasted hard casts per fight,wasted cast seconds per fight
+page rotation; caster-first 29/22,23667,3000,3000,129.69,8.70,27.9,0.215,0.43
+page rotation; Flurry 3 / Ancestral Knowledge 2,23667,3000,3000,131.58,8.54,29.4,0.148,0.30
+policy | Flurry 3,23667,3000,3000,113.13,14.89,15.8,0.000,0.00
+policy | caster-first,23667,3000,3000,115.67,14.86,17.4,0.000,0.00
+policy_costly_swap | Flurry 3,23667,3000,3000,113.35,15.35,16.4,0.000,0.00
+policy_costly_swap | caster-first,23667,3000,3000,115.37,14.89,17.1,0.000,0.00
+policy_floor00 | Flurry 3,23667,3000,3000,113.13,14.89,15.8,0.000,0.00
+policy_floor00 | caster-first,23667,3000,3000,115.67,14.86,17.4,0.000,0.00
+policy_floor05 | Flurry 3,23667,3000,3000,113.13,14.89,15.8,0.000,0.00
+policy_floor05 | caster-first,23667,3000,3000,115.67,14.86,17.4,0.000,0.00
+policy_floor20 | Flurry 3,23667,3000,3000,113.13,14.89,15.8,0.000,0.00
+policy_floor20 | caster-first,23667,3000,3000,115.67,14.86,17.4,0.000,0.00
+policy_floor30 | Flurry 3,23667,3000,3000,113.09,15.08,15.9,0.000,0.00
+policy_floor30 | caster-first,23667,3000,3000,115.47,15.34,17.7,0.000,0.00
+policy_fsmin00 | Flurry 3,23667,3000,3000,114.24,15.46,17.3,0.000,0.00
+policy_fsmin00 | caster-first,23667,3000,3000,116.12,14.87,16.7,0.000,0.00
+policy_fsmin30 | Flurry 3,23667,3000,3000,117.86,14.46,25.5,0.000,0.00
+policy_fsmin30 | caster-first,23667,3000,3000,122.65,14.18,32.3,0.000,0.00
+policy_keep_casting | Flurry 3,23667,3000,3000,113.13,14.89,15.8,0.000,0.00
+policy_keep_casting | caster-first,23667,3000,3000,115.67,14.86,17.4,0.000,0.00
+policy_mana10_35 | Flurry 3,23667,3000,3000,107.50,16.11,10.9,0.000,0.00
+policy_mana10_35 | caster-first,23667,3000,3000,107.40,16.20,10.3,0.000,0.00
+policy_mana30_60 | Flurry 3,23667,3000,3000,119.20,13.90,22.8,0.000,0.00
+policy_mana30_60 | caster-first,23667,3000,3000,121.88,13.17,26.2,0.000,0.00
+policy_mana40_70 | Flurry 3,23667,3000,3000,127.22,12.79,35.6,0.000,0.00
+policy_mana40_70 | caster-first,23667,3000,3000,131.18,12.88,38.4,0.000,0.00
+policy_nobias | Flurry 3,23667,3000,3000,119.41,13.58,22.4,0.003,0.01
+policy_nobias | caster-first,23667,3000,3000,122.94,13.65,26.1,0.011,0.02
+policy_nofs | Flurry 3,23667,3000,3000,122.15,15.47,28.4,0.000,0.00
+policy_nofs | caster-first,23667,3000,3000,125.68,15.99,31.0,0.000,0.00
+policy_noground | Flurry 3,23667,3000,3000,125.94,13.04,32.5,0.000,0.00
+policy_noground | caster-first,23667,3000,3000,130.92,12.50,34.9,0.000,0.00
+policy_noground_nobias_noswap | Flurry 3,23667,3000,3000,121.50,12.52,20.9,0.032,0.06
+policy_noground_nobias_noswap | caster-first,23667,3000,3000,122.53,11.76,21.9,0.050,0.10
+policy_nomelee | Flurry 3,23667,3000,3000,113.13,14.89,15.8,0.000,0.00
+policy_nomelee | caster-first,23667,3000,3000,115.67,14.86,17.4,0.000,0.00
+policy_noswap | Flurry 3,23667,3000,3000,100.88,17.24,7.0,0.027,0.05
+policy_noswap | caster-first,23667,3000,3000,97.35,16.54,4.8,0.017,0.03
+policy_noswap_novamana50 | Flurry 3,23667,3000,3000,93.44,14.07,3.4,0.024,0.05
+policy_noswap_novamana50 | caster-first,23667,3000,3000,94.33,13.58,3.1,0.024,0.05
+policy_novamana50 | Flurry 3,23667,3000,3000,105.83,14.75,9.3,0.000,0.00
+policy_novamana50 | caster-first,23667,3000,3000,107.37,13.55,8.6,0.000,0.00
+policy_nowait | Flurry 3,23667,3000,3000,113.13,14.89,15.8,0.000,0.00
+policy_nowait | caster-first,23667,3000,3000,115.67,14.86,17.4,0.000,0.00
+policy_open12 | Flurry 3,23667,3000,3000,115.77,15.88,19.8,0.000,0.00
+policy_open12 | caster-first,23667,3000,3000,118.98,14.39,21.0,0.000,0.00
+policy_open12_noswap | Flurry 3,23667,3000,3000,104.42,17.09,9.8,0.040,0.08
+policy_open12_noswap | caster-first,23667,3000,3000,106.57,16.03,10.5,0.047,0.09
+policy_open20 | Flurry 3,23667,3000,3000,114.00,14.92,20.0,0.000,0.00
+policy_open20 | caster-first,23667,3000,3000,117.66,14.62,21.0,0.000,0.00
+policy_wait45 | Flurry 3,23667,3000,3000,113.13,14.89,15.8,0.000,0.00
+policy_wait45 | caster-first,23667,3000,3000,115.67,14.86,17.4,0.000,0.00
+policy_wait70 | Flurry 3,23667,3000,3000,112.84,15.15,15.7,0.000,0.00
+policy_wait70 | caster-first,23667,3000,3000,114.02,16.19,17.6,0.000,0.00
+policy_wait90 | Flurry 3,23667,3000,3000,116.55,15.43,19.2,0.000,0.00
+policy_wait90 | caster-first,23667,3000,3000,117.41,16.66,20.3,0.000,0.00

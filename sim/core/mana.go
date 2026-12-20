@@ -387,6 +387,10 @@ func (mb *manaBar) reset() {
 	}
 
 	mb.currentMana = mb.unit.MaxMana()
+	if MobDeath != nil && MobDeath.StartMana > 0 && mb.unit.Type == PlayerUnit {
+		// A pack pulled with the mana the last one left (see MobDeathConfig).
+		mb.currentMana *= MobDeath.StartMana
+	}
 
 	mb.manaRegenMultiplier = 1.0
 	mb.spiritRegenAttribution = nil

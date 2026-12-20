@@ -241,10 +241,17 @@ func NewTarget(options *proto.Target, targetIndex int32) *Target {
 		target.AI = preset.AI()
 	}
 
+	target.mobDeathSetup()
+
 	return target
 }
 
 func (target *Target) Reset(sim *Simulation) {
+	if MobDeath != nil && !target.IsEnabled() {
+		// A pack mob that died last iteration is back for this one.
+		target.enabled = true
+		sim.Encounter.addActiveTarget(target)
+	}
 	target.Unit.reset(sim, nil)
 	target.CurrentTarget = target.defaultTarget
 

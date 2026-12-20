@@ -484,6 +484,10 @@ func (spell *Spell) CalcAndDealOutcome(sim *Simulation, target *Unit, outcomeApp
 
 // Applies the fully computed spell result to the sim.
 func (spell *Spell) dealDamageInternal(sim *Simulation, isPeriodic bool, result *SpellResult) {
+	if spell.mobDeathSkips(result) {
+		spell.DisposeResult(result)
+		return
+	}
 	isPartialResist := result.DidResist()
 
 	if sim.CurrentTime >= 0 {
@@ -552,6 +556,8 @@ func (spell *Spell) dealDamageInternal(sim *Simulation, isPeriodic bool, result 
 		}
 	}
 
+	spell.mobDeathDamage(sim, result)
+
 	spell.DisposeResult(result)
 }
 func (spell *Spell) DealDamage(sim *Simulation, result *SpellResult) {
@@ -580,6 +586,9 @@ func (spell *Spell) aoeIteration(sim *Simulation, outcomeApplier OutcomeApplier,
 	spell.resultSlice = spell.resultSlice[:0]
 
 	for _, aoeTarget := range sim.Encounter.ActiveTargetUnits {
+		if mobDeathOutOfReach(sim, spell, aoeTarget) {
+			continue
+		}
 		baseDamage := baseDamageCalculator(sim, spell)
 		spell.resultSlice = append(spell.resultSlice, singleResultCalculator(sim, aoeTarget, baseDamage, outcomeApplier))
 	}

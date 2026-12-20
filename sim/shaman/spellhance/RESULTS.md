@@ -3,6 +3,66 @@
 All single target (`MakeSingleTargetEncounter`, no duration variation), 10,000 iterations per row, seed 7, using the
 measured swing rule. Engine: `mythicsim/oct21-release` (62b7445d1c) plus this branch.
 
+## Pack fights with mortal mobs (20 December 2026)
+
+Every run above fights targets that never die. `core.MobDeath` (`sim/core/mob_death.go`, off unless a test sets it) gives
+each target a health pool the player's damage drains; a dead mob leaves the target list, a hard cast still in flight at
+it is lost, and the fight ends when the last one falls. Runs that do not set it are unchanged (`go test ./sim/core/
+./sim/shaman/...` passes). `TestPackFights` runs the comparison; `apls/gen_pack_apls.py` writes the rotations in
+`apls/pack/`; the CSVs are `pack-*.csv`.
+
+**Setup.** Caster-first 29/22 (`talents2922Convection`, Ancestral Knowledge 5, Flurry 0) against the same build with
+three points moved back: Ancestral Knowledge 2, Flurry 3 (`talents2922Flurry3`). Forever hybrid BiS set, Jin'do's
+Judgement, Windfury Totem as the air totem, light buffs, 3,000 iterations per row, seed 7 on every row. Five mobs at
+7,889 health each, the health at which the page's rotation (`caster_no_ss_cl`) clears them in 45.0 s. The swap set is
+Grand Marshal's Sunderer (3.8 speed, Crusader). Numbers are the mean seconds to kill all five, so lower is better.
+A "3x" fight has three times the health (about 123 s for the page's rotation) and is where mana runs short.
+
+**The policy** (`policy`): Stormstrike on the primary target, Magma Totem and Fire Nova while the pack is on the tank,
+Flame Shock on every mob above 15% health (current target first), then Lightning Bolt and Chain Lightning at the
+healthiest mob, moving once another is 10% healthier and never off a Stormstrike debuff that is still waiting for its
+bolt. No hard cast at a mob under 10% health, and a swap to the two-hander for cleanup (every mob under 10%) or under
+20% mana, back at 50% mana. Hard casts wait for 3 s of repositioning (it never binds: the opening instants take 5 s).
+
+| Run | Pack, all in reach | Reach 2 mobs from 8 s | Reach 1 mob from 0 s | 3x | 3x, reach 2 from 8 s | 3x, 40% mana | 3x, 40% mana, reach 2 |
+|---|---|---|---|---|---|---|---|
+| Page rotation, caster-first | 45.2 | 45.2 | 45.2 | 122.3 | 122.3 | 129.7 | 129.7 |
+| Page rotation, Flurry 3 / AK 2 | 45.5 | 45.5 | 45.5 | 122.8 | 122.8 | 131.6 | 131.6 |
+| Policy, caster-first | 25.0 | 31.8 | 39.0 | 71.1 | 99.1 | 115.7 | 141.2 |
+| Policy, Flurry 3 / AK 2 | 25.0 | 31.4 | 38.9 | 70.7 | 100.2 | 113.1 | 137.8 |
+| Policy, no swap, Flurry 3 | 24.8 | 31.1 | 38.5 | 69.4 | 94.7 | 100.9 | 134.3 |
+| Policy, magma and nova only in the first 12 s, no swap | 26.7 | 31.5 | 37.6 | 92.1 | 100.7 | 104.4 | 121.3 |
+| Policy, no swap, Fire Nova only above 50% mana | 24.8 | 31.1 | 38.5 | 73.8 | 94.2 | 93.4 | 121.5 |
+
+"Reach" limits Magma Totem and Fire Nova to the first mobs by index from that time on (the sim otherwise hits every
+live mob); it is how the limited radius shows. The other rows are in the CSVs.
+
+- **The three points change nothing measurable.** 45.2 vs 45.5 s on the page's rotation, 25.0 vs 25.0 on the policy,
+  122.3 vs 122.8 on the long fight. Ancestral Knowledge's intellect and Flurry's haste cancel for a build that casts.
+- **Most of the gain is Stormstrike, Magma Totem and Fire Nova, and it depends on the radius.** The policy without
+  them (`policy_noground`) clears in 35.8 s; with them 25.0 s while the pack stands in reach, 31.4 s once it spreads to
+  two mobs after 8 s, 38.9 s if only one is in reach from the start. The page's rotation casts none of them.
+- **Casting at the healthiest mob is worth 4 to 8 s on one pack and 11 to 25 s on the long fight** (`policy_nobias`: 29.1, 39.5, 45.2 against 25.0, 31.4, 38.9 on the pack; 82.2 and 125.0 against 70.7 and 100.2 on the 3x).
+- **The "will it land" rule saves casts, not time.** Hard casts lost to a dying mob drop from 0.52 per fight (page) to
+  0.14 (policy) and 0.03 at a 30% floor, but each higher floor costs clear time: floor 5% 25.0, 10% 25.0, 20% 25.4,
+  30% 26.3 s. A floor of 5 to 10% is as fast as any.
+- **Flame Shock on every mob helps only when mana is short.** No difference in the one-pack fights (24.8 against
+  25.0 s); 7% faster in the 3x fight at 40% mana (113.1 against 122.2 s without).
+- **Swapping to the two-hander for cleanup changes nothing** (it happens in the last second), and **swapping for mana
+  costs time**: in the 3x fights at 40% mana, 113.1 s with the swap rules against 100.9 s casting on. The melee phase
+  only ends at 50% mana and Sunderer's swings do less than the instants and bolts it gives up. The cost of the swap
+  GCD (`policy_costly_swap`) is 0.2 s, because the swaps are rare.
+- **In the long, low-mana fights the ground spells are the problem.** Fire Nova at 375 mana and Magma Totem at 650
+  empty the bar for hits that miss once the pack has spread. Keeping Magma Totem and Fire Nova to the opening, or
+  Fire Nova to above 50% mana, is the fastest there without the swap (121.3 and 121.5 s against 137.8 s with the
+  full policy).
+
+**Limits.** Mobs never move: reach is a stand-in for the totem's radius, not a position model. Earthbind Totem is not
+castable in the sim, so the root before the first Chain Lightning costs nothing here, and a longer repositioning
+(`policy_wait70`, 7 s) costs 3 s on one pack (28.1 against 25.0 s). A mob's "will it land" is a health floor, not a
+time-to-die estimate. Damage taken and the healer are not modelled: a pack that dies sooner is also a pack that deals
+less damage, and the tank's threat is assumed to hold. One buff level and one gear set.
+
 **Run 8 is the current state for Enhancement and 29/22**, in its own `nov10-*.csv` files at 5,000 iterations per row. Run 7's CSVs are untouched and still describe the 2 November numbers.
 
 **Run 7 is the state before the 10 November hotfix.** Every CSV except `results-run1.csv` now holds run 7's numbers; run 6's are in git
