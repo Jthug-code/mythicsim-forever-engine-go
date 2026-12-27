@@ -315,3 +315,38 @@ func TestDec19SpellhancePackWeights(t *testing.T) {
 	}
 	runMatrix(t, runs, out)
 }
+
+// TestDec27Flasks asks which flask an Enhancement shaman should drink on the 13/33/5 (the page's build): Flask of
+// Supreme Power (+150 spell power anywhere) or Flask of Natural Aggression (+30 Stamina, and 2% crit only in Mount
+// Hyjal, Hyjal Summit and the Barrow Deeps). One, three and five targets for 5 minutes with full buffs, instants only
+// on one target and Chain Lightning on cooldown on packs. $SPELLHANCE_FLASK_OUT gets <targets>/.
+func TestDec27Flasks(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_FLASK_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_FLASK_OUT to run it")
+	}
+	iterations := matrixIterations(t)
+	defer afterDec4()()
+	buffs.ManaTideDec15 = true
+	defer func() { buffs.ManaTideDec15 = false }()
+	flasks := []struct {
+		name  string
+		bonus stats.Stats
+	}{
+		{"none", stats.Stats{}},
+		{"Supreme Power", stats.Stats{stats.SpellDamage: 150}},
+		{"Natural Aggression", stats.Stats{stats.SpellCritRating: 28, stats.MeleeCritRating: 28}},
+	}
+	for _, targets := range []int{1, 3, 5} {
+		apl := "melee_free"
+		if targets > 1 {
+			apl = "melee_cl_aoe"
+		}
+		var runs []run
+		for _, f := range flasks {
+			runs = append(runs, run{Build: build{f.name, talents13335EDev, "apls/" + apl + ".apl.json", false}, Gear: "testdata/forever-mw13335-bis-fullbuffs.gear.json",
+				Duration: 5 * time.Minute, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: "own", Targets: targets, Bonus: f.bonus})
+		}
+		runMatrix(t, runs, fmt.Sprintf("%s/%d", out, targets))
+	}
+}

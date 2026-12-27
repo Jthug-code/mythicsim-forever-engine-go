@@ -2091,3 +2091,16 @@ gear page's bolts-and-shocks rotation with Chain Lightning on cooldown (1170.5 D
 Lightning; the build has no Lightning Mastery). One spell power is 0.67 DPS. Per point: Spell Penetration 2.79, hit
 2.01, haste 1.44 (over 100 rating), crit 0.88, Intellect 0.62; mana per 5 sec, Strength, Agility and attack power
 nothing.
+
+## Flask of Supreme Power against Flask of Natural Aggression, Enhancement (27 December)
+
+`TestDec27Flasks`, 8,000 iterations, the 13/33/5 on its best-in-slot set with full buffs for 5 minutes (instants only
+on one target, Chain Lightning on cooldown on three and five). Supreme Power is +150 spell power anywhere. Natural
+Aggression is +30 Stamina and 2% crit, but only in Mount Hyjal, Hyjal Summit and the Barrow Deeps (Wowhead's tooltip);
+it is run as 2% spell and melee crit and the Stamina is not counted.
+
+| Targets | No flask | Supreme Power | Natural Aggression |
+| --- | --- | --- | --- |
+| 1 | 1107.4 | 1152.6 (+4.1%) | 1127.3 (+1.8%) |
+| 3 | 1211.4 | 1281.8 (+5.8%) | 1230.2 (+1.5%) |
+| 5 | 1371.5 | 1458.2 (+6.3%) | 1391.2 (+1.4%) |
