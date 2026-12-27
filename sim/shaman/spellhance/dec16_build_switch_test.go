@@ -350,3 +350,44 @@ func TestDec27Flasks(t *testing.T) {
 		runMatrix(t, runs, fmt.Sprintf("%s/%d", out, targets))
 	}
 }
+
+// Jesse's two Enhancement builds of 27 December: the 8/33/10 he plays (Convection, Tidal Focus, Mindfulness) and the
+// 18/33/0 he is weighing (Concussion, Call of Flame, Trial by Fire, Elemental Alacrity, no Restoration).
+const (
+	talentsEnh8_33_10 = "503-052030311051212151-053002"
+	talentsEnh18_33_0 = "05303310201-052030311051212151"
+	// The middle option: no Trial by Fire (it needs 15 Elemental points above it), so Tidal Focus's 5% hit stays and the
+	// Elemental points go to Concussion, Elemental Devastation, Call of Flame and two of Elemental Alacrity.
+	talentsEnh13_33_5 = "053023-052030311051212151-5"
+)
+
+// TestDec27EnhBuilds runs both on the Enhancement best-in-slot set with full buffs for 5 minutes, on one target
+// (instants only), three and five targets (instants with Magma Totem and Fire Nova, and with Chain Lightning on
+// cooldown as well). The 18/33/0 loses Tidal Focus's 5% hit, so it is run as it stands and with 50 hit rating found
+// in gear. $SPELLHANCE_ENH_BUILDS_OUT gets <targets>/.
+func TestDec27EnhBuilds(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_ENH_BUILDS_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_ENH_BUILDS_OUT to run it")
+	}
+	iterations := matrixIterations(t)
+	defer afterDec4()()
+	for _, targets := range []int{1, 3, 5} {
+		rotations := [][2]string{{"instants", "melee_free"}}
+		if targets > 1 {
+			rotations = [][2]string{{"instants and totems", "melee_free_aoe"}, {"with Chain Lightning", "melee_cl_aoe"}}
+		}
+		var runs []run
+		for _, rot := range rotations {
+			for _, b := range []struct {
+				name, talents string
+				hit           float64
+			}{{"8/33/10", talentsEnh8_33_10, 0}, {"13/33/5", talentsEnh13_33_5, 0}, {"18/33/0", talentsEnh18_33_0, 0}, {"18/33/0 +50 hit", talentsEnh18_33_0, 50}} {
+				runs = append(runs, run{Build: build{b.name + ", " + rot[0], b.talents, "apls/" + rot[1] + ".apl.json", false}, Gear: foreverBisGear(),
+					Duration: 5 * time.Minute, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: "own", Targets: targets,
+					Bonus: stats.Stats{stats.SpellHitRating: b.hit, stats.MeleeHitRating: b.hit}})
+			}
+		}
+		runMatrix(t, runs, fmt.Sprintf("%s/%d", out, targets))
+	}
+}

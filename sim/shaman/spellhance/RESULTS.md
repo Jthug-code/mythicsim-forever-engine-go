@@ -2104,3 +2104,27 @@ it is run as 2% spell and melee crit and the Stamina is not counted.
 | 1 | 1107.4 | 1152.6 (+4.1%) | 1127.3 (+1.8%) |
 | 3 | 1211.4 | 1281.8 (+5.8%) | 1230.2 (+1.5%) |
 | 5 | 1371.5 | 1458.2 (+6.3%) | 1391.2 (+1.4%) |
+
+## Enhancement: 8/33/10 against 18/33/0 and 13/33/5 (27 December)
+
+`TestDec27EnhBuilds`, 8,000 iterations, the Enhancement best-in-slot set with full buffs for 5 minutes. The 8/33/10 is
+`503-052030311051212151-053002` (Convection, Elemental Devastation, Tidal Focus 5/5, Mindfulness, Improved
+Reincarnation). The 18/33/0 is `05303310201-052030311051212151` (Concussion, Elemental Devastation, Elemental
+Alacrity, Call of Flame, Elemental Focus, Trial by Fire, Earthbound, no Restoration). The 13/33/5 keeps Tidal Focus
+and drops Trial by Fire, which needs 15 Elemental points above it. The sim has Trial by Fire's Fire Nova damage and
+cooldown but not its 20 extra seconds on Magma Totem. The 18/33/0 loses Tidal Focus's 5% hit, so it is also run with
+50 hit rating added, as found in gear.
+
+| Fight | 8/33/10 | 13/33/5 | 18/33/0 | 18/33/0 with +50 hit |
+| --- | --- | --- | --- | --- |
+| 1 target, instants | 751.6 | 741.6 (-1.3%) | 740.3 (-1.5%) | 791.0 (+5.2%) |
+| 3 targets, instants and totems | 1006.1 | 995.3 (-1.1%) | 1137.4 (+13.1%) | 1201.7 (+19.4%) |
+| 5 targets, instants and totems | 1209.8 | 1232.3 (+1.9%) | 1447.3 (+19.6%) | 1522.6 (+25.9%) |
+| 3 targets, with Chain Lightning | 882.8 | 885.9 (+0.4%) | 980.5 (+11.1%) | 1033.0 (+17.0%) |
+| 5 targets, with Chain Lightning | 1046.3 | 1041.8 (-0.4%) | 1213.6 (+16.0%) | 1275.4 (+21.9%) |
+
+Seconds out of mana in 300: the 8/33/10 never runs out on the instants and totems rotation. The 18/33/0 is empty for
+12.3 s on three targets and 0.3 s on five; with Chain Lightning on cooldown every build runs dry (36 to 122 s). Fifty
+hit rating is worth 51 DPS on one target, which is about 325 attack power at the page's weights. By the page's data
+(gear.json, 27 December) the best set for the 18/33/0 gives up 94 attack-power equivalent (2.8%) against the best set
+for the 8/33/10 to reach 90 hit rating from gear instead of 40, or 124 (3.8%) if raid cloth and leather are out.
