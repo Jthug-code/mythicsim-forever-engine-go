@@ -391,3 +391,50 @@ func TestDec27EnhBuilds(t *testing.T) {
 		runMatrix(t, runs, fmt.Sprintf("%s/%d", out, targets))
 	}
 }
+
+// TestDec28EnhBuildWeights measures stat weights for the two Enhancement builds on the gear page, on the Enhancement
+// best-in-slot set with full buffs for 5 minutes: a lone boss (instants only) and a pack of three (instants with
+// Magma Totem and Fire Nova). The 18/33/0 has no Tidal Focus, so it runs with 50 hit rating added (the gear it needs to
+// reach the cap) and hit is bumped down from there. $SPELLHANCE_ENH_WEIGHTS_OUT gets <build>-<scene>/.
+func TestDec28EnhBuildWeights(t *testing.T) {
+	out := os.Getenv("SPELLHANCE_ENH_WEIGHTS_OUT")
+	if out == "" {
+		t.Skip("set SPELLHANCE_ENH_WEIGHTS_OUT to run it")
+	}
+	iterations := matrixIterations(t)
+	defer afterDec4()()
+	bumps := []struct {
+		name  string
+		bonus stats.Stats
+	}{
+		{"base|0", stats.Stats{}},
+		{"Attack power|100", stats.Stats{stats.AttackPower: 100}},
+		{"Strength|50", stats.Stats{stats.Strength: 50}},
+		{"Agility|50", stats.Stats{stats.Agility: 50}},
+		{"Intellect|50", stats.Stats{stats.Intellect: 50}},
+		{"Spell power|50", stats.Stats{stats.SpellDamage: 50}},
+		{"Crit rating|28", stats.Stats{stats.SpellCritRating: 28, stats.MeleeCritRating: 28}},
+		{"Hit rating|-20", stats.Stats{stats.SpellHitRating: -20, stats.MeleeHitRating: -20}},
+		{"Haste rating|20", stats.Stats{stats.SpellHasteRating: 20, stats.MeleeHasteRating: 20}},
+		{"Spell piercing|20", stats.Stats{stats.SpellPiercing: 20}},
+	}
+	for _, b := range []struct {
+		dir, talents string
+		hit          float64
+	}{{"13-33-5", "0534001-055030310051202051-05", 0}, {"18-33-0", talentsEnh18_33_0, 50}} {
+		for _, sc := range []struct {
+			dir, apl string
+			targets  int
+		}{{"boss", "melee_free", 1}, {"pack", "melee_free_aoe", 3}} {
+			var runs []run
+			for _, bump := range bumps {
+				bonus := bump.bonus
+				bonus[stats.SpellHitRating] += b.hit
+				bonus[stats.MeleeHitRating] += b.hit
+				runs = append(runs, run{Build: build{"weights|" + bump.name, b.talents, "apls/" + sc.apl + ".apl.json", false}, Gear: foreverBisGear(),
+					Duration: 5 * time.Minute, ReactionMs: 150, Iterations: iterations, Seed: 7, Air: "own", Targets: sc.targets, Bonus: bonus})
+			}
+			runMatrix(t, runs, out+"/"+b.dir+"-"+sc.dir)
+		}
+	}
+}

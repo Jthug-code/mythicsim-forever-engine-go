@@ -2128,3 +2128,24 @@ Seconds out of mana in 300: the 8/33/10 never runs out on the instants and totem
 hit rating is worth 51 DPS on one target, which is about 325 attack power at the page's weights. By the page's data
 (gear.json, 27 December) the best set for the 18/33/0 gives up 94 attack-power equivalent (2.8%) against the best set
 for the 8/33/10 to reach 90 hit rating from gear instead of 40, or 124 (3.8%) if raid cloth and leather are out.
+
+## Enhancement stat weights for the gear page's two builds (28 December)
+
+`TestDec28EnhBuildWeights`, 10,000 iterations, the Enhancement best-in-slot set with full buffs for 5 minutes, one
+point of attack power as 1.0 (0.14 DPS). The 18/33/0 runs with 50 hit rating added, the gear it needs to reach the
+cap, and hit is bumped down from there.
+
+| Per point | 13/33/5 boss | 18/33/0 boss | 13/33/5 pack | 18/33/0 pack |
+| --- | --- | --- | --- | --- |
+| Strength | 2.20 | 2.20 | 2.21 | 2.20 |
+| Agility | 1.72 | 1.62 | 1.82 | 1.74 |
+| Intellect | 2.12 | 1.99 | 3.93 | 3.58 |
+| Spell power | 1.67 | 1.69 | 2.43 | 3.23 |
+| Crit rating | 3.21 | 2.92 | 3.76 | 4.28 |
+| Hit rating (below the cap) | 6.27 | 6.24 | 6.18 | 6.20 |
+| Haste rating | 4.09 | 4.09 | 5.29 | 4.38 |
+| Spell Penetration | 4.49 | 4.56 | 6.91 | 10.26 |
+
+The boss scene is instants only on one target, the pack three targets with Magma Totem and Fire Nova. The two builds'
+boss weights agree to within 0.3 except crit; on a pack the spell side matters far more for both, and most for the
+18/33/0. `TestGearSheet` now also writes the 18/33/0's character sheet.

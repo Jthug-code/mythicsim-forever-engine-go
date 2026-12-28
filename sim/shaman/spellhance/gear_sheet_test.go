@@ -39,6 +39,7 @@ func TestGearSheet(t *testing.T) {
 		"ele35511":   {"Elemental 35/5/11", talentsEle35511, "apls/caster_no_ss.apl.json", true},
 		"ele31416":   {"Elemental 31/4/16", talentsEle31416, "apls/caster_no_ss.apl.json", true},
 		"enh":        {"13/33/5 Elemental Devastation", talents13335EDev, "apls/melee_free.apl.json", false},
+		"enh18330":   {"Enhancement 18/33/0", talentsEnh18_33_0, "apls/melee_free.apl.json", false},
 	}
 	sheet := map[string]map[string]map[string]map[string]float64{}
 	for page, b := range builds {
