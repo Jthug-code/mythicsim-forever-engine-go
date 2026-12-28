@@ -1,0 +1,37 @@
+buffs,build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+full,29/22 with Mental Quickness 2/2: bolts and shocks,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1004.0,0.8,6.4,997.6,0.006,24.00,0.50,0.0
+full,29/22 with Mental Quickness 2/2: bolts and shocks,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,951.5,0.5,22.1,929.4,0.023,21.77,1.78,30.2
+full,29/22 with Mental Quickness 2/2: bolts and shocks,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,878.2,0.4,49.6,828.7,0.056,18.46,3.97,145.4
+full,29/22 with Mental Quickness 2/2: Clearcasting combo,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,981.6,0.8,32.9,948.7,0.033,26.08,0.52,0.0
+full,29/22 with Mental Quickness 2/2: Clearcasting combo,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,950.5,0.5,33.2,917.3,0.035,25.56,0.66,11.4
+full,29/22 with Mental Quickness 2/2: Clearcasting combo,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,873.0,0.4,48.2,824.8,0.055,22.43,2.21,105.7
+full,"29/20, the same without Mental Quickness: bolts and shocks",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,932.4,0.7,6.4,926.1,0.007,24.00,0.50,0.0
+full,"29/20, the same without Mental Quickness: bolts and shocks",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,884.9,0.5,22.1,862.8,0.025,21.77,1.78,30.2
+full,"29/20, the same without Mental Quickness: bolts and shocks",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,819.3,0.3,49.6,769.8,0.061,18.46,3.97,145.4
+full,"29/20, the same without Mental Quickness: Clearcasting combo",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,911.2,0.7,32.9,878.3,0.036,26.08,0.52,0.0
+full,"29/20, the same without Mental Quickness: Clearcasting combo",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,882.3,0.5,33.2,849.1,0.038,25.56,0.66,11.4
+full,"29/20, the same without Mental Quickness: Clearcasting combo",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,811.9,0.4,48.2,763.7,0.059,22.43,2.21,105.7
+full,"31/20, Elemental Fury 5/5 and Lightning Mastery, no Mental Quickness: bolts and shocks",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,984.8,0.8,6.4,978.4,0.006,24.50,0.50,0.0
+full,"31/20, Elemental Fury 5/5 and Lightning Mastery, no Mental Quickness: bolts and shocks",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,922.9,0.5,24.9,898.0,0.027,22.04,2.01,34.2
+full,"31/20, Elemental Fury 5/5 and Lightning Mastery, no Mental Quickness: bolts and shocks",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,847.4,0.4,54.2,793.2,0.064,18.48,4.35,158.7
+full,"31/20, Elemental Fury 5/5 and Lightning Mastery, no Mental Quickness: Clearcasting combo",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,964.6,0.8,33.8,930.8,0.035,26.99,0.52,0.0
+full,"31/20, Elemental Fury 5/5 and Lightning Mastery, no Mental Quickness: Clearcasting combo",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,922.2,0.5,35.7,886.5,0.039,25.95,0.84,15.8
+full,"31/20, Elemental Fury 5/5 and Lightning Mastery, no Mental Quickness: Clearcasting combo",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,841.5,0.4,51.9,789.7,0.062,22.53,2.53,120.2
+light,29/22 with Mental Quickness 2/2: bolts and shocks,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,927.2,0.8,16.1,911.1,0.017,22.48,1.40,7.1
+light,29/22 with Mental Quickness 2/2: bolts and shocks,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,751.0,0.5,75.3,675.7,0.100,15.11,6.60,110.0
+light,29/22 with Mental Quickness 2/2: bolts and shocks,testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,660.5,0.3,111.7,548.8,0.169,10.70,9.92,330.8
+light,29/22 with Mental Quickness 2/2: Clearcasting combo,testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,912.0,0.8,31.9,880.1,0.035,25.46,0.72,2.3
+light,29/22 with Mental Quickness 2/2: Clearcasting combo,testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,740.2,0.5,65.8,674.3,0.089,18.85,4.35,89.6
+light,29/22 with Mental Quickness 2/2: Clearcasting combo,testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,645.9,0.3,91.4,554.5,0.141,14.48,7.09,286.4
+light,"29/20, the same without Mental Quickness: bolts and shocks",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,861.4,0.7,16.1,845.3,0.019,22.48,1.40,7.1
+light,"29/20, the same without Mental Quickness: bolts and shocks",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,703.0,0.4,75.3,627.8,0.107,15.11,6.60,110.0
+light,"29/20, the same without Mental Quickness: bolts and shocks",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,622.3,0.3,111.7,510.6,0.179,10.70,9.92,330.8
+light,"29/20, the same without Mental Quickness: Clearcasting combo",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,846.4,0.7,31.9,814.5,0.038,25.46,0.72,2.3
+light,"29/20, the same without Mental Quickness: Clearcasting combo",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,690.2,0.4,65.8,624.3,0.095,18.85,4.35,89.6
+light,"29/20, the same without Mental Quickness: Clearcasting combo",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,605.1,0.3,91.4,513.7,0.151,14.48,7.09,286.4
+light,"31/20, Elemental Fury 5/5 and Lightning Mastery, no Mental Quickness: bolts and shocks",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,892.1,0.8,20.6,871.5,0.023,22.75,1.78,10.3
+light,"31/20, Elemental Fury 5/5 and Lightning Mastery, no Mental Quickness: bolts and shocks",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,721.0,0.5,77.5,643.5,0.107,15.29,6.80,113.9
+light,"31/20, Elemental Fury 5/5 and Lightning Mastery, no Mental Quickness: bolts and shocks",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,636.7,0.3,113.6,523.2,0.178,10.77,10.09,337.0
+light,"31/20, Elemental Fury 5/5 and Lightning Mastery, no Mental Quickness: Clearcasting combo",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,887.2,0.8,35.5,851.6,0.040,25.95,1.02,4.9
+light,"31/20, Elemental Fury 5/5 and Lightning Mastery, no Mental Quickness: Clearcasting combo",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,711.3,0.4,69.1,642.2,0.097,18.96,4.67,94.5
+light,"31/20, Elemental Fury 5/5 and Lightning Mastery, no Mental Quickness: Clearcasting combo",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,620.3,0.3,93.8,526.4,0.151,14.50,7.35,294.7

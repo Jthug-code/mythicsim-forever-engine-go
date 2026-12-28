@@ -1,0 +1,8 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+"29/22 Flurry, no more haste",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,10000,902.1,0.4,229.5,672.5,0.254,16.04,8.11,0.0
+"29/22 Flurry, 10 both",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,10000,910.2,0.4,231.0,679.2,0.254,16.21,8.19,0.0
+"29/22 Flurry, 20 both",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,10000,862.3,0.3,228.4,633.9,0.265,16.35,8.25,0.0
+"29/22 Flurry, 40 both",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,10000,892.0,0.4,233.1,658.9,0.261,16.99,8.58,0.0
+"29/22 Flurry, 20 melee",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,10000,851.1,0.3,226.6,624.5,0.266,16.17,8.18,0.0
+"29/22 Flurry, 20 spell",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,10000,912.1,0.4,230.9,681.2,0.253,16.23,8.19,0.0
+"29/22 Flurry, 50 spell power",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,10000,923.5,0.4,229.5,693.9,0.249,16.04,8.11,0.0

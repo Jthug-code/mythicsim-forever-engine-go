@@ -8,6 +8,7 @@ import (
 
 	"github.com/wowsims/forever/sim/core"
 	"github.com/wowsims/forever/sim/core/proto"
+	"github.com/wowsims/forever/sim/shaman"
 )
 
 // Run 4 compares races for 8/36/7 with no hard casts, on a Forever BiS set built from Wowhead's
@@ -40,12 +41,51 @@ func foreverHybBisGear() string {
 // bisBuild is what the BiS weights and search score: 8/36/7 with no hard casts as an Orc, weighed against attack
 // power; with BIS_BUILD=ele the Elemental preset, or with BIS_BUILD=hyb the 29/22 weave, as the default Windshaper
 // Skyborne, weighed against spell power.
+// talentsEle34 is the 34/12/5 Elemental build of 5 December: Eye of the Storm, Elemental Reach and Lightning Mastery, with
+// Ancestral Knowledge 3 and Mental Dexterity 3.
+const talentsEle34 = "4500331023121351-053030001-05"
+
+// bisAir sets up the game state the BiS build is searched in and returns its air totem: the two Maelstrom builds of 5
+// December run after the 10 November and 4 December hotfixes, under the share rule for piercing, with their own
+// Windfury Totem. Every other build keeps the state its set was first searched in.
+func bisAir() string {
+	switch os.Getenv("BIS_BUILD") {
+	case "mw2130", "mw8358", "mw13335":
+		shaman.SetNov10Hotfix(true)
+		shaman.SetDec4Hotfix(true)
+		core.SpellPiercingShareModel = true
+		return "own"
+	case "flurry":
+		shaman.SetNov10Hotfix(true)
+		shaman.SetDec4Hotfix(true)
+		core.SpellPiercingShareModel = true
+		return "own"
+	case "ele34", "ele35":
+		shaman.SetNov10Hotfix(true)
+		shaman.SetDec4Hotfix(true)
+		core.SpellPiercingShareModel = true
+	}
+	return ""
+}
+
 func bisBuild() (build, proto.Race, proto.Stat) {
 	switch os.Getenv("BIS_BUILD") {
 	case "ele":
 		return elePreset, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
 	case "hyb":
 		return weave2922, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
+	case "ele35":
+		return build{"Elemental 35/11/5, bolts and shocks", "5500331023121351-055000001-05", "apls/caster_no_ss.apl.json", true}, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
+	case "flurry":
+		return build{"29/22 Flurry, bolt-chain", weave2922AK.Talents, "apls/chain.apl.json", false}, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
+	case "ele34":
+		return build{"Elemental 34/12/5, bolts and shocks", talentsEle34, "apls/caster_no_ss.apl.json", true}, proto.Race_RaceUnknown, proto.Stat_StatSpellDamage
+	case "mw13335":
+		return build{"13/33/5 Elemental Devastation, instants only", talents13335EDev, "apls/melee_free.apl.json", false}, proto.Race_RaceUnknown, proto.Stat_StatAttackPower
+	case "mw2130":
+		return build{"21/30 Call of Flame, instants only", talents2130CoF, "apls/melee_free.apl.json", false}, proto.Race_RaceUnknown, proto.Stat_StatAttackPower
+	case "mw8358":
+		return build{"8/35/8, instants only", talents8358, "apls/melee_free.apl.json", false}, proto.Race_RaceUnknown, proto.Stat_StatAttackPower
 	}
 	return melee8367, proto.Race_RaceOrc, proto.Stat_StatAttackPower
 }
@@ -57,7 +97,7 @@ var weighedStats = []proto.Stat{
 	proto.Stat_StatStrength, proto.Stat_StatAgility, proto.Stat_StatIntellect, proto.Stat_StatSpellDamage,
 	proto.Stat_StatNatureDamage, proto.Stat_StatFireDamage, proto.Stat_StatSpellHitRating, proto.Stat_StatSpellCritRating,
 	proto.Stat_StatAttackPower, proto.Stat_StatMeleeHitRating, proto.Stat_StatMeleeCritRating,
-	proto.Stat_StatMeleeHasteRating, proto.Stat_StatExpertiseRating, proto.Stat_StatArmorPenetration, proto.Stat_StatMP5,
+	proto.Stat_StatMeleeHasteRating, proto.Stat_StatSpellHasteRating, proto.Stat_StatSpellPiercing, proto.Stat_StatExpertiseRating, proto.Stat_StatArmorPenetration, proto.Stat_StatMP5,
 }
 
 // TestBisStatWeights writes the stat weights of bisBuild (EP, its reference stat = 1) on the gear in
@@ -69,20 +109,20 @@ func TestBisStatWeights(t *testing.T) {
 	}
 	b, race, reference := bisBuild()
 	r := run{Build: b, Gear: gearFile, Duration: 3 * time.Minute, ReactionMs: 150, Iterations: matrixIterations(t), Seed: 7,
-		Race: race}
+		Race: race, Air: bisAir()}
 	request := r.request()
 	result := core.StatWeights(&proto.StatWeightsRequest{
-		Player:             request.Raid.Parties[0].Players[0],
-		RaidBuffs:          request.Raid.Buffs,
-		PartyBuffs:         request.Raid.Parties[0].Buffs,
-		Debuffs:            request.Raid.Debuffs,
-		Encounter:          request.Encounter,
-		SimOptions:         request.SimOptions,
-		StatsToWeigh:       weighedStats,
+		Player:       request.Raid.Parties[0].Players[0],
+		RaidBuffs:    request.Raid.Buffs,
+		PartyBuffs:   request.Raid.Parties[0].Buffs,
+		Debuffs:      request.Raid.Debuffs,
+		Encounter:    request.Encounter,
+		SimOptions:   request.SimOptions,
+		StatsToWeigh: weighedStats,
 		// Hit rating as a bonus stat moves nothing here, so hit is weighed in percent.
 		PseudoStatsToWeigh: []proto.PseudoStat{proto.PseudoStat_PseudoStatMainHandDps,
 			proto.PseudoStat_PseudoStatMeleeHitPercent, proto.PseudoStat_PseudoStatSpellHitPercent},
-		EpReferenceStat:    reference,
+		EpReferenceStat: reference,
 	})
 	if result.Error != nil {
 		t.Fatal(result.Error.Message)

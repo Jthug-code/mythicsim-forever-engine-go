@@ -44,6 +44,7 @@ func TestBisSearch(t *testing.T) {
 	}
 	iterations := matrixIterations(t)
 	b, race, _ := bisBuild()
+	air := bisAir()
 	twoHand := map[int32]bool{}
 	names := map[int32]string{}
 	for _, cs := range input.Candidates {
@@ -64,7 +65,7 @@ func TestBisSearch(t *testing.T) {
 		tmp.Close()
 		defer os.Remove(tmp.Name())
 		r := run{Build: b, Gear: tmp.Name(), Duration: 3 * time.Minute, ReactionMs: 150, Iterations: iterations, Seed: 7,
-			Race: race}
+			Race: race, Air: air}
 		res := core.RunRaidSim(r.request())
 		if res.Error != nil {
 			t.Fatalf("%v: %s", items, res.Error.Message)

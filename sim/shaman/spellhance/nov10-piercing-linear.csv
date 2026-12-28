@@ -1,0 +1,22 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+preraid_top,testdata/pen-sets/preraid_top.gear.json,false,120,150,on,5000,709.0,0.6,5.3,703.7,0.008,23.50,0.50,0.0
+preraid_pen,testdata/pen-sets/preraid_pen.gear.json,false,120,150,on,5000,564.0,0.5,5.3,558.7,0.009,23.50,0.50,0.0
+raid_top,testdata/pen-sets/raid_top.gear.json,false,120,150,on,5000,1013.8,0.7,6.0,1007.8,0.006,23.50,0.50,0.0
+raid_pen,testdata/pen-sets/raid_pen.gear.json,false,120,150,on,5000,757.4,0.6,5.8,751.6,0.008,23.50,0.50,0.0
+weights|base,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1004.0,0.8,6.4,997.6,0.006,24.00,0.50,0.0
+weights|Spell piercing|20,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1059.8,0.8,6.4,1053.4,0.006,24.00,0.50,0.0
+weights|Spell power|50,testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1034.3,0.8,6.4,1027.9,0.006,24.00,0.50,0.0
+preraid_top,testdata/pen-sets/preraid_top.gear.json,false,300,150,on,5000,673.8,0.4,25.6,648.3,0.038,21.02,2.41,37.1
+preraid_pen,testdata/pen-sets/preraid_pen.gear.json,false,300,150,on,5000,529.5,0.4,32.2,497.3,0.061,19.89,3.12,51.4
+raid_top,testdata/pen-sets/raid_top.gear.json,false,300,150,on,5000,966.2,0.5,25.2,941.0,0.026,21.42,2.15,31.9
+raid_pen,testdata/pen-sets/raid_pen.gear.json,false,300,150,on,5000,710.6,0.4,30.5,680.1,0.043,20.47,2.67,44.2
+weights|base,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,951.5,0.5,22.1,929.4,0.023,21.77,1.78,30.2
+weights|Spell piercing|20,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,1004.0,0.6,22.1,981.9,0.022,21.77,1.78,30.2
+weights|Spell power|50,testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,979.7,0.6,22.1,957.6,0.023,21.77,1.78,30.2
+preraid_top,testdata/pen-sets/preraid_top.gear.json,false,600,150,on,5000,626.6,0.3,54.0,572.6,0.086,17.49,5.14,167.2
+preraid_pen,testdata/pen-sets/preraid_pen.gear.json,false,600,150,on,5000,500.7,0.3,55.8,444.9,0.111,16.72,5.38,185.8
+raid_top,testdata/pen-sets/raid_top.gear.json,false,600,150,on,5000,886.5,0.4,58.0,828.5,0.065,17.88,4.96,156.8
+raid_pen,testdata/pen-sets/raid_pen.gear.json,false,600,150,on,5000,663.7,0.3,57.0,606.7,0.086,17.22,4.98,173.2
+weights|base,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,878.2,0.4,49.6,828.7,0.056,18.46,3.97,145.4
+weights|Spell piercing|20,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,925.1,0.4,49.6,875.5,0.054,18.46,3.97,145.4
+weights|Spell power|50,testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,903.2,0.4,49.6,853.6,0.055,18.46,3.97,145.4

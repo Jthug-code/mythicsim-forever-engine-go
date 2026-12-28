@@ -1,0 +1,41 @@
+buffs,build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+full,"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis-fullbuffs.gear.json,false,60,150,on,5000,957.9,0.9,0.0,957.9,0.000,23.97,0.00,0.0
+full,"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,951.9,0.6,0.0,951.9,0.000,25.07,0.00,0.0
+full,"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,940.9,0.4,0.0,940.9,0.000,23.13,0.00,1.0
+full,"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,914.0,0.3,0.0,914.0,0.000,19.11,0.00,0.7
+full,"Ele 32/0/19 gate 5, Lightning Mastery never used",testdata/forever-ele-bis-fullbuffs.gear.json,false,60,150,on,5000,992.3,0.9,0.0,992.3,0.000,23.97,0.00,0.0
+full,"Ele 32/0/19 gate 5, Lightning Mastery never used",testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,916.8,0.6,0.0,916.8,0.000,24.27,0.00,0.0
+full,"Ele 32/0/19 gate 5, Lightning Mastery never used",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,915.1,0.4,0.0,915.1,0.000,22.76,0.00,0.8
+full,"Ele 32/0/19 gate 5, Lightning Mastery never used",testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,891.8,0.3,0.0,891.8,0.000,19.04,0.00,0.7
+full,8/36/7 free instants,testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,1067.6,1.8,777.3,290.3,0.728,5.00,26.72,0.0
+full,8/36/7 free instants,testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,997.0,1.2,711.2,285.8,0.713,4.83,24.42,0.0
+full,8/36/7 free instants,testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,987.3,0.8,700.8,286.5,0.710,4.86,24.06,0.0
+full,8/36/7 free instants,testdata/forever-enh-bis-fullbuffs.gear.json,false,600,150,on,5000,982.2,0.5,695.4,286.9,0.708,4.87,23.91,0.0
+full,"8/36/7 free instants, Rage of the Farseer never used",testdata/forever-enh-bis-fullbuffs.gear.json,false,60,150,on,5000,984.9,1.8,703.8,281.2,0.715,4.49,23.60,0.0
+full,"8/36/7 free instants, Rage of the Farseer never used",testdata/forever-enh-bis-fullbuffs.gear.json,false,120,150,on,5000,954.8,1.2,673.4,281.4,0.705,4.58,22.87,0.0
+full,"8/36/7 free instants, Rage of the Farseer never used",testdata/forever-enh-bis-fullbuffs.gear.json,false,300,150,on,5000,955.7,0.8,672.8,282.9,0.704,4.67,22.88,0.0
+full,"8/36/7 free instants, Rage of the Farseer never used",testdata/forever-enh-bis-fullbuffs.gear.json,false,600,150,on,5000,951.1,0.5,667.5,283.6,0.702,4.68,22.74,0.0
+full,"29/22 Convection, bolts and shocks",testdata/forever-hyb-bis-fullbuffs.gear.json,false,60,150,on,5000,1090.6,1.2,12.7,1077.9,0.012,23.00,1.00,0.0
+full,"29/22 Convection, bolts and shocks",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,1004.0,0.8,6.4,997.6,0.006,24.00,0.50,0.0
+full,"29/22 Convection, bolts and shocks",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,951.5,0.5,22.1,929.4,0.023,21.77,1.78,30.2
+full,"29/22 Convection, bolts and shocks",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,878.2,0.4,49.6,828.7,0.056,18.46,3.97,145.4
+light,"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis.gear.json,false,60,150,on,5000,901.5,0.9,0.0,901.5,0.000,23.37,0.00,0.0
+light,"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis.gear.json,false,120,150,on,5000,877.7,0.7,0.0,877.7,0.000,22.79,0.00,1.8
+light,"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis.gear.json,false,300,150,on,5000,794.0,0.4,0.0,794.0,0.000,14.76,0.00,11.4
+light,"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis.gear.json,false,600,150,on,5000,748.9,0.3,0.0,748.9,0.000,8.16,0.00,19.6
+light,"Ele 32/0/19 gate 5, Lightning Mastery never used",testdata/forever-ele-bis.gear.json,false,60,150,on,5000,902.7,0.9,0.0,902.7,0.000,22.92,0.00,0.0
+light,"Ele 32/0/19 gate 5, Lightning Mastery never used",testdata/forever-ele-bis.gear.json,false,120,150,on,5000,853.1,0.6,0.0,853.1,0.000,22.47,0.00,1.4
+light,"Ele 32/0/19 gate 5, Lightning Mastery never used",testdata/forever-ele-bis.gear.json,false,300,150,on,5000,779.9,0.4,0.0,779.9,0.000,14.64,0.00,8.4
+light,"Ele 32/0/19 gate 5, Lightning Mastery never used",testdata/forever-ele-bis.gear.json,false,600,150,on,5000,733.7,0.3,0.0,733.7,0.000,8.17,0.00,14.9
+light,8/36/7 free instants,testdata/forever-enh-bis.gear.json,false,60,150,on,5000,967.6,1.7,690.3,277.3,0.713,4.96,26.51,0.0
+light,8/36/7 free instants,testdata/forever-enh-bis.gear.json,false,120,150,on,5000,905.4,1.1,631.9,273.5,0.698,4.80,24.25,0.0
+light,8/36/7 free instants,testdata/forever-enh-bis.gear.json,false,300,150,on,5000,893.5,0.7,621.6,271.9,0.696,4.82,23.88,8.0
+light,8/36/7 free instants,testdata/forever-enh-bis.gear.json,false,600,150,on,5000,851.4,0.5,609.5,241.9,0.716,4.80,23.70,157.2
+light,"8/36/7 free instants, Rage of the Farseer never used",testdata/forever-enh-bis.gear.json,false,60,150,on,5000,895.8,1.6,626.6,269.1,0.700,4.48,23.42,0.0
+light,"8/36/7 free instants, Rage of the Farseer never used",testdata/forever-enh-bis.gear.json,false,120,150,on,5000,869.2,1.1,599.5,269.7,0.690,4.56,22.72,0.0
+light,"8/36/7 free instants, Rage of the Farseer never used",testdata/forever-enh-bis.gear.json,false,300,150,on,5000,867.1,0.7,598.1,269.0,0.690,4.64,22.73,8.2
+light,"8/36/7 free instants, Rage of the Farseer never used",testdata/forever-enh-bis.gear.json,false,600,150,on,5000,824.6,0.5,585.8,238.8,0.710,4.62,22.54,157.4
+light,"29/22 Convection, bolts and shocks",testdata/forever-hyb-bis.gear.json,false,60,150,on,5000,1026.8,1.2,11.6,1015.3,0.011,23.00,1.00,0.0
+light,"29/22 Convection, bolts and shocks",testdata/forever-hyb-bis.gear.json,false,120,150,on,5000,927.2,0.8,16.1,911.1,0.017,22.48,1.40,7.1
+light,"29/22 Convection, bolts and shocks",testdata/forever-hyb-bis.gear.json,false,300,150,on,5000,751.0,0.5,75.3,675.7,0.100,15.11,6.60,110.0
+light,"29/22 Convection, bolts and shocks",testdata/forever-hyb-bis.gear.json,false,600,150,on,5000,660.5,0.3,111.7,548.8,0.169,10.70,9.92,330.8

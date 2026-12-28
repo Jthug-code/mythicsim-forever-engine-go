@@ -1,0 +1,13 @@
+build,gear,set_bonuses,duration_s,reaction_ms,haste,iterations,dps,dps_stderr,physical_dps,spell_dps,physical_share,lb_lvb_cl_casts_per_min,mh_swings_per_min,seconds_oom
+"Elemental 32/0/19, bolts and shocks",testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,969.4,0.6,0.0,969.4,0.000,22.98,0.00,0.4
+"Elemental 32/0/19, bolts and shocks",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,788.3,0.5,0.0,788.3,0.000,19.37,0.00,62.7
+"Elemental 32/0/19, bolts and shocks",testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,681.4,0.3,0.0,681.4,0.000,17.20,0.00,202.8
+"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis-fullbuffs.gear.json,false,120,150,on,5000,902.6,0.6,0.0,902.6,0.000,25.07,0.00,0.0
+"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis-fullbuffs.gear.json,false,300,150,on,5000,897.9,0.4,0.0,897.9,0.000,23.13,0.00,1.0
+"Ele 32/0/19, rank 10 gate 5 mana/s",testdata/forever-ele-bis-fullbuffs.gear.json,false,600,150,on,5000,872.2,0.3,0.0,872.2,0.000,19.11,0.00,0.7
+"29/22 caster-first, bolts and shocks, staff",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,949.4,0.7,6.4,943.0,0.007,24.00,0.50,0.0
+"29/22 caster-first, bolts and shocks, staff",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,905.0,0.5,22.1,882.9,0.024,21.77,1.78,30.2
+"29/22 caster-first, bolts and shocks, staff",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,837.0,0.4,49.6,787.4,0.059,18.46,3.97,145.4
+"29/22 Flurry, bolt-chain",testdata/forever-hyb-bis-fullbuffs.gear.json,false,120,150,on,5000,911.5,0.8,233.5,678.0,0.256,16.02,8.26,0.0
+"29/22 Flurry, bolt-chain",testdata/forever-hyb-bis-fullbuffs.gear.json,false,300,150,on,5000,900.2,0.5,230.3,670.0,0.256,15.96,8.16,2.0
+"29/22 Flurry, bolt-chain",testdata/forever-hyb-bis-fullbuffs.gear.json,false,600,150,on,5000,861.9,0.4,248.9,613.1,0.289,14.53,9.12,67.2
